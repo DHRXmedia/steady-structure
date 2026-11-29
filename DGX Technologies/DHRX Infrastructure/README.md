@@ -2,16 +2,22 @@
 
 **Focus:** Infrastructure Technology & Digital Engineering.
 
-This directory is the planning and documentation workspace for DHRX Infrastructure.
+This directory is the planning and documentation workspace for DHRX Infrastructure, the first DGX operating brand prioritized for active business development.
 
-Planned documentation may include:
+## Current planning documents
 
-- Brand overview and positioning.
-- Service catalog and technical capabilities.
-- Target markets and customer profiles.
+- [DHRX Infrastructure Business Strategy & Development Plan](./DHRX%20Infrastructure%20Business%20Strategy%20%26%20Development%20Plan.md) — Working strategy covering positioning, candidate services, target customers, contract acquisition, procurement readiness, portfolio development, delivery controls, and an initial 90-day sequence.
+
+## Planned documentation
+
+- Service catalog and validated technical capabilities.
 - Capability statement and qualifications.
-- Procurement and business-development strategy.
+- Procurement registrations and opportunity pipeline.
+- Partnerships and subcontracting strategy.
 - Project delivery, quality assurance, and technical standards.
-- Portfolio and demonstration projects.
+- Portfolio, demonstration projects, and case studies.
+- Pricing, estimating, and financial planning.
 
-DHRX Infrastructure is the first DGX operating brand planned for active business development. See the parent [corporate identity and governance document](../DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md).
+DHRX Infrastructure is a DGX Technologies operating brand. Its business-specific plans belong here; parent-company identity and governance are maintained in the [corporate identity and governance document](../DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md).
+
+**Accuracy note:** Candidate services and technologies in planning documents are not automatically established commercial capabilities. Verify qualifications, licenses, equipment, software access, insurance, registrations, and delivery capacity before making external commitments.
