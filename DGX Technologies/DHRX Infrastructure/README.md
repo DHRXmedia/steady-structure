@@ -7,14 +7,11 @@ This directory is the planning and documentation workspace for DHRX Infrastructu
 ## Current planning documents
 
 - [DHRX Infrastructure Business Strategy & Development Plan](./DHRX%20Infrastructure%20Business%20Strategy%20%26%20Development%20Plan.md) — Working strategy covering positioning, candidate services, target customers, contract acquisition, procurement readiness, portfolio development, delivery controls, and an initial 90-day sequence.
-
-## Current planning documents
-
 - [DHRX Infrastructure Capability Statement](./DHRX%20Infrastructure%20Capability%20Statement.md) — Working draft for procurement, client introductions, and teaming discussions; contains verification placeholders and is not approved for external distribution.
+- [DHRX Infrastructure Procurement & Contract Acquisition Strategy](./DHRX%20Infrastructure%20Procurement%20%26%20Contract%20Acquisition%20Strategy.md) — Research-based procurement roadmap covering Pennsylvania, SEPTA, PennDOT, Philadelphia, federal channels, APEX support, subcontracting, opportunity qualification, and a 90-day action sequence.
 
 ## Planned documentation
 
-- Service catalog and validated technical capabilities.
 - Validated service catalog and qualifications evidence.
 - Procurement registrations and opportunity pipeline.
 - Partnerships and subcontracting strategy.
