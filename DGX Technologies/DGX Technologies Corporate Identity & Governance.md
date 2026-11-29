@@ -1,0 +1,220 @@
+# DGX Technologies — Corporate Identity & Governance
+
+> **Working philosophy:** Evolution Without Boundaries.  
+> **Document status:** Working foundation — decisions remain subject to founder confirmation and professional review.  
+> **Parent brand:** DGX Technologies
+
+## 1. Purpose
+
+This document is the central reference for the identity, intended governance, and operating principles of DGX Technologies and its affiliated business brands. It establishes the framework within which company-level decisions and future governance documents will be developed.
+
+This is a planning document, not a legal formation instrument, shareholder agreement, operating agreement, or legal opinion. Legal entity structure, ownership, tax treatment, registrations, professional licensing, and contractual arrangements must be confirmed with qualified professionals before implementation.
+
+## 2. Origin and meaning of DGX
+
+DGX originated as **Dakeem's Graphics Exchange**, an identity associated with hand-rendered architectural graphics, visual communication, and the exchange of ideas through design.
+
+The name is retained as a meaningful connection to the company's beginnings. However, DGX is no longer defined by graphics as a medium, nor by the original services or tools. It represents a state of being: continuous evolution beyond the limits of one's previous capabilities.
+
+The journey from paper and hand rendering to CAD, 3D modeling, BIM, infrastructure technology, industrial design, interactive environments, and software development informs the identity of the parent company.
+
+**DGX represents where the journey began, not a boundary around what it can become.**
+
+## 3. Philosophy
+
+### Evolution Without Boundaries
+
+This is the working philosophy of DGX Technologies.
+
+It reflects five principles:
+
+1. **Heritage** — Respect the creativity, craftsmanship, curiosity, and visual thinking that established the original DGX identity.
+2. **Evolution** — Embrace new technologies, disciplines, tools, and methods without being confined by earlier capabilities.
+3. **Innovation** — Develop useful solutions, products, services, and experiences that move organizations and industries forward.
+4. **Integration** — Bring complementary disciplines together when collaboration creates better outcomes.
+5. **Responsibility** — Work with technical care, transparency, sound business practices, and respect for customers, partners, employees, and the public.
+
+## 4. Parent-company identity
+
+**Name:** DGX Technologies  
+**Role:** Parent company and coordinating corporate identity for a multidisciplinary technology group.
+
+### Working mission
+
+To advance how infrastructure, products, and digital experiences are conceived, designed, documented, engineered, and experienced through the responsible application of technology.
+
+### Working vision
+
+To build a durable, multidisciplinary technology group recognized for combining technical capability, creative thinking, and practical innovation across multiple industries.
+
+### Parent-company purpose
+
+DGX Technologies provides strategic direction and, where appropriate, shared business resources to specialized operating brands. It supports their growth while allowing each brand to develop its own expertise, customers, portfolio, market position, and operating model.
+
+## 5. Corporate brand architecture
+
+The initial DGX group consists of the parent brand and four specialized operating brands:
+
+| Brand | Primary direction |
+|---|---|
+| **DGX Technologies** | Parent company, corporate strategy, governance, and shared resources |
+| **DHRX Infrastructure** | Infrastructure technology and digital engineering |
+| **DKM Interactive** | Game development, interactive media, and immersive experiences |
+| **DHD Industrial** | Industrial design, product development, and manufacturing technology |
+| **DH Designs** | Web development, software, and digital design |
+
+Each operating brand has its own planning directory under the DGX Technologies corporate folder. The operating brands may collaborate on integrated projects when their capabilities complement one another.
+
+## 6. Parent-company responsibilities
+
+As the organization develops, DGX Technologies may coordinate or provide:
+
+- Corporate strategy, governance, and long-range planning.
+- Business development and strategic relationships.
+- Financial administration and consolidated reporting.
+- Legal, insurance, risk, and compliance coordination.
+- Corporate brand architecture and communications.
+- Shared technology, systems, and information management.
+- Talent development, recruiting, and specialist partnerships.
+- Research, development, and cross-brand initiatives.
+- Investment in new capabilities, products, and future businesses.
+
+The specific allocation of these responsibilities will depend on the final legal structure and operating needs.
+
+## 7. Operating-brand autonomy
+
+Each operating brand should progressively develop and maintain:
+
+- Its own service definitions and technical standards.
+- Target markets, customer relationships, and market positioning.
+- Business-development and proposal plans.
+- Portfolio, case studies, and qualifications.
+- Project staffing and specialist partnerships.
+- Delivery plans, quality assurance, and client acceptance.
+- Revenue, direct costs, and operating performance records.
+
+The parent company should enable collaboration and consistency without creating unnecessary administrative barriers or erasing each brand's identity.
+
+## 8. Shared services
+
+Shared services may include:
+
+- Accounting, bookkeeping, and financial controls.
+- Corporate legal coordination and contract administration.
+- Insurance and risk management.
+- Human resources and recruiting.
+- IT, cybersecurity, and cloud infrastructure.
+- Document management and internal knowledge systems.
+- Procurement and vendor relationships.
+- Marketing infrastructure and corporate communications.
+- Project management standards and quality systems.
+
+Where separate legal entities exist, shared services, employee arrangements, intellectual-property use, and cost allocations should be governed by appropriate written agreements.
+
+## 9. Governance principles
+
+DGX Technologies should use clear decision-making, accountability, and documentation as it grows.
+
+### Proposed governance practices
+
+1. **Document material decisions.** Record significant company-level decisions, their rationale, approval status, and date.
+2. **Define authority.** Establish who may approve contracts, spending, hiring, commitments, and changes to company policy.
+3. **Protect the organization.** Maintain appropriate insurance, compliance controls, cybersecurity, records, and risk management.
+4. **Separate business and personal activity.** Maintain appropriate accounts, records, contracts, and financial controls.
+5. **Respect operating boundaries.** Clarify which entity or brand is responsible for each customer engagement and deliverable.
+6. **Manage conflicts.** Establish a process for disclosing and resolving conflicts of interest.
+7. **Review performance.** Periodically assess financial health, customer outcomes, delivery quality, and strategic progress.
+
+Formal governance bodies, officer roles, approval thresholds, and voting rights remain to be determined.
+
+## 10. Ownership and legal structure — decisions pending
+
+The founder's intended ownership and control model has not yet been formally documented or legally implemented in this planning record.
+
+The following items require explicit confirmation and professional advice:
+
+- Founder ownership and any future equity arrangements.
+- Parent-company legal form and jurisdiction.
+- Whether operating brands begin as divisions or registered fictitious names.
+- Whether and when separate operating subsidiaries are appropriate.
+- Tax elections and intercompany accounting.
+- Intellectual-property ownership and licensing.
+- Contracting authority and liability allocation.
+- Professional licensing and entity registration requirements.
+
+### Potential evolution
+
+The business may initially operate through one legal entity with distinct operating brands, if appropriate. Separate subsidiaries may be considered later where liability separation, contracts, investment, licensing, or operational needs justify them.
+
+A brand name or folder in this repository does not by itself establish a separate legal entity.
+
+## 11. Intellectual property and information stewardship
+
+DGX should establish clear ownership and usage rules for:
+
+- Company names, logos, visual identities, and brand assets.
+- Software, source code, automation scripts, and applications.
+- CAD files, BIM models, drawings, point clouds, and technical data.
+- Product designs, prototypes, and manufacturing documentation.
+- Game assets, interactive environments, and media.
+- Templates, workflows, methods, and internal documentation.
+- Client-provided information and project deliverables.
+
+Contracts should distinguish pre-existing intellectual property, newly developed work, client-owned materials, licensed third-party materials, and reusable company tools. Confidential information and client data must be protected.
+
+## 12. Cross-brand collaboration
+
+The group may pursue integrated engagements involving multiple operating brands. Examples include:
+
+| Engagement | Potential collaboration |
+|---|---|
+| Transportation facility digital twin | DHRX Infrastructure + DKM Interactive + DH Designs |
+| Infrastructure training simulator | DHRX Infrastructure + DKM Interactive |
+| Industrial product configurator | DHD Industrial + DH Designs |
+| Interactive product demonstration | DHD Industrial + DKM Interactive |
+| Infrastructure asset portal | DHRX Infrastructure + DH Designs |
+
+Each engagement should identify the contracting entity, accountable project lead, scope, budget, delivery responsibilities, quality requirements, and intellectual-property terms.
+
+## 13. Business conduct and professional boundaries
+
+DGX and its operating brands must represent their qualifications, experience, certifications, and past performance accurately.
+
+Regulated engineering, land surveying, manufacturing, safety-critical, or other licensed activities must be performed only under the required qualifications, licenses, responsible-charge arrangements, and entity approvals. The group must not imply that an unlicensed person or unqualified entity can provide regulated professional services.
+
+Demonstration projects, concept work, subcontractor contributions, and completed client work must be clearly distinguished in portfolios and proposals.
+
+## 14. Initial strategic priorities
+
+1. Establish and confirm the corporate identity and legal formation strategy.
+2. Develop DHRX Infrastructure as the first active business-development priority.
+3. Build a credible capability statement, portfolio, procurement registrations, and strategic partner network.
+4. Develop DH Designs as a digital capability and potential operating business.
+5. Progress DKM Interactive and DHD Industrial through market validation, portfolio development, and specialist partnerships.
+6. Establish shared operating systems and governance practices as actual business needs emerge.
+
+## 15. Decisions register
+
+| Topic | Current status |
+|---|---|
+| DGX Technologies as parent identity | Established as planning direction |
+| DGX heritage: Dakeem's Graphics Exchange | Confirmed |
+| Working philosophy: Evolution Without Boundaries | Agreed as working philosophy |
+| Four operating brands | Confirmed as brand architecture |
+| DHRX Infrastructure as initial business priority | Agreed |
+| Initial geographic focus: Philadelphia / Pennsylvania | Current planning direction |
+| Founder ownership details | To be confirmed |
+| Legal entity and subsidiary structure | To be determined |
+| Formal governance roles and approval limits | To be determined |
+| Intellectual-property agreements | To be developed |
+
+## 16. Document maintenance
+
+This document is the parent-level identity and governance foundation. Update it when a material corporate decision is made. Record unresolved matters as pending rather than treating assumptions as approved facts.
+
+Use the repository's root `DIRECTORY.md` as the navigation index. Keep operating-brand plans in their respective directories and link them from the index.
+
+---
+
+**DGX Technologies**  
+*Evolution Without Boundaries.*
