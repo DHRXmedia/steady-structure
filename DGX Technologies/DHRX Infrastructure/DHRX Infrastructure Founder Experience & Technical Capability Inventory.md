@@ -42,9 +42,10 @@ Complete the following fields.
 | Field | Founder input |
 |---|---|
 | Professional name to use in business materials | Pending |
-| Current professional title / preferred positioning | Pending |
-| Total years of relevant experience | Pending |
-| Primary disciplines | Architecture, BIM, infrastructure / transportation, CAD, 3D visualization, software / digital design — founder confirmation and detail pending |
+| Current professional title / preferred positioning | BIM Manager / Infrastructure & Transportation BIM and Digital Delivery professional — working positioning; founder to approve |
+| Total years of relevant experience | **20+ years**, as stated by founder; exact career chronology and date range pending |
+| Primary disciplines | Infrastructure and transportation BIM management; BIM coordination; design technology; industrial design; CAD / CNC product and tool development |
+| Career breadth | BIM leadership and coordination, design-technology software use, and physical product / tooling design |
 | Geographic / project-market experience | Pending |
 | Education and formal training | Pending |
 | Professional licenses or registrations | Pending — do not infer |
@@ -58,11 +59,58 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 | Employer / organization (or confidential label) | Job title | Dates | Discipline / market | Responsibilities | Tools / methods | Leadership / team role | Evidence available |
 |---|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Pending | Pending | Pending | Pending | Pending |
-| Pending | Pending | Pending | Pending | Pending | Pending | Pending | Pending |
-| Pending | Pending | Pending | Pending | Pending | Pending | Pending | Pending |
+| Pending | **BIM Manager** | Pending | Infrastructure & transportation | Founder confirms role; detailed project, program, standards, team, and delivery responsibilities to be documented | Autodesk / BIM ecosystem; exact project toolset to confirm | Management / leadership scope to confirm | Pending |
+| Pending | **BIM Coordinator** | Pending | Infrastructure / transportation / multidisciplinary design | Founder confirms role; exact coordination, model review, issue, and deliverable responsibilities to be documented | Autodesk / BIM ecosystem; exact toolset to confirm | Discipline / project coordination scope to confirm | Pending |
+| Pending | **Design Technologies Specialist** | Pending | Design technology / digital production | Founder confirms role and use of the previously listed software; implementation, support, standards, training, and automation responsibilities to confirm | Software listed in Section 5; actual role-specific tools to confirm | Firmwide / team support scope to confirm |
+| Pending | **Industrial Designer** | Pending | Product and tool design / manufacturing | Founder confirms creation of products and tools using CAD and CNC-related workflows; design-to-production scope to document | CAD / CNC; exact applications, machines, and processes to confirm | Independent design / production collaboration scope to confirm | Pending |
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
+
+### 3.2 Industry role benchmarks — research reference, not assumed personal duties
+
+Public job descriptions and occupational references commonly describe the following responsibility areas. They help us ask the right questions about your actual work; they do **not** establish that you personally performed every item. We will mark each item confirmed, partially performed, not part of role, or needs clarification.
+
+**BIM Manager — infrastructure / transportation**
+- Establish or implement project BIM strategy, BIM Execution Plans (BEPs), digital delivery procedures, model standards, naming conventions, and exchange protocols.
+- Coordinate multidisciplinary models across civil, structural, architectural, utilities, roadway, rail / transit, and other project disciplines.
+- Lead model review, clash / issue management, coordination meetings, quality assurance, and deliverable reviews.
+- Manage common data environment (CDE) practices, model access, revisions, submissions, information exchange, and project records.
+- Align model deliverables with client requirements, project stages, construction needs, and handover expectations.
+- Plan resources, guide BIM coordinators / modelers, mentor teams, train users, and improve workflows.
+- Evaluate automation, digital construction, reality capture, 4D / 5D, and model-based reporting where relevant.
+
+**BIM Coordinator — infrastructure / transportation**
+- Coordinate discipline models and interfaces between design teams, contractors, consultants, and site teams.
+- Review models for compliance with project standards, BEP, geometry, metadata, georeferencing, and required level of development / information.
+- Run or support clash detection, issue assignment, resolution tracking, and coordination meetings.
+- Check model and drawing submissions, revisions, and information exchanges.
+- Support construction-phase model coordination, as-built updates, and handover where included in project scope.
+
+**Design Technologies Specialist**
+- Support design software and digital production workflows across teams.
+- Maintain or improve BIM / CAD standards, templates, libraries, model setup, and collaboration practices.
+- Evaluate, test, deploy, and support design applications and related hardware / cloud tools.
+- Train and mentor staff; document workflows and best practices.
+- Identify workflow bottlenecks and implement appropriate automation, integrations, and technology improvements.
+- Coordinate with IT, project teams, software vendors, and leadership to keep the design technology environment aligned with business needs.
+
+**Industrial Designer — products and tools**
+- Translate a product / tool need into concepts, form studies, CAD models, drawings, and design iterations.
+- Consider function, usability, ergonomics, materials, durability, cost, and manufacturing constraints.
+- Develop or support prototypes, tooling concepts, and production-ready design information.
+- Work with engineering, machinists, fabricators, suppliers, and production teams to resolve design-for-manufacture issues.
+- Support CNC / CAD-CAM workflows where within the designer's actual responsibilities, including model preparation, manufacturing drawings, or programming as applicable.
+- Validate design intent against fit, function, safety, tolerances, assembly, and production requirements.
+
+**Industry references used for this benchmark**
+- [Ferrovial — BIM Manager](https://ferrovial.wd3.myworkdayjobs.com/en-US/Ferrovial_Career_Site/job/BIM-Manager_JR19548)
+- [Bureau Veritas — BIM Coordinator, Infrastructure (Civil)](https://careers.bureauveritas.com/job/BIM-Coordinator%2C-Infrastructure-%28Civil%29/217850-en_GB/)
+- [WSP — BIM Coordinator, Site Supervision / Transport Infrastructure](https://emit.fa.ca.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/92085/share/300019391082476)
+- [Designblendz — Design Technology Specialist, Philadelphia](https://www.indeed.com/viewjob?jk=fa629e7e63f4e426)
+- [U.S. Bureau of Labor Statistics — Industrial Designers](https://www.bls.gov/ooh/arts-and-design/industrial-designers.htm)
+- [Tri Tool — Industrial Design Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4216839)
+
+
 
 ## 4. Project experience inventory
 
@@ -131,17 +179,23 @@ Rate each area only after discussing concrete examples.
 
 | Discipline / knowledge area | Experience examples to capture | Rating (0–5) | Evidence | Independent today? | Development / partner needs |
 |---|---|---:|---|---|---|
-| Architecture and building systems | Building types, drawing packages, coordination, detailing | Pending | Pending | Pending | Pending |
-| BIM authoring and model management | Model setup, families / objects, standards, model exchange | Pending | Pending | Pending | Pending |
-| BIM coordination and clash review | Federated models, issue tracking, coordination meetings | Pending | Pending | Pending | Pending |
+| Infrastructure / transportation BIM management | BIM strategy, BEPs, standards, digital delivery, model governance | Pending | Pending | Pending | Pending |
+| Multidisciplinary BIM coordination | Federated models, clash / issue management, design interfaces | Pending | Pending | Pending | Pending |
+| BIM quality assurance and deliverable review | Model audits, compliance, submissions, information quality | Pending | Pending | Pending | Pending |
+| Common data environments / information management | Model sharing, permissions, revisions, transmittals, project records | Pending | Pending | Pending | Pending |
+| BIM team leadership and training | Coordinators, modelers, resource planning, mentoring, user support | Pending | Pending | Pending | Pending |
+| Design technology management | Software evaluation, deployment, standards, workflows, user support | Pending | Pending | Pending | Pending |
+| CAD / BIM production | Drawing packages, model authoring, detailing, data exchange | Pending | Pending | Pending | Pending |
 | Civil / site design support | Surfaces, grading, corridors, utilities, alignments | Pending | Pending | Pending | Pending |
 | Transportation infrastructure | Roadway, rail, transit, station, bridge, or corridor context | Pending | Pending | Pending | Pending |
-| Rail / transit systems | Stations, track, facilities, assets, operations interfaces | Pending | Pending | Pending | Pending |
-| Construction documentation | Drawing production, redlines, submittals, as-builts | Pending | Pending | Pending | Pending |
+| Construction-phase digital coordination | Contractor submissions, site model issues, as-built / handover coordination | Pending | Pending | Pending | Pending |
+| Industrial / product design | Product concepts, tool design, CAD models, design iterations | Pending | Pending | Pending | Pending |
+| CAD / CNC manufacturing workflows | CAD-to-manufacturing handoff, CNC methods, tooling, fabrication | Pending | Pending | Pending | Pending |
+| Design for manufacture / assembly | Materials, tolerances, assembly, manufacturability, production constraints | Pending | Pending | Pending | Pending |
+| Prototyping and product validation | Prototype development, fit / function testing, design refinement | Pending | Pending | Pending | Pending |
 | Reality capture / point clouds | Capture planning, registration, cleanup, modeling | Pending | Pending | Pending | Pending |
 | 3D visualization | Still imagery, animation, walkthroughs, presentations | Pending | Pending | Pending | Pending |
 | Digital twins / asset information | Model-to-asset data, visualization, lifecycle information | Pending | Pending | Pending | Pending |
-| CAD / BIM standards | Templates, naming, layers, object data, quality checks | Pending | Pending | Pending | Pending |
 | Automation / scripting | Repetitive task automation, data transformation, APIs | Pending | Pending | Pending | Pending |
 | Software / web development | Front-end, back-end, integrations, deployment | Pending | Pending | Pending | Pending |
 | Technical writing / reporting | Procedures, technical narratives, field reports | Pending | Pending | Pending | Pending |
