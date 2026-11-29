@@ -68,13 +68,13 @@ Do not include confidential employer information in public materials. If necessa
 
 ### 3.2 BIM Manager responsibilities — founder-confirmed experience
 
-The founder has explicitly confirmed personally handling **all ten** responsibility areas below during BIM Manager experience in the infrastructure and transportation field. These are recorded as founder-reported professional experience. Specific project examples, dates, employer context, budget values, software deployments, measurable outcomes, and supporting evidence have not yet been supplied and must be documented before external use. The founder has separately confirmed a largest team scope of approximately 60–70 people distributed across multiple offices and time zones.
+The founder has explicitly confirmed personally handling **all ten** responsibility areas below during BIM Manager experience in the infrastructure and transportation field. These are recorded as founder-reported professional experience. Specific project examples, dates, employer context, budget values, software deployments, measurable outcomes, and supporting evidence have not yet been supplied and must be documented before external use. The founder has separately confirmed a largest team scope of approximately 60–70 people distributed across multiple offices and time zones. The founder was responsible for coordinating the work of those teams across offices, including schedules, workload distribution, deliverables, and performance. The role also combined production work with mentoring team members and bringing new technology into the organization / workflows.
 
 | Responsibility area | Confirmation | Details still to capture |
 |---|---|---|
 | BIM standards and execution plans | **Confirmed — personally handled** | Standards authored / maintained, BEPs, project scale, governance authority |
 | Multidisciplinary model coordination | **Confirmed — personally handled** | Disciplines, model federation, coordination process, issue / clash workflows |
-| Managing or mentoring BIM teams | **Confirmed — personally handled** | Largest team scope: approximately **60–70 people**, distributed across different offices and time zones; exact reporting structure, role mix, and whether all were direct reports remain to be clarified |
+| Managing or mentoring BIM teams | **Confirmed — personally handled** | Coordinated work across offices for a largest team scope of approximately **60–70 people** across different offices and time zones. Responsibilities included schedules, workload distribution, deliverables, and performance, alongside production work and mentoring. Exact reporting structure, role mix, and whether all were direct reports remain to be clarified |
 | Software and technology implementation | **Confirmed — personally handled** | Applications, deployment / configuration, adoption, training, outcomes |
 | Quality control and deliverable reviews | **Confirmed — personally handled** | QA procedures, review gates, acceptance criteria, submission types |
 | Client / owner coordination | **Confirmed — personally handled** | Client / owner interfaces, meetings, reporting, requirements management |
@@ -83,7 +83,7 @@ The founder has explicitly confirmed personally handling **all ten** responsibil
 | Automation and workflow development | **Confirmed — personally handled** | Tools / languages, workflows automated, validation, time / quality impact |
 | Resource planning, estimating, or BIM budgets | **Confirmed — personally handled** | Staffing plans, workload forecasts, estimates, budget responsibility / authority |
 
-**Scope and evidence note:** These confirmations establish that the founder personally performed the listed categories of work. They do not yet establish the size of programs managed, dollar value of budgets, whether all 60–70 people were direct reports, project outcomes, or the founder's authority to approve or certify engineering deliverables. Do not invent or imply those details. Keep all quantitative claims pending until confirmed.
+**Scope and evidence note:** These confirmations establish that the founder personally performed the listed categories of work, including distributed team coordination, scheduling, workload distribution, deliverable coordination, performance oversight, production work, mentoring, and technology introduction. They do not yet establish the dollar value of budgets, whether all 60–70 people were direct reports, formal personnel-management authority, project outcomes, or the founder's authority to approve or certify engineering deliverables. Do not invent or imply those details. Keep unconfirmed quantitative claims pending.
 
 **Additional founder details:** No additional narrative details were supplied with this confirmation; this subsection remains open for project examples and context.
 
