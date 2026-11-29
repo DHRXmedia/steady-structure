@@ -19,7 +19,8 @@ steady-structure/
     |-- DGX Technologies Corporate Identity & Governance.md
     |
     |-- DHRX Infrastructure/
-    |   \-- README.md
+    |   |-- README.md
+    |   \-- DHRX Infrastructure Business Strategy & Development Plan.md
     |
     |-- DKM Interactive/
     |   \-- README.md
@@ -48,12 +49,19 @@ Each operating brand has its own directory under `DGX Technologies/`. These are 
 
 | Directory | Business focus | Status |
 |---|---|---|
-| [DHRX Infrastructure/](./DGX%20Technologies/DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering | **Created** |
+| [DHRX Infrastructure/](./DGX%20Technologies/DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering | **Created — active planning priority** |
 | [DKM Interactive/](./DGX%20Technologies/DKM%20Interactive/) | Game Development, Interactive Media & Immersive Experiences | **Created** |
 | [DHD Industrial/](./DGX%20Technologies/DHD%20Industrial/) | Industrial Design, Product Development & Manufacturing Technology | **Created** |
 | [DH Designs/](./DGX%20Technologies/DH%20Designs/) | Web Development, Software & Digital Design | **Created** |
 
-Each operating-brand directory currently contains a `README.md` describing its purpose and planned documentation. Additional files should be created inside the relevant brand directory rather than at the repository root.
+### DHRX Infrastructure documents
+
+| Document | Purpose | Status |
+|---|---|---|
+| [README.md](./DGX%20Technologies/DHRX%20Infrastructure/README.md) | Business workspace landing page and document navigation | **Created / maintained** |
+| [DHRX Infrastructure Business Strategy & Development Plan.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Business%20Strategy%20%26%20Development%20Plan.md) | Positioning, proposed service portfolio, target markets, contract acquisition, procurement readiness, portfolio, delivery framework, risks, and initial 90-day sequence | **Working draft** |
+
+The other operating-brand directories currently contain a `README.md` describing their purpose and planned documentation. Additional files should be created inside the relevant brand directory rather than at the repository root.
 
 ## Root-level documents
 
@@ -120,7 +128,7 @@ These shared areas belong under the parent-company workspace unless a later deci
 ## Directory and documentation conventions
 
 1. **Parent folder:** Company-wide identity, governance, and shared corporate planning belong in `DGX Technologies/`.
-2. **Operating brands:** Documents specific to DHRX Infrastructure, DKM Interactive, DHD Industrial, or DH Designs belong in that brand's directory.
+2. **Operating brands:** Documents specific to DHRX Infrastructure, DKM Interactive, DHD Industrial, or DH Designs belong in their respective directories.
 3. **Root:** Keep the repository root limited to repository-wide navigation and high-level entry-point documents.
 4. **Naming:** Use descriptive Markdown filenames. Use the business's established name for its directory; use consistent, readable filenames within it.
 5. **Status:** Distinguish **Approved**, **Working Draft**, **Planned**, and **Archived** material where status matters.
