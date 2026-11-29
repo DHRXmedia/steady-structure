@@ -10,6 +10,8 @@ This directory is the planning and documentation workspace for DHRX Infrastructu
 - [DHRX Infrastructure Capability Statement](./DHRX%20Infrastructure%20Capability%20Statement.md) — Working draft for procurement, client introductions, and teaming discussions; contains verification placeholders and is not approved for external distribution.
 - [DHRX Infrastructure Procurement & Contract Acquisition Strategy](./DHRX%20Infrastructure%20Procurement%20%26%20Contract%20Acquisition%20Strategy.md) — Research-based procurement roadmap covering Pennsylvania, SEPTA, PennDOT, Philadelphia, federal channels, APEX support, subcontracting, opportunity qualification, and a 90-day action sequence.
 
+- [DHRX Infrastructure Founder Experience & Technical Capability Inventory](./DHRX%20Infrastructure%20Founder%20Experience%20%26%20Technical%20Capability%20Inventory.md) — Internal template for documenting founder experience, project evidence, software proficiency, independent delivery capability, partner needs, professional authorization boundaries, and demonstration projects. Not for external distribution.
+
 ## Planned documentation
 
 - Validated service catalog and qualifications evidence.
