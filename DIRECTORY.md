@@ -16,23 +16,27 @@ steady-structure/
 |
 |-- Reference/
 |   |-- README.md
-|   \\-- DGX Technologies Business Funding & Certification Guide.md
-\-- DGX Technologies/
+|   `-- DGX Technologies Business Funding & Certification Guide.md
+|
+`-- DGX Technologies/
     |-- README.md
     |-- DGX Technologies Corporate Identity & Governance.md
     |
     |-- DHRX Infrastructure/
     |   |-- README.md
-    |   \-- DHRX Infrastructure Business Strategy & Development Plan.md
+    |   |-- DHRX Infrastructure Business Strategy & Development Plan.md
+    |   |-- DHRX Infrastructure Capability Statement.md
+    |   |-- DHRX Infrastructure Procurement & Contract Acquisition Strategy.md
+    |   `-- DHRX Infrastructure Founder Experience & Technical Capability Inventory.md
     |
     |-- DKM Interactive/
-    |   \-- README.md
+    |   `-- README.md
     |
     |-- DHD Industrial/
-    |   \-- README.md
+    |   `-- README.md
     |
-    \-- DH Designs/
-        \-- README.md
+    `-- DH Designs/
+        `-- README.md
 ```
 
 ## Shared reference workspace
