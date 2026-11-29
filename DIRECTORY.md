@@ -60,6 +60,7 @@ Each operating brand has its own directory under `DGX Technologies/`. These are 
 |---|---|---|
 | [README.md](./DGX%20Technologies/DHRX%20Infrastructure/README.md) | Business workspace landing page and document navigation | **Created / maintained** |
 | [DHRX Infrastructure Business Strategy & Development Plan.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Business%20Strategy%20%26%20Development%20Plan.md) | Positioning, proposed service portfolio, target markets, contract acquisition, procurement readiness, portfolio, delivery framework, risks, and initial 90-day sequence | **Working draft** |
+| [DHRX Infrastructure Capability Statement.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Capability%20Statement.md) | Draft company overview, candidate competencies, technical environment, differentiators, experience framework, teaming interests, and procurement-information placeholders | **Working draft — verification required before external use** |
 
 The other operating-brand directories currently contain a `README.md` describing their purpose and planned documentation. Additional files should be created inside the relevant brand directory rather than at the repository root.
 
