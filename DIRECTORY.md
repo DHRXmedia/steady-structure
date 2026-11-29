@@ -14,6 +14,9 @@ steady-structure/
 |-- DIRECTORY.md
 |-- DGX_TECHNOLOGIES_CORPORATE_STRUCTURE.md
 |
+|-- Reference/
+|   |-- README.md
+|   \\-- DGX Technologies Business Funding & Certification Guide.md
 \-- DGX Technologies/
     |-- README.md
     |-- DGX Technologies Corporate Identity & Governance.md
@@ -31,6 +34,17 @@ steady-structure/
     \-- DH Designs/
         \-- README.md
 ```
+
+## Shared reference workspace
+
+### [Reference/](./Reference/)
+
+Cross-company reference material for financing, certification, business support, and other research that may apply to multiple DGX operating brands.
+
+| Document | Purpose | Status |
+|---|---|---|
+| [README.md](./Reference/README.md) | Reference folder purpose and navigation | **Created** |
+| [DGX Technologies Business Funding & Certification Guide.md](./Reference/DGX%20Technologies%20Business%20Funding%20%26%20Certification%20Guide.md) | Working guide to SBA financing and contracting programs, DBE, Pennsylvania and Philadelphia capital channels, grants, and funding readiness | **Working research guide — checked November 29, 2026** |
 
 ## Parent company workspace
 
@@ -62,6 +76,7 @@ Each operating brand has its own directory under `DGX Technologies/`. These are 
 | [DHRX Infrastructure Business Strategy & Development Plan.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Business%20Strategy%20%26%20Development%20Plan.md) | Positioning, proposed service portfolio, target markets, contract acquisition, procurement readiness, portfolio, delivery framework, risks, and initial 90-day sequence | **Working draft** |
 | [DHRX Infrastructure Capability Statement.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Capability%20Statement.md) | Draft company overview, candidate competencies, technical environment, differentiators, experience framework, teaming interests, and procurement-information placeholders | **Working draft — verification required before external use** |
 | [DHRX Infrastructure Procurement & Contract Acquisition Strategy.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Procurement%20%26%20Contract%20Acquisition%20Strategy.md) | Research-based market-entry roadmap for APEX counseling, SEPTA, Pennsylvania procurement, PennDOT, Philadelphia, federal procurement, teaming, registrations, and opportunity screening | **Working strategy — research checked November 29, 2026** |
+| [DHRX Infrastructure Founder Experience & Technical Capability Inventory.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Founder%20Experience%20%26%20Technical%20Capability%20Inventory.md) | Internal inventory for founder experience, project evidence, software proficiency, delivery readiness, professional authorization boundaries, and demonstration projects | **Internal working template — founder input required** |
 
 The other operating-brand directories currently contain a `README.md` describing their purpose and planned documentation. Additional files should be created inside the relevant brand directory rather than at the repository root.
 
