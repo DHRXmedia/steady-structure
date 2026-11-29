@@ -8,10 +8,14 @@ This directory is the planning and documentation workspace for DHRX Infrastructu
 
 - [DHRX Infrastructure Business Strategy & Development Plan](./DHRX%20Infrastructure%20Business%20Strategy%20%26%20Development%20Plan.md) — Working strategy covering positioning, candidate services, target customers, contract acquisition, procurement readiness, portfolio development, delivery controls, and an initial 90-day sequence.
 
+## Current planning documents
+
+- [DHRX Infrastructure Capability Statement](./DHRX%20Infrastructure%20Capability%20Statement.md) — Working draft for procurement, client introductions, and teaming discussions; contains verification placeholders and is not approved for external distribution.
+
 ## Planned documentation
 
 - Service catalog and validated technical capabilities.
-- Capability statement and qualifications.
+- Validated service catalog and qualifications evidence.
 - Procurement registrations and opportunity pipeline.
 - Partnerships and subcontracting strategy.
 - Project delivery, quality assurance, and technical standards.
