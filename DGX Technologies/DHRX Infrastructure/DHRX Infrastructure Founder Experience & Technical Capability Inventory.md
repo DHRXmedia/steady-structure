@@ -1,7 +1,7 @@
 # DHRX Infrastructure — Founder Experience & Technical Capability Inventory
 
 **Document type:** Internal working inventory  
-**Status:** Initial template — founder input and evidence review required  
+**Status:** Founder role and ten BIM Manager responsibility areas confirmed; project examples, chronology, proficiency ratings, and evidence review remain in progress  
 **Prepared:** November 29, 2026  
 **Applies to:** DHRX Infrastructure, a DGX Technologies operating brand
 
@@ -59,14 +59,35 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 | Employer / organization (or confidential label) | Job title | Dates | Discipline / market | Responsibilities | Tools / methods | Leadership / team role | Evidence available |
 |---|---|---|---|---|---|---|---|
-| Pending | **BIM Manager** | Pending | Infrastructure & transportation | Founder confirms role; detailed project, program, standards, team, and delivery responsibilities to be documented | Autodesk / BIM ecosystem; exact project toolset to confirm | Management / leadership scope to confirm | Pending |
+| Pending | **BIM Manager** | Pending | Infrastructure & transportation | **Founder-confirmed responsibilities:** BIM standards and execution plans; multidisciplinary model coordination; managing / mentoring BIM teams; software and technology implementation; quality control and deliverable reviews; client / owner coordination; digital delivery and information management; construction-phase BIM and field coordination; automation and workflow development; resource planning, estimating, and BIM budgets. Project-specific examples, authority, scale, and outcomes remain to be documented. | Autodesk / BIM ecosystem; exact project toolset to confirm | Founder confirms management / mentoring, client / owner coordination, resource planning, estimating, and BIM budget responsibilities; team size and scope pending | Pending |
 | Pending | **BIM Coordinator** | Pending | Infrastructure / transportation / multidisciplinary design | Founder confirms role; exact coordination, model review, issue, and deliverable responsibilities to be documented | Autodesk / BIM ecosystem; exact toolset to confirm | Discipline / project coordination scope to confirm | Pending |
 | Pending | **Design Technologies Specialist** | Pending | Design technology / digital production | Founder confirms role and use of the previously listed software; implementation, support, standards, training, and automation responsibilities to confirm | Software listed in Section 5; actual role-specific tools to confirm | Firmwide / team support scope to confirm |
 | Pending | **Industrial Designer** | Pending | Product and tool design / manufacturing | Founder confirms creation of products and tools using CAD and CNC-related workflows; design-to-production scope to document | CAD / CNC; exact applications, machines, and processes to confirm | Independent design / production collaboration scope to confirm | Pending |
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
-### 3.2 Industry role benchmarks — research reference, not assumed personal duties
+### 3.2 BIM Manager responsibilities — founder-confirmed experience
+
+The founder has explicitly confirmed personally handling **all ten** responsibility areas below during BIM Manager experience in the infrastructure and transportation field. These are recorded as founder-reported professional experience. Specific project examples, dates, employer context, team size, budget values, software deployments, measurable outcomes, and supporting evidence have not yet been supplied and must be documented before external use.
+
+| Responsibility area | Confirmation | Details still to capture |
+|---|---|---|
+| BIM standards and execution plans | **Confirmed — personally handled** | Standards authored / maintained, BEPs, project scale, governance authority |
+| Multidisciplinary model coordination | **Confirmed — personally handled** | Disciplines, model federation, coordination process, issue / clash workflows |
+| Managing or mentoring BIM teams | **Confirmed — personally handled** | Team size, roles, direct reports vs. mentoring, locations / shifts |
+| Software and technology implementation | **Confirmed — personally handled** | Applications, deployment / configuration, adoption, training, outcomes |
+| Quality control and deliverable reviews | **Confirmed — personally handled** | QA procedures, review gates, acceptance criteria, submission types |
+| Client / owner coordination | **Confirmed — personally handled** | Client / owner interfaces, meetings, reporting, requirements management |
+| Digital delivery and information management | **Confirmed — personally handled** | CDE platforms, exchange formats, data standards, handover / asset information |
+| Construction-phase BIM and field coordination | **Confirmed — personally handled** | Site coordination, contractor interfaces, RFIs / issues, field model uses |
+| Automation and workflow development | **Confirmed — personally handled** | Tools / languages, workflows automated, validation, time / quality impact |
+| Resource planning, estimating, or BIM budgets | **Confirmed — personally handled** | Staffing plans, workload forecasts, estimates, budget responsibility / authority |
+
+**Scope and evidence note:** These confirmations establish that the founder personally performed the listed categories of work. They do not yet establish the size of programs managed, dollar value of budgets, number of staff supervised, project outcomes, or the founder's authority to approve or certify engineering deliverables. Do not invent or imply those details. Keep all quantitative claims pending until confirmed.
+
+**Additional founder details:** No additional narrative details were supplied with this confirmation; this subsection remains open for project examples and context.
+
+### 3.3 Industry role benchmarks — research reference, not assumed personal duties
 
 Public job descriptions and occupational references commonly describe the following responsibility areas. They help us ask the right questions about your actual work; they do **not** establish that you personally performed every item. We will mark each item confirmed, partially performed, not part of role, or needs clarification.
 
