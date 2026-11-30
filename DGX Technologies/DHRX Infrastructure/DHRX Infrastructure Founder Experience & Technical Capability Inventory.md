@@ -437,3 +437,9 @@ Specific projects, software platforms, schedule and cost data sources, model-to-
 The founder confirmed overseeing the development and/or implementation of automated BIM workflows using tools and approaches such as Dynamo, Python, APIs, scripts, and custom applications. The automation scope included repetitive task automation, data exchange, model validation, and reporting.
 
 Specific automations, tools and programming languages used in each case, whether solutions were personally authored or led through a team, integration endpoints, validation rules, deployment and maintenance practices, adoption scope, and measurable outcomes remain to be documented. Do not infer particular software integrations, code authorship, production scale, or quantified time/cost savings without further confirmation.
+
+## Enterprise and Asset-Lifecycle Systems Integration
+
+The founder confirmed overseeing integration of BIM information with asset-management systems, GIS databases, enterprise systems, and facilities-management platforms so asset owners could use project information throughout the asset lifecycle.
+
+Specific systems and platforms, interfaces and data-exchange methods, asset information schemas, data ownership and governance, commissioning and handover workflows, operations use cases, and measurable outcomes remain to be documented. Do not infer particular vendors, integration architecture, system-of-record authority, or quantified operational benefits without further confirmation.
