@@ -66,7 +66,11 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
-#### Client presentations and technical pursuit support
+#### End-to-end project delivery oversight
+
+The founder confirms overseeing BIM and digital engineering project delivery from initial planning through final handover. This responsibility included managing schedules, deliverables, quality, resources, and client expectations across the delivery lifecycle. Specific projects, contract scopes, delivery methods, project values, schedule or quality outcomes, handover requirements, and supporting evidence remain to be documented.
+
+### Client presentations and technical pursuit support
 
 The founder confirms participating in client presentations, interviews, demonstrations, and technical negotiations to explain proposed solutions and help secure project work. This experience complements proposal development and external stakeholder relationship management. Specific client engagements, presentation responsibilities, demonstrations, negotiation scope, role in pursuit outcomes, and supporting evidence remain to be documented.
 
