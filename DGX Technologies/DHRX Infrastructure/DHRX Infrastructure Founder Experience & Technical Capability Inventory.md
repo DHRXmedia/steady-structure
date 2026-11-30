@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### Common Data Environments and digital collaboration
+
+The founder confirms establishing and / or managing Common Data Environments (CDEs) and digital project collaboration platforms. Responsibilities included document control, model access and permissions, version management, and information exchange between project teams. Specific platforms, information standards, workflows, governance controls, project examples, and measurable outcomes remain to be documented.
+
 ### BIM clash detection and technical issue resolution
 
 The founder confirms managing the coordination and resolution of design clashes and technical issues using federated BIM models, clash-detection tools, issue-tracking systems, and coordination meetings. Specific software, clash-detection protocols, issue-prioritization methods, resolution workflows, project examples, and measurable outcomes remain to be documented.
