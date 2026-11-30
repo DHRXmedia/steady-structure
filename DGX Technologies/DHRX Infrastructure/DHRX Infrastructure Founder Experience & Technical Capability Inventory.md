@@ -66,7 +66,11 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
-#### Technology budget management
+#### External partnerships and stakeholder relationships
+
+The founder confirms involvement in developing and managing relationships with external engineering firms, consultants, technology vendors, and other organizations to support BIM and digital engineering initiatives. These relationships contributed to technology evaluation, implementation, coordination, and delivery. Specific organizations, relationship types, scopes of work, partnership agreements, and documented outcomes remain to be identified and verified.
+
+### Technology budget management
 
 The founder confirms experience managing technology budgets, including forecasting software and hardware costs, tracking expenditures, and recommending budget allocations across departments or projects. This work supported technology investment planning and leadership decisions. Specific budget sizes, fiscal periods, allocation authority, forecasting methods, expenditure controls, and documented financial outcomes remain to be established.
 
