@@ -431,3 +431,9 @@ Specific projects, capture equipment and software, internal versus subcontracted
 The founder confirmed overseeing the integration of BIM models with construction schedules and cost information, including 4D construction sequencing and 5D quantity and cost management.
 
 Specific projects, software platforms, schedule and cost data sources, model-to-schedule linkage methods, quantity takeoff and validation procedures, estimating/cost-control workflows, stakeholder roles, and measurable outcomes remain to be documented. Do not infer particular tools, quantified savings, estimating authority, or responsibility for contractual cost commitments without further confirmation.
+
+## BIM Automation and Workflow Development
+
+The founder confirmed overseeing the development and/or implementation of automated BIM workflows using tools and approaches such as Dynamo, Python, APIs, scripts, and custom applications. The automation scope included repetitive task automation, data exchange, model validation, and reporting.
+
+Specific automations, tools and programming languages used in each case, whether solutions were personally authored or led through a team, integration endpoints, validation rules, deployment and maintenance practices, adoption scope, and measurable outcomes remain to be documented. Do not infer particular software integrations, code authorship, production scale, or quantified time/cost savings without further confirmation.
