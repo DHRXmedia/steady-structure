@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### Project-specific BIM Execution Plans
+
+The founder confirms establishing and managing project-specific BIM Execution Plans (BEPs), including defining project BIM uses, roles and responsibilities, workflows, coordination procedures, information exchanges, and deliverable requirements. Specific BEP templates, standards frameworks, approval processes, project examples, and measurable outcomes remain to be documented.
+
 ### BIM model quality assurance and quality control
 
 The founder confirms overseeing BIM model quality assurance and quality control, including model audits, data validation, standards-compliance checks, deliverable reviews, and acceptance checks before submission to clients or owners. Specific QA/QC procedures, audit criteria, validation tools, acceptance thresholds, review records, project examples, and measurable outcomes remain to be documented.
