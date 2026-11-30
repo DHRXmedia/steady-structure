@@ -78,6 +78,10 @@ The founder confirms integrating BIM with GIS or geospatial information systems 
 
 ### Infrastructure and BIM data governance
 
+### Digital interoperability and information exchange
+
+The founder confirms establishing interoperability standards and workflows to support reliable exchange and use of digital information across software platforms, engineering disciplines, agencies, contractors, and project stakeholders. This included working with open data-exchange standards and formats and integration approaches such as IFC, COBie, LandXML, GIS formats, and APIs, as applicable to project requirements. Specific standards actually deployed, software-to-software integrations, exchange validation procedures, information mapping, stakeholder requirements, project examples, and measurable outcomes remain to be documented; the inventory does not assume that every listed format was used on every project.
+
 The founder confirms establishing data governance standards for infrastructure and BIM information, including data ownership, access permissions, security, data quality, retention, and consistency across departments and project teams. Specific governance policies, classification schemes, retention schedules, security controls, ownership assignments, approval authority, compliance reviews, platforms, project examples, and measurable outcomes remain to be documented. Do not imply certification to a particular information-security standard or formal regulatory compliance without verification.
 
 The founder confirms developing and/or overseeing dashboards and visualization tools that enabled agency leadership, project teams, and/or asset owners to monitor infrastructure performance, project status, asset conditions, and operational data. Specific dashboard platforms, data sources, indicators and metrics, user groups, refresh frequency, access controls, project examples, and measurable outcomes remain to be documented. Do not infer particular software, real-time capability, or quantified operational improvements without further confirmation.
