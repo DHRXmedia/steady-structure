@@ -479,3 +479,9 @@ Specific automations, tools and programming languages used in each case, whether
 The founder confirmed overseeing integration of BIM information with asset-management systems, GIS databases, enterprise systems, and facilities-management platforms so asset owners could use project information throughout the asset lifecycle.
 
 Specific systems and platforms, interfaces and data-exchange methods, asset information schemas, data ownership and governance, commissioning and handover workflows, operations use cases, and measurable outcomes remain to be documented. Do not infer particular vendors, integration architecture, system-of-record authority, or quantified operational benefits without further confirmation.
+
+## Workforce Development, Talent Pipelines, and Succession Planning
+
+The founder confirms overseeing workforce development and succession planning for BIM and digital-engineering teams. This included identifying future skill requirements, developing talent pipelines, mentoring emerging leaders, and preparing personnel for increasingly advanced technical and management roles. This complements the previously documented experience defining technical competencies and career-development paths, developing training programs and learning materials, and recruiting or assessing BIM/CAD/design-technology personnel.
+
+Specific workforce plans, pipeline and succession models, role-readiness criteria, mentoring arrangements, training outcomes, retention or promotion results, and examples of staff transitions into advanced roles remain to be documented. Do not imply guaranteed promotions, formal HR authority, or measured workforce outcomes without supporting evidence.
