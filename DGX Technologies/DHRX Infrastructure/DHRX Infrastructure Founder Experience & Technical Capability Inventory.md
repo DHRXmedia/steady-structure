@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### BIM and GIS / geospatial integration
+
+The founder confirms integrating BIM with GIS or geospatial information systems to support infrastructure planning, transportation networks, asset mapping, spatial analysis, and/or project coordination. Specific GIS platforms, data formats, coordinate reference systems, georeferencing methods, integration workflows, use cases, project examples, and measurable outcomes remain to be documented.
+
 ### Digital twins and operational digital representations
 
 The founder confirms leading and/or participating in the development of digital twins or operational digital representations of infrastructure assets, facilities, and/or transportation systems. The confirmed scope establishes experience in this capability area; the specific use of BIM, GIS, reality-capture data, sensors, connected data sources, integration architecture, platforms, asset types, project examples, operational use cases, and measurable outcomes remains to be documented. Do not imply that every listed data source or technology was used on every initiative.
