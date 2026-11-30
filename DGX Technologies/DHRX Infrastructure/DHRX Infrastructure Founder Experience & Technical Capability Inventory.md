@@ -66,7 +66,11 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
-#### External partnerships and stakeholder relationships
+#### Proposal and procurement support
+
+The founder confirms participating in the preparation and/or review of proposals, scopes of work, technical specifications, fee estimates, and responses to requests for proposals (RFPs) for engineering, infrastructure, and BIM-related services. This experience is relevant to defining technical approaches, understanding delivery requirements, and supporting pursuit decisions. The founder's specific role in each activity, proposal types, procurement stages, pricing authority, contract awards, and supporting examples remain to be documented.
+
+### External partnerships and stakeholder relationships
 
 The founder confirms involvement in developing and managing relationships with external engineering firms, consultants, technology vendors, and other organizations to support BIM and digital engineering initiatives. These relationships contributed to technology evaluation, implementation, coordination, and delivery. Specific organizations, relationship types, scopes of work, partnership agreements, and documented outcomes remain to be identified and verified.
 
