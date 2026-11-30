@@ -66,7 +66,11 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
-#### Proposal and procurement support
+#### Client presentations and technical pursuit support
+
+The founder confirms participating in client presentations, interviews, demonstrations, and technical negotiations to explain proposed solutions and help secure project work. This experience complements proposal development and external stakeholder relationship management. Specific client engagements, presentation responsibilities, demonstrations, negotiation scope, role in pursuit outcomes, and supporting evidence remain to be documented.
+
+### Proposal and procurement support
 
 The founder confirms participating in the preparation and/or review of proposals, scopes of work, technical specifications, fee estimates, and responses to requests for proposals (RFPs) for engineering, infrastructure, and BIM-related services. This experience is relevant to defining technical approaches, understanding delivery requirements, and supporting pursuit decisions. The founder's specific role in each activity, proposal types, procurement stages, pricing authority, contract awards, and supporting examples remain to be documented.
 
