@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### Digital twins and operational digital representations
+
+The founder confirms leading and/or participating in the development of digital twins or operational digital representations of infrastructure assets, facilities, and/or transportation systems. The confirmed scope establishes experience in this capability area; the specific use of BIM, GIS, reality-capture data, sensors, connected data sources, integration architecture, platforms, asset types, project examples, operational use cases, and measurable outcomes remains to be documented. Do not imply that every listed data source or technology was used on every initiative.
+
 ### BIM data for asset operations and lifecycle management
 
 The founder confirms working with asset owners and facilities-management teams to define how BIM data would support post-construction operations, including maintenance planning, asset tracking, lifecycle management, and future renovations. Specific asset data requirements, operations-system integrations, lifecycle workflows, owner standards, project examples, and measurable outcomes remain to be documented.
