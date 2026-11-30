@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### Digital project handover and asset information delivery
+
+The founder confirms managing the development and delivery of digital project handover packages, including final models, asset information, documentation, data validation, and transfer to owner operations or asset-management teams. Specific asset information schemas, handover formats, validation rules, owner requirements, platforms, project examples, and measurable outcomes remain to be documented.
+
 ### Stakeholder information exchange management
 
 The founder confirms managing information exchanges among project stakeholders, including defining the information each discipline was required to provide, delivery timing, and review and acceptance processes. Specific exchange schedules, information requirements, responsibility assignments, acceptance criteria, platforms, and project examples remain to be documented.
