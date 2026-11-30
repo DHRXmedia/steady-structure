@@ -66,7 +66,11 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
-#### Software licensing and vendor relationship management
+#### Technology budget management
+
+The founder confirms experience managing technology budgets, including forecasting software and hardware costs, tracking expenditures, and recommending budget allocations across departments or projects. This work supported technology investment planning and leadership decisions. Specific budget sizes, fiscal periods, allocation authority, forecasting methods, expenditure controls, and documented financial outcomes remain to be established.
+
+### Software licensing and vendor relationship management
 
 The founder confirms responsibility for managing software licensing and vendor relationships, including license allocation, contract renewals, vendor negotiations, and resolving vendor-related issues. This responsibility supported technology lifecycle management and continuity of software/platform access. Specific vendors, products, license counts, contract values, negotiation outcomes, and examples of resolved issues remain to be documented.
 
