@@ -76,6 +76,10 @@ The founder confirms integrating BIM with GIS or geospatial information systems 
 
 ### Operational dashboards and visualization
 
+### Infrastructure and BIM data governance
+
+The founder confirms establishing data governance standards for infrastructure and BIM information, including data ownership, access permissions, security, data quality, retention, and consistency across departments and project teams. Specific governance policies, classification schemes, retention schedules, security controls, ownership assignments, approval authority, compliance reviews, platforms, project examples, and measurable outcomes remain to be documented. Do not imply certification to a particular information-security standard or formal regulatory compliance without verification.
+
 The founder confirms developing and/or overseeing dashboards and visualization tools that enabled agency leadership, project teams, and/or asset owners to monitor infrastructure performance, project status, asset conditions, and operational data. Specific dashboard platforms, data sources, indicators and metrics, user groups, refresh frequency, access controls, project examples, and measurable outcomes remain to be documented. Do not infer particular software, real-time capability, or quantified operational improvements without further confirmation.
 
 The founder confirms establishing and/or overseeing integration of BIM and digital twin environments with real-time or operational data feeds, including sources such as IoT sensors, equipment telemetry, traffic or transit systems, environmental monitoring, and operational databases. The specific feeds and systems used on each initiative, integration methods, data frequency and reliability controls, cybersecurity and access controls, operational use cases, project examples, and measurable outcomes remain to be documented. Do not imply that every listed data source was used on every initiative.
