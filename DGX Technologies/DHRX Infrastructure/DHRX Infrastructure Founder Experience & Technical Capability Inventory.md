@@ -86,6 +86,10 @@ The founder confirms integrating BIM with GIS or geospatial information systems 
 
 ### Enterprise BIM and digital-engineering maturity
 
+### Innovation, research, and emerging technology
+
+The founder confirms developing or overseeing innovation and research initiatives to evaluate emerging technologies and improve infrastructure delivery. Areas included piloting new tools, testing AI and automation, exploring digital twins, and assessing new engineering methods. Specific pilots, research questions, technologies tested, evaluation criteria, collaborators, implementation decisions, intellectual property, and demonstrated outcomes remain to be documented. This entry does not assume that every explored technology reached production deployment.
+
 The founder confirms establishing or overseeing enterprise-wide BIM and digital-engineering maturity assessments. This work included evaluating departmental capabilities, identifying gaps, setting improvement priorities, and developing phased roadmaps to advance organizational maturity. Specific assessment frameworks, maturity dimensions and scoring methods, baseline findings, target states, roadmap phases, governance and ownership, reassessment cadence, and measured progress remain to be documented.
 
 The founder confirms leading organizational change management when introducing new technology and BIM processes. This included communicating changes, securing stakeholder support, addressing resistance, training teams, and monitoring adoption across the organization. Specific change-management frameworks, stakeholder groups, communications plans, adoption measures, resistance-resolution examples, training participation, and demonstrated outcomes remain to be documented.
