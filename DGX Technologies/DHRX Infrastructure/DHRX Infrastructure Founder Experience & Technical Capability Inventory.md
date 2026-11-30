@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### Stakeholder information exchange management
+
+The founder confirms managing information exchanges among project stakeholders, including defining the information each discipline was required to provide, delivery timing, and review and acceptance processes. Specific exchange schedules, information requirements, responsibility assignments, acceptance criteria, platforms, and project examples remain to be documented.
+
 ### Project-specific BIM Execution Plans
 
 The founder confirms establishing and managing project-specific BIM Execution Plans (BEPs), including defining project BIM uses, roles and responsibilities, workflows, coordination procedures, information exchanges, and deliverable requirements. Specific BEP templates, standards frameworks, approval processes, project examples, and measurable outcomes remain to be documented.
