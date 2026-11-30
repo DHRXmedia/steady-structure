@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### BIM data for asset operations and lifecycle management
+
+The founder confirms working with asset owners and facilities-management teams to define how BIM data would support post-construction operations, including maintenance planning, asset tracking, lifecycle management, and future renovations. Specific asset data requirements, operations-system integrations, lifecycle workflows, owner standards, project examples, and measurable outcomes remain to be documented.
+
 ### Digital project handover and asset information delivery
 
 The founder confirms managing the development and delivery of digital project handover packages, including final models, asset information, documentation, data validation, and transfer to owner operations or asset-management teams. Specific asset information schemas, handover formats, validation rules, owner requirements, platforms, project examples, and measurable outcomes remain to be documented.
