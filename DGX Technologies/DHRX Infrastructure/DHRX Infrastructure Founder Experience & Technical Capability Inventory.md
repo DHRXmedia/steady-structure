@@ -419,3 +419,9 @@ Do not store confidential employer files, customer records, credentials, or rest
 - [ ] Capability statement reconciled to this inventory.
 
 **Control note:** This inventory is an internal planning aid. It is not a substitute for legal, accounting, insurance, licensing, procurement, or professional review.
+
+## Reality Capture and Existing-Conditions Integration
+
+The founder confirmed overseeing reality-capture workflows, including laser scanning, drone imagery, photogrammetry, and point-cloud processing, to establish existing conditions and incorporate captured information into BIM and digital-engineering models.
+
+Specific projects, capture equipment and software, internal versus subcontracted execution, processing and registration methods, accuracy requirements, coordinate-control procedures, quality checks, deliverable formats, asset types, and measurable outcomes remain to be documented. Do not assume every listed capture method was used on every project or that the founder personally operated all capture equipment.
