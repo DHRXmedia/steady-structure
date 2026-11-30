@@ -74,6 +74,10 @@ The founder confirms integrating BIM with GIS or geospatial information systems 
 
 ### Real-time operational data integration
 
+### Operational dashboards and visualization
+
+The founder confirms developing and/or overseeing dashboards and visualization tools that enabled agency leadership, project teams, and/or asset owners to monitor infrastructure performance, project status, asset conditions, and operational data. Specific dashboard platforms, data sources, indicators and metrics, user groups, refresh frequency, access controls, project examples, and measurable outcomes remain to be documented. Do not infer particular software, real-time capability, or quantified operational improvements without further confirmation.
+
 The founder confirms establishing and/or overseeing integration of BIM and digital twin environments with real-time or operational data feeds, including sources such as IoT sensors, equipment telemetry, traffic or transit systems, environmental monitoring, and operational databases. The specific feeds and systems used on each initiative, integration methods, data frequency and reliability controls, cybersecurity and access controls, operational use cases, project examples, and measurable outcomes remain to be documented. Do not imply that every listed data source was used on every initiative.
 
 The founder confirms leading and/or participating in the development of digital twins or operational digital representations of infrastructure assets, facilities, and/or transportation systems using a combination of relevant digital-engineering data sources and technologies, including BIM, GIS, reality-capture data, sensors, and/or other connected data sources. The specific technologies and data sources used on each initiative, integration architecture, platforms, asset types, project examples, operational use cases, and measurable outcomes remain to be documented. Do not imply that every listed data source or technology was used on every initiative.
