@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### BIM model quality assurance and quality control
+
+The founder confirms overseeing BIM model quality assurance and quality control, including model audits, data validation, standards-compliance checks, deliverable reviews, and acceptance checks before submission to clients or owners. Specific QA/QC procedures, audit criteria, validation tools, acceptance thresholds, review records, project examples, and measurable outcomes remain to be documented.
+
 ### BIM deliverable requirements across project phases
 
 The founder confirms defining and managing BIM deliverable requirements throughout project phases, including design development, construction documentation, construction coordination, as-built information, and final asset handover. Specific level-of-information requirements, deliverable schedules, acceptance criteria, asset data specifications, project examples, and measurable outcomes remain to be documented.
