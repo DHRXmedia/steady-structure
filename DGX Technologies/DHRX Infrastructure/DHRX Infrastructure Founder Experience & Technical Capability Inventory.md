@@ -72,6 +72,10 @@ The founder confirms integrating BIM with GIS or geospatial information systems 
 
 ### Digital twins and operational digital representations
 
+### Real-time operational data integration
+
+The founder confirms establishing and/or overseeing integration of BIM and digital twin environments with real-time or operational data feeds, including sources such as IoT sensors, equipment telemetry, traffic or transit systems, environmental monitoring, and operational databases. The specific feeds and systems used on each initiative, integration methods, data frequency and reliability controls, cybersecurity and access controls, operational use cases, project examples, and measurable outcomes remain to be documented. Do not imply that every listed data source was used on every initiative.
+
 The founder confirms leading and/or participating in the development of digital twins or operational digital representations of infrastructure assets, facilities, and/or transportation systems using a combination of relevant digital-engineering data sources and technologies, including BIM, GIS, reality-capture data, sensors, and/or other connected data sources. The specific technologies and data sources used on each initiative, integration architecture, platforms, asset types, project examples, operational use cases, and measurable outcomes remain to be documented. Do not imply that every listed data source or technology was used on every initiative.
 
 ### BIM data for asset operations and lifecycle management
