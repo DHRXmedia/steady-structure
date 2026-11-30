@@ -425,3 +425,9 @@ Do not store confidential employer files, customer records, credentials, or rest
 The founder confirmed overseeing reality-capture workflows, including laser scanning, drone imagery, photogrammetry, and point-cloud processing, to establish existing conditions and incorporate captured information into BIM and digital-engineering models.
 
 Specific projects, capture equipment and software, internal versus subcontracted execution, processing and registration methods, accuracy requirements, coordinate-control procedures, quality checks, deliverable formats, asset types, and measurable outcomes remain to be documented. Do not assume every listed capture method was used on every project or that the founder personally operated all capture equipment.
+
+## 4D Construction Sequencing and 5D Cost Integration
+
+The founder confirmed overseeing the integration of BIM models with construction schedules and cost information, including 4D construction sequencing and 5D quantity and cost management.
+
+Specific projects, software platforms, schedule and cost data sources, model-to-schedule linkage methods, quantity takeoff and validation procedures, estimating/cost-control workflows, stakeholder roles, and measurable outcomes remain to be documented. Do not infer particular tools, quantified savings, estimating authority, or responsibility for contractual cost commitments without further confirmation.
