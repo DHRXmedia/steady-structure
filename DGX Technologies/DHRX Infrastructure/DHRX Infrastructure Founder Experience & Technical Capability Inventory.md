@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### BIM deliverable requirements across project phases
+
+The founder confirms defining and managing BIM deliverable requirements throughout project phases, including design development, construction documentation, construction coordination, as-built information, and final asset handover. Specific level-of-information requirements, deliverable schedules, acceptance criteria, asset data specifications, project examples, and measurable outcomes remain to be documented.
+
 ### BIM information standards and delivery protocols
 
 The founder confirms establishing and enforcing BIM information standards, including naming conventions, folder structures, model breakdowns, file-exchange formats, metadata requirements, and model delivery protocols. Specific standards frameworks, project requirements, validation rules, implementation examples, and measurable compliance outcomes remain to be documented.
