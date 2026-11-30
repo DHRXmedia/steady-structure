@@ -66,7 +66,11 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
-#### Technology lifecycle management
+#### Software licensing and vendor relationship management
+
+The founder confirms responsibility for managing software licensing and vendor relationships, including license allocation, contract renewals, vendor negotiations, and resolving vendor-related issues. This responsibility supported technology lifecycle management and continuity of software/platform access. Specific vendors, products, license counts, contract values, negotiation outcomes, and examples of resolved issues remain to be documented.
+
+### Technology lifecycle management
 
 The founder confirms responsibility for managing technology through its post-implementation lifecycle, including software upgrades, platform maintenance, version transitions, renewals, and evaluating when technologies should be replaced or retired. This lifecycle responsibility complements the founder's earlier work evaluating platforms, developing technology roadmaps, and overseeing implementation. Specific platforms, lifecycle schedules, renewal decisions, upgrade projects, retirement criteria, budgets, and documented outcomes remain to be recorded.
 
