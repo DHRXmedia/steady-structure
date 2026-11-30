@@ -72,6 +72,10 @@ The founder has explicitly confirmed personally handling **all ten** responsibil
 
 The founder confirms overseeing technology implementation after leadership approval. This included tracking implementation progress, resolving issues that arose during rollout, and ensuring that teams adopted the new technology and associated workflows. This is recorded as founder-reported experience; specific implementations, governance and reporting cadence, issue-resolution examples, adoption measures, stakeholder responsibilities, and verified outcomes remain to be documented.
 
+### 3.6 Before-and-after performance measurement
+
+The founder confirms measuring performance before and after technology implementation to assess whether established success criteria were achieved. This records experience with comparative, pre- and post-implementation evaluation. The specific baseline and post-implementation measures, data sources, comparison periods, analysis methods, findings, and supporting evidence remain to be documented; no quantified impact is claimed at this stage.
+
 ### 3.5 Technology implementation success criteria and evaluation
 
 The founder confirms establishing measurable success criteria to evaluate whether technology implementations achieved their intended objectives. The evaluation areas discussed include productivity improvements, cost reductions, improved quality, and faster project delivery. This records the founder's experience defining outcome measures; the specific metrics, baselines, targets, data sources, measurement periods, reporting methods, and verified results remain to be documented. No quantified savings or performance improvements are claimed at this stage.
