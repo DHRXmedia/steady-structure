@@ -84,6 +84,10 @@ The founder confirms integrating BIM with GIS or geospatial information systems 
 
 ### Organizational change management and technology adoption
 
+### Enterprise BIM and digital-engineering maturity
+
+The founder confirms establishing or overseeing enterprise-wide BIM and digital-engineering maturity assessments. This work included evaluating departmental capabilities, identifying gaps, setting improvement priorities, and developing phased roadmaps to advance organizational maturity. Specific assessment frameworks, maturity dimensions and scoring methods, baseline findings, target states, roadmap phases, governance and ownership, reassessment cadence, and measured progress remain to be documented.
+
 The founder confirms leading organizational change management when introducing new technology and BIM processes. This included communicating changes, securing stakeholder support, addressing resistance, training teams, and monitoring adoption across the organization. Specific change-management frameworks, stakeholder groups, communications plans, adoption measures, resistance-resolution examples, training participation, and demonstrated outcomes remain to be documented.
 
 The founder confirms leading or overseeing cybersecurity and technology-risk coordination for BIM and digital-engineering environments, working with IT teams on secure access, system permissions, data protection, backups, disaster recovery, and incident response. Specific security policies, technical controls, backup and recovery objectives, incident-response responsibilities, audits, standards or certifications, and project examples remain to be documented. This entry records coordination and oversight experience; it does not imply that the founder personally served as a cybersecurity specialist or held formal security-authority responsibilities.
