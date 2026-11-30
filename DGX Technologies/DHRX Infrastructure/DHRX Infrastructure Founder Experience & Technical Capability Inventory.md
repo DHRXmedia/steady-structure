@@ -1,7 +1,7 @@
 # DHRX Infrastructure — Founder Experience & Technical Capability Inventory
 
 **Document type:** Internal working inventory  
-**Status:** Founder role and ten BIM Manager responsibility areas confirmed, including cross-organizational BIM governance reviews, corrective actions, leadership reporting, and documented leadership decisions involving technology investment approvals and BIM governance structure; project examples, chronology, proficiency ratings, and evidence review remain in progress  
+**Status:** Founder role and ten BIM Manager responsibility areas confirmed, including cross-organizational BIM governance reviews, corrective actions, leadership reporting, technology investment and implementation oversight, and confirmation of measurable technology success criteria; project examples, chronology, proficiency ratings, specific metrics, outcomes, and evidence review remain in progress  
 **Prepared:** November 29, 2026  
 **Applies to:** DHRX Infrastructure, a DGX Technologies operating brand
 
@@ -71,6 +71,10 @@ The founder has explicitly confirmed personally handling **all ten** responsibil
 ### 3.4 Technology implementation oversight and adoption
 
 The founder confirms overseeing technology implementation after leadership approval. This included tracking implementation progress, resolving issues that arose during rollout, and ensuring that teams adopted the new technology and associated workflows. This is recorded as founder-reported experience; specific implementations, governance and reporting cadence, issue-resolution examples, adoption measures, stakeholder responsibilities, and verified outcomes remain to be documented.
+
+### 3.5 Technology implementation success criteria and evaluation
+
+The founder confirms establishing measurable success criteria to evaluate whether technology implementations achieved their intended objectives. The evaluation areas discussed include productivity improvements, cost reductions, improved quality, and faster project delivery. This records the founder's experience defining outcome measures; the specific metrics, baselines, targets, data sources, measurement periods, reporting methods, and verified results remain to be documented. No quantified savings or performance improvements are claimed at this stage.
 
 ### 3.3 Technology implementation planning
 
