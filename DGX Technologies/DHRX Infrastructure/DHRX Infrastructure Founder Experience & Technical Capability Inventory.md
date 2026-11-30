@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### Multidisciplinary technical coordination
+
+The founder confirms managing coordination among multiple technical disciplines, including civil, structural, architectural, mechanical, electrical, and systems teams, to resolve design conflicts and support integrated project delivery. Specific project examples, coordination protocols, issue-resolution methods, discipline interfaces, tools, and measurable outcomes remain to be documented.
+
 #### End-to-end project delivery oversight
 
 The founder confirms overseeing BIM and digital engineering project delivery from initial planning through final handover. This responsibility included managing schedules, deliverables, quality, resources, and client expectations across the delivery lifecycle. Specific projects, contract scopes, delivery methods, project values, schedule or quality outcomes, handover requirements, and supporting evidence remain to be documented.
