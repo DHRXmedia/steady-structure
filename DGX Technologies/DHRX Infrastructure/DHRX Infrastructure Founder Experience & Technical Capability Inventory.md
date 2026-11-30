@@ -66,6 +66,10 @@ Add one row for each relevant role, including employment, consulting, contract, 
 
 Do not include confidential employer information in public materials. If necessary, use a neutral description such as "regional transportation agency project" until disclosure permission is confirmed.
 
+### BIM information standards and delivery protocols
+
+The founder confirms establishing and enforcing BIM information standards, including naming conventions, folder structures, model breakdowns, file-exchange formats, metadata requirements, and model delivery protocols. Specific standards frameworks, project requirements, validation rules, implementation examples, and measurable compliance outcomes remain to be documented.
+
 ### Common Data Environments and digital collaboration
 
 The founder confirms establishing and / or managing Common Data Environments (CDEs) and digital project collaboration platforms. Responsibilities included document control, model access and permissions, version management, and information exchange between project teams. Specific platforms, information standards, workflows, governance controls, project examples, and measurable outcomes remain to be documented.
