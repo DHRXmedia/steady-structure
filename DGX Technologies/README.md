@@ -26,7 +26,7 @@ DGX TECHNOLOGICAL GROUP, INC.
 \-- DH Designs, LLC
 ```
 
-This is the founder-confirmed planning structure, not a statement that the entities have been legally formed or registered. Name availability, ownership, formation sequence, tax treatment, governance, and intercompany arrangements require professional review.
+This is the founder-confirmed planning structure. The founder intends DGX TECHNOLOGICAL GROUP, INC. to own **100% of the membership interests in each LLC**, making all five wholly owned subsidiaries. This is a planning decision, not a statement that the entities have been legally formed, registered, or that ownership has been legally established. Name availability, formation sequence, tax treatment, governance, capitalization, and intercompany arrangements require professional review.
 
 ## Corporate foundation
 
