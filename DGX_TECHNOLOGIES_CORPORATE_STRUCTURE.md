@@ -81,7 +81,7 @@ The founder has confirmed the intended structure of five LLC subsidiaries beneat
 | **DHRX Infrastructure, LLC** | Infrastructure technology and digital engineering |
 | **DKM Interactive, LLC** | Game development and immersive experiences |
 | **DHD Industrial, LLC** | Industrial design and manufacturing technology |
-| **DH Designs, LLC** | Web development, software, and digital design |
+| **DH Designs, LLC** | Web development, software, graphic design, branding, and digital design |
 
 Each subsidiary should have its own service definition, target customers, portfolio, business-development plan, delivery standards, contracts, and financial performance tracking. The subsidiaries may collaborate on integrated projects when their capabilities complement one another.
 
@@ -153,7 +153,7 @@ Manufacturing, machining, product certification, and safety-critical engineering
 
 ### 4.4 DH Designs
 
-**Positioning:** Web Development, Software & Digital Design.
+**Positioning:** Web Development, Software, Graphic Design & Digital Design.
 
 **Purpose:** Design and develop digital products, websites, applications, and communication experiences for organizations and businesses.
 
@@ -166,7 +166,9 @@ Manufacturing, machining, product certification, and safety-critical engineering
 - Front-end and back-end development.
 - Python and JavaScript development.
 - Workflow automation and systems integration.
-- Graphic design, branding, and digital media.
+- Graphic design, brand identity, logos, visual systems, and brand guidelines.
+- Marketing and communications collateral, presentations, layouts, and digital graphics.
+- Digital media and visual assets supporting websites, applications, campaigns, and other communications.
 - Digital product strategy and prototyping.
 
 **Target customers:** Businesses, startups, public and private organizations, institutions, entrepreneurs, and other operating brands within the DGX group.
