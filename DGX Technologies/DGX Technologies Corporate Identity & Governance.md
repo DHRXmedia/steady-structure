@@ -286,6 +286,34 @@ This positioning is not a claim that the consultancy can replace licensed profes
 7. **Traceability and reversibility.** Preserve source records, document changes, test outcomes, maintain backups, and plan rollback where appropriate.
 8. **Continuous validation.** Verify that improvements work in the real environment and continue to meet the project's needs over time.
 
+### Foundational engagement — Project Intelligence and Recovery Assessment
+
+The founder has approved the **Project Intelligence and Recovery Assessment** as the proposed foundational engagement for this consultancy. It is the structured starting point for understanding a project before recommending substantial repair, redevelopment, automation, or AI adoption.
+
+The assessment is intended to examine the project as a connected ecosystem—not merely inspect a codebase, BIM model, or software tool in isolation. Its scope should be tailored to the engagement and may include:
+
+1. **Purpose and desired outcomes** — project intent, business objectives, user needs, success criteria, constraints, and current pain points.
+2. **People and decision context** — stakeholders, roles, domain expertise, decision rights, responsibilities, communication, and approval paths.
+3. **Processes and governance** — workflows, standards, controls, handoffs, change management, documentation practices, and operating procedures.
+4. **Information and technical assets** — models, drawings, datasets, code, repositories, documentation, configurations, integrations, and dependencies.
+5. **Platforms and technology** — software, infrastructure, cloud services, vendors, licenses, AI systems, and technology lifecycle considerations.
+6. **Quality, risk, and resilience** — defects, technical debt, data quality, security and privacy concerns, compliance obligations, maintainability, backup and recovery, and operational risks.
+7. **AI use and output reliability** — where AI is used, what information and assumptions it relies on, how outputs are checked, and where human review or domain expertise is required.
+8. **Lifecycle and future readiness** — support, ownership, handover, scalability, maintainability, future development, and operational continuity.
+
+The assessment should produce a clear, client-readable set of deliverables, proportionate to the engagement:
+
+- An executive summary and current-state overview.
+- A project ecosystem map showing key people, systems, information, workflows, and dependencies.
+- An evidence-based findings register that distinguishes verified facts, observations, assumptions, and items requiring further investigation.
+- A prioritized risk, issue, and opportunity register.
+- A recommended recovery and improvement roadmap, organized by urgency, value, dependencies, effort, and risk.
+- Recommended next steps, decision points, specialist needs, and potential implementation scopes.
+
+The assessment must not imply that every issue can be identified without access to relevant people, systems, records, and environments. Findings should state their evidence, limitations, confidence, and any areas not assessed. The client should retain authority over business decisions and acceptance of proposed changes. Regulated or specialist matters must be referred to appropriately qualified professionals.
+
+This assessment is a proposed service framework to develop and validate. Detailed templates, interview guides, evidence standards, scoring methods, report formats, pricing, exclusions, and acceptance criteria remain to be designed.
+
 ### Responsible delivery principles
 
 AI-generated or AI-assisted changes must be reviewed, tested, documented, and approved through an appropriate human-controlled process. Client code, models, credentials, personal information, infrastructure data, and confidential project materials must only be processed in tools and environments authorized by the client and contract. Establish source-control practices, backups, rollback plans, test coverage, security review, data-handling rules, and clear ownership of deliverables. Do not promise that AI can safely or automatically repair every project.
@@ -295,4 +323,4 @@ AI-generated or AI-assisted changes must be reviewed, tested, documented, and ap
 **Status:** Founder-proposed mission; concept development and market validation required.  
 **Organizational home:** DGX Technologies parent-level initiative, initially leveraging DHRX Infrastructure and DH Designs.  
 **Brand / legal status:** No new brand or legal entity approved.  
-**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Positioning confirmed by founder:** Technology-independent, ecosystem-oriented consultancy grounded in Decision and Context Engineering, with human judgment and accountable expertise mediating between people, processes, project information, technical systems, and AI.  \n**Open design questions:** Precise cleanup problems, engagement types, service boundaries, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
+**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Positioning confirmed by founder:** Technology-independent, ecosystem-oriented consultancy grounded in Decision and Context Engineering, with human judgment and accountable expertise mediating between people, processes, project information, technical systems, and AI.  \n**Foundational engagement confirmed by founder:** Project Intelligence and Recovery Assessment — a whole-ecosystem assessment that establishes an evidence-based current-state understanding, identifies risks and opportunities, and produces a prioritized recovery and improvement roadmap.  \n**Open design questions:** Precise cleanup problems, engagement types, service boundaries, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
