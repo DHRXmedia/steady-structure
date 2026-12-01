@@ -54,7 +54,8 @@ steady-structure/
     |   `-- DHRX Infrastructure Founder Experience & Technical Capability Inventory.md
     |
     |-- DKM Interactive/
-    |   `-- README.md
+    |   |-- README.md
+    |   `-- DKM Interactive Business Strategy & Development Plan.md
     |
     |-- DHD Industrial/
     |   `-- README.md
