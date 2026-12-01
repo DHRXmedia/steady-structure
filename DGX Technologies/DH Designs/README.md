@@ -1,6 +1,8 @@
 # DH Designs, LLC
 
-**Focus:** Web Development, Software & Digital Design.
+**Focus:** Web Development, Software, Graphic Design & Digital Design.
+
+DH Designs combines software and web capabilities with visual communication and creative design services. Its graphic-design offering may include brand identity, logos, visual systems, marketing collateral, presentations, layouts, digital graphics, and related design production, alongside the company's web, application, and software work.
 
 This directory is the planning and documentation workspace for **DH Designs, LLC**, a proposed operating subsidiary of DGX TECHNOLOGICAL GROUP, INC.
 
