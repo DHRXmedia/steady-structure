@@ -203,14 +203,32 @@ For wayfinding engagements, also define responsibility for source information, d
 
 DH Designs is intended to be a wholly owned LLC subsidiary of DGX TECHNOLOGICAL GROUP, INC., subject to legal formation and documentation.
 
-Potential group collaboration:
+### Operating model and division of responsibility
 
-- **DGX Technologies, LLC:** technology strategy, Decision and Context Engineering, AI-assisted workflows, automation, and technology assessment.
-- **DHRX Infrastructure, LLC:** infrastructure-sector context, transportation and public-agency relationships, digital engineering, and coordination on infrastructure wayfinding opportunities.
-- **DKM Interactive, LLC:** interactive experiences, real-time 3D, immersive navigation, simulations, and digital demonstrations.
-- **DHD Industrial, LLC:** physical product design, fabrication coordination, fixtures, hardware, and potential physical components of wayfinding systems.
+DH Designs will lead the design, communication, and user-experience aspects of integrated engagements. It may act as the client-facing design lead or coordinate a multidisciplinary delivery team where the project requires capabilities across multiple subsidiaries. Each subsidiary remains responsible for its own professional scope, technical decisions, deliverables, quality controls, and contractual obligations.
 
-These relationships create opportunities for integrated proposals, but each company should retain clear scopes, pricing, responsibilities, contractual boundaries, and IP arrangements. In particular, DH Designs' wayfinding work may coordinate with DHRX Infrastructure or DHD Industrial without absorbing their distinct engineering or manufacturing responsibilities.
+The intended collaboration model is:
+
+- **DH Designs, LLC — Design and experience lead:** brand identity, graphic design, visual communication, web and software design/development, UX/UI, information architecture, wayfinding strategy, physical/digital navigation experience, and coordination of the overall design system.
+- **DGX Technologies, LLC — Technology strategy and assurance:** Decision and Context Engineering, technology architecture and advisory, AI and automation strategy, technology assessment, and independent review of complex technology decisions.
+- **DHRX Infrastructure, LLC — Infrastructure and engineering context:** transportation and public-infrastructure knowledge, digital engineering and BIM, infrastructure coordination, owner/agency context, and specialist infrastructure delivery.
+- **DKM Interactive, LLC — Interactive and immersive technology:** interactive applications, real-time 3D, simulations, immersive environments, and advanced digital experiences.
+- **DHD Industrial, LLC — Physical product and manufacturing:** industrial and product design, physical components, fixtures, hardware concepts, prototyping, manufacturing technology, and fabrication coordination.
+
+For a complete-system wayfinding engagement, DH Designs may lead discovery, user journeys, information hierarchy, visual language, maps, signage design intent, digital interfaces, and overall experience coordination. DHRX Infrastructure may contribute transportation/infrastructure context and engineering coordination; DKM Interactive may develop interactive or immersive navigation experiences; DHD Industrial may support physical components and fabrication coordination; and DGX Technologies may advise on the wider technology ecosystem, decision framework, and assurance needs.
+
+### Collaboration controls
+
+Group collaboration does not mean that one subsidiary automatically assumes another's responsibilities. For each engagement:
+
+- Identify the contracting entity and client relationship lead.
+- Define each subsidiary's scope, deliverables, decision rights, dependencies, schedule, and acceptance criteria.
+- Establish intercompany pricing, cost allocation, invoicing, insurance, and risk responsibilities.
+- Document ownership and licensing of pre-existing, newly created, reusable, client-owned, and third-party intellectual property.
+- Identify required professional qualifications, specialist reviews, permits, and approvals.
+- Make clear which work is performed by the subsidiary, another group company, or an external qualified partner.
+
+The group may present an integrated solution to a client, but proposals and agreements should preserve the legal and operational boundaries of each entity. The parent company may provide group-level oversight and shared services under appropriately documented arrangements.
 
 ## 11. Principal risks and controls
 
