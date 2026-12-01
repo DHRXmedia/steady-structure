@@ -327,6 +327,35 @@ The assessment must not imply that every issue can be identified without access 
 
 This assessment is a proposed service framework to develop and validate. Detailed templates, interview guides, evidence standards, scoring methods, report formats, pricing, exclusions, and acceptance criteria remain to be designed.
 
+### Follow-on service — Project Recovery and Implementation
+
+The founder has confirmed that DGX should offer a follow-on **Project Recovery and Implementation** service for clients who choose to proceed after an assessment. This is a distinct, optional engagement—not an automatic extension of the assessment.
+
+Depending on the approved roadmap and DGX's verified capabilities, implementation may include:
+- BIM model, drawing, data, and file cleanup or restructuring.
+- Software codebase assessment follow-through, debugging, refactoring, stabilization, and modernization.
+- Repair of workflows, integrations, configurations, and information exchanges.
+- Development or improvement of standards, governance, documentation, and quality controls.
+- AI-assisted automation, development, analysis, and workflow improvements with human review.
+- Testing, validation, security coordination, deployment support, and controlled transition to operations.
+- Knowledge transfer, training, handover documentation, and recommendations for ongoing maintenance.
+
+Each implementation engagement must be separately scoped and authorized. Its agreement should define the specific outcomes, deliverables, schedule, fees, dependencies, client responsibilities, access and security requirements, acceptance tests, change-control process, warranty or support boundaries, and exclusions.
+
+DGX should accept responsibility only for the work and deliverables it has explicitly agreed to perform and is qualified and resourced to deliver. The client retains ownership of its business decisions and designated approvals. Work requiring licensed professional judgment, specialist security authority, or other regulated expertise must be performed with appropriately qualified and authorized professionals.
+
+The assessment and implementation stages should remain commercially and contractually distinct. A client may purchase the assessment and stop there, implement the roadmap internally, select another provider, or separately engage DGX for some or all of the approved work. The assessment must not be biased toward creating implementation work for DGX.
+
+### Proposed engagement lifecycle
+
+1. **Discover and qualify** — Understand the initial concern, project ownership, desired outcome, fit, and whether DGX can responsibly assess the work.
+2. **Assess** — Conduct the paid Project Intelligence and Recovery Assessment and deliver the findings and roadmap.
+3. **Decide** — The client reviews the findings and chooses whether, when, and how to proceed.
+4. **Scope and authorize** — Define an implementation statement of work for the selected priorities, with explicit responsibilities, costs, risks, and acceptance criteria.
+5. **Recover and improve** — Carry out approved work using controlled changes, appropriate reviews, testing, and documented decisions.
+6. **Validate and hand over** — Demonstrate agreed outcomes, provide documentation and knowledge transfer, and identify any remaining risks or future work.
+7. **Support or evolve** — Offer separately agreed maintenance, advisory, optimization, or future-phase services where appropriate.
+
 ### Responsible delivery principles
 
 AI-generated or AI-assisted changes must be reviewed, tested, documented, and approved through an appropriate human-controlled process. Client code, models, credentials, personal information, infrastructure data, and confidential project materials must only be processed in tools and environments authorized by the client and contract. Establish source-control practices, backups, rollback plans, test coverage, security review, data-handling rules, and clear ownership of deliverables. Do not promise that AI can safely or automatically repair every project.
@@ -336,4 +365,4 @@ AI-generated or AI-assisted changes must be reviewed, tested, documented, and ap
 **Status:** Founder-proposed mission; concept development and market validation required.  
 **Organizational home:** DGX Technologies parent-level initiative, initially leveraging DHRX Infrastructure and DH Designs.  
 **Brand / legal status:** No new brand or legal entity approved.  
-**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Positioning confirmed by founder:** Technology-independent, ecosystem-oriented consultancy grounded in Decision and Context Engineering, with human judgment and accountable expertise mediating between people, processes, project information, technical systems, and AI.  \n**Foundational engagement confirmed by founder:** Project Intelligence and Recovery Assessment — a whole-ecosystem assessment that establishes an evidence-based current-state understanding, identifies risks and opportunities, and produces a prioritized recovery and improvement roadmap.  \n**Commercial model confirmed by founder:** The assessment is a paid standalone service; clients receive the agreed findings and roadmap whether or not they engage DGX for subsequent implementation.  \n**Open design questions:** Precise cleanup problems, engagement types, service boundaries, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
+**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Positioning confirmed by founder:** Technology-independent, ecosystem-oriented consultancy grounded in Decision and Context Engineering, with human judgment and accountable expertise mediating between people, processes, project information, technical systems, and AI.  \n**Foundational engagement confirmed by founder:** Project Intelligence and Recovery Assessment — a whole-ecosystem assessment that establishes an evidence-based current-state understanding, identifies risks and opportunities, and produces a prioritized recovery and improvement roadmap.  \n**Commercial model confirmed by founder:** The assessment is a paid standalone service; clients receive the agreed findings and roadmap whether or not they engage DGX for subsequent implementation.  \n**Follow-on service confirmed by founder:** DGX may separately undertake Project Recovery and Implementation for clients who choose to proceed, within an expressly agreed scope and its verified qualifications and capacity.  \n**Open design questions:** Precise cleanup problems, engagement types, service boundaries, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
