@@ -32,6 +32,22 @@ The company should not be positioned as only a graphic-design studio or only a w
 
 ## 3. Business model
 
+DH Designs will organize its initial client-service offering into three service divisions. These are operating and market-facing divisions within one company, not separate legal entities.
+
+### Service Division 1 — Brand and Graphic Design
+
+This division will help clients establish, express, and maintain clear visual identities and communication systems. Services may include brand identity, graphic design, visual standards, marketing and corporate communications, publications, presentations, information graphics, and digital design assets.
+
+### Service Division 2 — Web and Software Development
+
+This division will design, build, improve, and support websites, web applications, software, and digital services. Services may include discovery, information architecture, UX/UI, prototyping, development, integrations, automation, testing, deployment coordination, maintenance, and technical support.
+
+### Service Division 3 — Wayfinding and Environmental Design
+
+This division will plan and design coordinated navigation and communication systems for physical and digital environments. Services may include wayfinding strategy, user and destination analysis, sign systems, maps, directories, environmental graphics, digital wayfinding, implementation coordination, validation, and ongoing system updates.
+
+Each division may develop its own service packages, portfolio, target-customer profiles, delivery methods, pricing approach, and performance measures while sharing company-level administration, business development, quality practices, and technology resources. Projects may combine two or all three divisions when that produces a more coherent client solution.
+
 ### A. Client services
 
 Potential service areas include:
