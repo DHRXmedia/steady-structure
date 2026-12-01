@@ -101,6 +101,10 @@ A complete project may involve:
 
 Wayfinding can be delivered as a standalone service or integrated into a larger branding, website, facility, infrastructure, or digital-transformation engagement.
 
+### Geographic development strategy
+
+The initial geographic base will be the **Philadelphia region and Pennsylvania**, followed by expansion across the **Mid-Atlantic**, and then selective pursuit of opportunities **nationally**. This sequence is intended to build local relationships, references, delivery partners, and a credible project portfolio before broadening the company's reach. National opportunities may be pursued earlier when they are a strong fit and can be delivered responsibly through the company's capabilities and qualified partners.
+
 ### Priority wayfinding markets
 
 The initial market-development priorities are:
