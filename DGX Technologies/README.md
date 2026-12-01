@@ -12,7 +12,7 @@ This folder is the central corporate workspace for the proposed DGX TECHNOLOGICA
 | [DHRX Infrastructure, LLC](./DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering |
 | [DKM Interactive, LLC](./DKM%20Interactive/) | Original games and immersive products, plus commissioned interactive development, simulations, and client services |
 | [DHD Industrial, LLC](./DHD%20Industrial/) | Industrial design and product-development services, plus DHD-owned products and manufacturing |
-| [DH Designs, LLC](./DH%20Designs/) | Web development, software, digital products, graphic design, branding, and digital design |
+| [DH Designs, LLC](./DH%20Designs/) | Web and software development, graphic design, branding, digital products, and physical/digital wayfinding |
 
 The intended hierarchy is:
 
@@ -68,6 +68,14 @@ See the [DKM Interactive Business Strategy & Development Plan](./DKM%20Interacti
 DHD Industrial is planned to pursue both industrial-design and product-development services for clients and the creation and commercialization of DHD-owned products. Manufacturing may be partner-based, distributed, selectively in-house, or a combination, depending on each product's demand, risk, quality requirements, and economics. Its strategy does not assume an immediate factory investment.
 
 See the [DHD Industrial Business Strategy & Development Plan](./DHD%20Industrial/DHD%20Industrial%20Business%20Strategy%20%26%20Development%20Plan.md).
+
+### DH Designs, LLC
+
+DH Designs is planned to pursue both client services and proprietary products. Its services span web and software development, graphic design, branding, UX/UI, digital communications, and wayfinding. The wayfinding practice may integrate physical signage concepts, maps, directories, environmental graphics, information architecture, and digital navigation tools. Specialist partners may be engaged for code, accessibility, architectural, engineering, fabrication, and installation requirements.
+
+DH Designs may also develop and commercialize its own websites, applications, software platforms, mapping and wayfinding tools, and other digital products.
+
+See the [DH Designs Business Strategy & Development Plan](./DH%20Designs/DH%20Designs%20Business%20Strategy%20%26%20Development%20Plan.md).
 
 ## Founder ownership and future governance
 
