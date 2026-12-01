@@ -253,6 +253,12 @@ The consultancy should not assume that every organizational client has a legacy 
 
 These are service hypotheses, not yet approved service commitments. Define the exact meaning of "project cleanup," project types, intake process, deliverables, exclusions, pricing, acceptance criteria, and support obligations before marketing the consultancy.
 
+### Consultancy mission statement — working draft
+
+**To bring clarity, confidence, and direction to complex technology projects by engineering the context behind the decisions—connecting people, processes, information, and technology; applying AI responsibly; and turning evidence into practical, human-accountable outcomes.**
+
+This mission expresses the consultancy's central promise: understand the whole environment before recommending action, make complexity understandable across technical and business boundaries, and help clients move from uncertainty to informed decisions and dependable results. It is intended to apply across BIM, infrastructure, software, AI-enabled development, and other technology environments without tying the practice to a particular platform or vendor.
+
 ### Decision and Context Engineering — foundational positioning
 
 The founder has clarified that the consultancy's scope is broader than code repair or the use of AI as a productivity tool. Its guiding discipline is **Decision and Context Engineering**: understanding, organizing, translating, and validating the full ecosystem in which a project operates so that people and technology can make sound decisions together.
@@ -285,6 +291,59 @@ This positioning is not a claim that the consultancy can replace licensed profes
 6. **Technology independence.** Select tools and methods to fit the problem; do not force a project into a preferred vendor or AI platform.
 7. **Traceability and reversibility.** Preserve source records, document changes, test outcomes, maintain backups, and plan rollback where appropriate.
 8. **Continuous validation.** Verify that improvements work in the real environment and continue to meet the project's needs over time.
+
+### DGX Decision and Context Engineering Framework — proposed methodology
+
+The founder has approved developing a repeatable **DGX Decision and Context Engineering Framework**. The framework should make the consultancy's approach consistent while remaining adaptable to different project types, industries, scales, and technology environments. It is a method for organizing inquiry, evidence, decisions, and validation—not a rigid checklist or a claim that every project can be reduced to one score.
+
+#### Core methodology
+
+1. **Orient — establish purpose and boundaries.** Clarify the client's objectives, intended outcomes, project history, scope, stakeholders, constraints, operating environment, and definition of success. Confirm ownership, authorization, access, confidentiality, and assessment limits.
+2. **Map — understand the ecosystem.** Map people and decision rights; business and user needs; processes and governance; information and data; models, code, and technical assets; platforms, integrations, vendors, and dependencies; AI use; and lifecycle responsibilities.
+3. **Examine — gather and verify evidence.** Review relevant artifacts, observe workflows, interview stakeholders, inspect systems within authorized boundaries, and distinguish verified facts from observations, assumptions, estimates, and AI-generated claims. Record evidence sources and limitations.
+4. **Interpret — identify relationships and implications.** Analyze root causes, dependencies, contradictions, gaps, risks, constraints, opportunities, and downstream effects. Consider technical, operational, financial, human, security, compliance, and lifecycle dimensions as relevant.
+5. **Decide — develop and compare options.** Frame the decisions that need to be made; develop viable alternatives; compare benefits, costs, effort, risks, dependencies, reversibility, and long-term implications; and identify where specialist or regulated professional judgment is required.
+6. **Plan — translate decisions into action.** Build a prioritized roadmap with owners, prerequisites, milestones, resources, measures of success, decision gates, and acceptance criteria. Separate immediate stabilization from longer-term improvement.
+7. **Validate — test outcomes and preserve accountability.** Verify completed work against agreed criteria using appropriate reviews, tests, demonstrations, and stakeholder acceptance. Document exceptions, residual risks, decisions, and evidence; retain human approval for consequential outcomes.
+8. **Evolve — maintain context over time.** Update the ecosystem map, assumptions, risks, roadmap, and decision records as the project, organization, and technology environment change. Capture lessons and establish appropriate review intervals.
+
+#### Cross-cutting lenses
+
+Apply these lenses throughout the lifecycle rather than treating them as isolated final checks:
+
+- **People and accountability:** roles, expertise, users, decision authority, accessibility, training, and change impact.
+- **Business and operations:** objectives, service needs, workflows, costs, capacity, benefits, and continuity.
+- **Information and evidence:** provenance, accuracy, completeness, ownership, quality, traceability, retention, and access.
+- **Technology and architecture:** fitness for purpose, interoperability, maintainability, scalability, technical debt, and vendor dependency.
+- **AI and automation:** suitability, context quality, limitations, explainability where appropriate, human review, validation, and responsible use.
+- **Risk and assurance:** security, privacy, safety, contractual and regulatory obligations, resilience, recovery, and specialist review.
+- **Lifecycle and change:** implementation, adoption, support, handover, upgrades, future development, and retirement.
+
+#### Standard framework artifacts
+
+The framework should progressively produce a reusable toolkit, tailored to each engagement:
+
+- Client intake, qualification, authorization, and scope checklist.
+- Stakeholder, role, and decision-rights map.
+- Project ecosystem map and dependency register.
+- Evidence log with source, date, confidence, and limitations.
+- Current-state assessment and maturity observations (where useful and defensible).
+- Findings, assumptions, issue, risk, and opportunity registers.
+- Decision records documenting options, trade-offs, rationale, and accountable approvers.
+- Prioritized roadmap with sequencing, dependencies, owners, and success measures.
+- Review, validation, and acceptance checklist.
+- Executive report, technical appendix, and handover / context record.
+
+#### Adaptation across domains
+
+The methodology remains consistent, but the evidence and technical criteria change by domain. BIM and infrastructure engagements may examine model health, information requirements, coordination, standards, asset data, and delivery workflows. Software engagements may examine architecture, code quality, dependencies, tests, security, deployment, maintainability, and user experience. AI-assisted development engagements may additionally examine prompt and context practices, generated-code provenance, verification, data handling, and human approval. Other DGX brands may adapt the same framework to industrial design, manufacturing, simulation, and interactive media.
+
+#### Framework governance and quality
+
+Maintain versioned templates and guidance; record why domain-specific criteria are included or excluded; pilot the method on representative projects; review its usefulness with clients and delivery teams; and improve it based on evidence. Avoid unsupported universal maturity scores or false precision. Any rating system must define its criteria, evidence threshold, limitations, and intended use. The framework should improve transparency and repeatability without replacing professional judgment or the client's decision authority.
+
+**Development status:** Framework approved for development; detailed templates, domain-specific criteria, scoring (if any), and pilot validation remain to be completed.
+
 
 ### Foundational engagement — Project Intelligence and Recovery Assessment
 
@@ -407,5 +466,5 @@ AI-generated or AI-assisted changes must be reviewed, tested, documented, and ap
 **Status:** Founder-proposed mission; concept development and market validation required.  
 **Organizational home:** DGX Technologies parent-level initiative, initially leveraging DHRX Infrastructure and DH Designs.  
 **Brand / legal status:** No new brand or legal entity approved.  
-**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Positioning confirmed by founder:** Technology-independent, ecosystem-oriented consultancy grounded in Decision and Context Engineering, with human judgment and accountable expertise mediating between people, processes, project information, technical systems, and AI.  \n**Foundational engagement confirmed by founder:** Project Intelligence and Recovery Assessment — a whole-ecosystem assessment that establishes an evidence-based current-state understanding, identifies risks and opportunities, and produces a prioritized recovery and improvement roadmap.  \n**Commercial model confirmed by founder:** The assessment is a paid standalone service; clients receive the agreed findings and roadmap whether or not they engage DGX for subsequent implementation.  \n**Follow-on service confirmed by founder:** DGX may separately undertake Project Recovery and Implementation for clients who choose to proceed, within an expressly agreed scope and its verified qualifications and capacity.  \
+**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Positioning confirmed by founder:** Technology-independent, ecosystem-oriented consultancy grounded in Decision and Context Engineering, with human judgment and accountable expertise mediating between people, processes, project information, technical systems, and AI. **Mission statement:** a working draft has been added to express the consultancy's commitment to clarity, context, responsible AI, and human-accountable outcomes. **Methodology:** the founder approved development of a repeatable DGX Decision and Context Engineering Framework, using an adaptable eight-stage lifecycle supported by cross-cutting review lenses and reusable evidence, decision, and delivery artifacts.  \n**Foundational engagement confirmed by founder:** Project Intelligence and Recovery Assessment — a whole-ecosystem assessment that establishes an evidence-based current-state understanding, identifies risks and opportunities, and produces a prioritized recovery and improvement roadmap.  \n**Commercial model confirmed by founder:** The assessment is a paid standalone service; clients receive the agreed findings and roadmap whether or not they engage DGX for subsequent implementation.  \n**Follow-on service confirmed by founder:** DGX may separately undertake Project Recovery and Implementation for clients who choose to proceed, within an expressly agreed scope and its verified qualifications and capacity.  \
 **Ongoing advisory direction confirmed by founder:** DGX may provide ongoing Project Intelligence and Technology Advisory to help clients evaluate technology, AI adoption, workflows, risks, and strategic decisions as their needs evolve; advisory scope and cadence must be separately agreed. **Delivery approach confirmed by founder:** combine independent strategic advice with optional hands-on technical oversight alongside client teams, while clearly defining authority, review responsibilities, and implementation boundaries. **Commercial model confirmed by founder:** offer monthly advisory retainers, fixed-fee periodic reviews, and separately scoped project-based advisory engagements, individually or in combination.  \n**Open design questions:** Precise cleanup problems, engagement types, service boundaries, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
