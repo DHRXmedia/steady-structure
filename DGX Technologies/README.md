@@ -16,3 +16,7 @@ This folder is the corporate workspace for the DGX Technologies parent company.
 Each operating brand has a dedicated directory for its planning documents. The directory names establish the documentation architecture and do not, by themselves, represent separate legal entities.
 
 See the repository-root [DIRECTORY.md](../DIRECTORY.md) for the complete index.
+
+## Emerging strategic initiatives
+
+- **AI-enabled BIM and software project recovery consultancy** — A parent-level concept exploring AI-assisted cleanup, repair, organization, automation, and stabilization of BIM and software projects across DHRX Infrastructure and DH Designs, with other brands contributing where relevant. This is a proposed initiative, not a separate legal entity or approved operating brand. See the [Corporate Identity & Governance document](./DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md).
