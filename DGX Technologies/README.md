@@ -1,30 +1,57 @@
-# DGX Technologies
+# DGX TECHNOLOGICAL GROUP, INC.
 
-This folder is the corporate workspace for the DGX Technologies parent company.
+This folder is the central corporate workspace for the proposed DGX TECHNOLOGICAL GROUP, INC. parent corporation and its five planned LLC operating subsidiaries.
+
+## Proposed corporate hierarchy
+
+**Parent corporation:** DGX TECHNOLOGICAL GROUP, INC.
+
+| Proposed subsidiary | Primary role |
+|---|---|
+| [DGX Technologies, LLC](./) | Decision and Context Engineering consultancy, technology advisory, responsible AI, and cross-company innovation |
+| [DHRX Infrastructure, LLC](./DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering |
+| [DKM Interactive, LLC](./DKM%20Interactive/) | Game development, interactive media, simulations, and immersive experiences |
+| [DHD Industrial, LLC](./DHD%20Industrial/) | Industrial design, product development, and manufacturing technology |
+| [DH Designs, LLC](./DH%20Designs/) | Web development, software, digital products, and digital design |
+
+The intended hierarchy is:
+
+```text
+DGX TECHNOLOGICAL GROUP, INC.
+|
+|-- DGX Technologies, LLC
+|-- DHRX Infrastructure, LLC
+|-- DKM Interactive, LLC
+|-- DHD Industrial, LLC
+\-- DH Designs, LLC
+```
+
+This is the founder-confirmed planning structure, not a statement that the entities have been legally formed or registered. Name availability, ownership, formation sequence, tax treatment, governance, and intercompany arrangements require professional review.
 
 ## Corporate foundation
 
-- [DGX Technologies Corporate Identity & Governance](./DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) — Parent identity, DGX heritage, philosophy, brand architecture, governance principles, shared services, ownership questions, and strategic priorities.
+- [DGX Technologies Corporate Identity & Governance](./DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) — Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering strategy, and proprietary methodology development.
 
-## Operating brands
+## Subsidiary workspaces
 
-- [DHRX Infrastructure](./DHRX%20Infrastructure/)
-- [DKM Interactive](./DKM%20Interactive/)
-- [DHD Industrial](./DHD%20Industrial/)
-- [DH Designs](./DH%20Designs/)
+- [DGX Technologies, LLC — consultancy and group technology initiatives](./)
+- [DHRX Infrastructure, LLC](./DHRX%20Infrastructure/)
+- [DKM Interactive, LLC](./DKM%20Interactive/)
+- [DHD Industrial, LLC](./DHD%20Industrial/)
+- [DH Designs, LLC](./DH%20Designs/)
 
-Each operating brand has a dedicated directory for its planning documents. The directory names establish the documentation architecture and do not, by themselves, represent separate legal entities.
+Each subsidiary has a dedicated planning directory. The directory architecture is for documentation and does not itself establish a legal entity.
 
-See the repository-root [DIRECTORY.md](../DIRECTORY.md) for the complete index.
+## Decision and Context Engineering consultancy
 
-## Emerging strategic initiatives
+DGX Technologies, LLC is intended to lead a technology-independent consultancy focused on understanding and improving the whole project ecosystem: people, goals, processes, governance, information, technology, integrations, AI outputs, risks, and lifecycle.
 
-
-
-### Decision and Context Engineering consultancy mission
+Its mission is:
 
 > To bring clarity, confidence, and direction to complex technology projects by engineering the context behind the decisions—connecting people, processes, information, and technology; applying AI responsibly; and turning evidence into practical, human-accountable outcomes.
 
-DGX is developing a repeatable **Decision and Context Engineering Framework** to support this mission across BIM, infrastructure, software, AI-enabled development, and other technology environments. Its proposed lifecycle is: **Orient → Map → Examine → Interpret → Decide → Plan → Validate → Evolve.** The method uses cross-cutting lenses for people and accountability, business and operations, information and evidence, technology and architecture, AI and automation, risk and assurance, and lifecycle and change. It will be supported by reusable ecosystem maps, evidence logs, findings and risk registers, decision records, roadmaps, and validation / handover artifacts. The framework is approved for development; templates and domain-specific criteria still require design and pilot validation.
+The consultancy will develop the **DGX Decision and Context Engineering Framework** as a proprietary, version-controlled methodology. Its working lifecycle is **Orient → Map → Examine → Interpret → Decide → Plan → Validate → Evolve**. Planned assets include assessment models, process diagrams, decision tools, templates, practitioner guidance, and domain-specific adaptations. Training and a possible future practitioner credential may be considered after the methodology is documented, piloted, and validated. No accreditation or external recognition is claimed.
 
-- **Decision and Context Engineering consultancy** — A proposed, technology-independent DGX initiative focused on understanding and improving the whole project ecosystem: people, goals, processes, governance, data, models, code, platforms, integrations, and AI outputs. It serves both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects needing professional review, cleanup, repair, stabilization, or guidance. Its proposed foundational engagement is a **Project Intelligence and Recovery Assessment**, which examines the project's goals, people, processes, governance, information, technology, AI use, risks, and lifecycle, then produces an evidence-based findings summary and prioritized recovery and improvement roadmap. The assessment is a **paid standalone professional service**; clients receive the agreed deliverables whether or not they purchase subsequent cleanup or implementation from DGX. Follow-on work is separately scoped and authorized. DGX may offer **Project Recovery and Implementation** as a second, optional engagement to execute selected, client-approved recommendations, followed by validation and handover. A third optional service, **ongoing Project Intelligence and Technology Advisory**, can provide continuing, technology-independent support for evaluating technology investments, AI adoption, workflows, risks, and strategic decisions as the client's needs evolve. Advisory cadence, access, deliverables, decision boundaries, and fees are separately agreed; advice does not transfer the client's operational or approval authority to DGX. The founder confirms a hybrid delivery model: DGX can act as an independent strategic adviser, provide hands-on technical oversight alongside client teams, or combine both; authority and implementation responsibilities remain explicitly defined in the agreement. The founder also confirms a three-part commercial model: monthly advisory retainers for ongoing support, fixed-fee periodic reviews, and separately scoped project-based advisory engagements; these may be offered individually or combined, with clear limits on included capacity and responsibilities. AI is treated as an assistant—not a source of truth—with human judgment, domain expertise, evidence, and accountable approval central to the work. DHRX Infrastructure and DH Designs are the initial capability anchors, with other brands contributing where relevant. This is a proposed initiative, not a separate legal entity or approved operating brand. See the [Corporate Identity & Governance document](./DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md).
+The consultancy serves both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects needing professional review, cleanup, repair, stabilization, or guidance. Its assessment, implementation, and advisory services are separately scoped. AI is an assistant—not a source of truth—and human judgment, domain expertise, evidence, and accountable approval remain central.
+
+See the [Corporate Identity & Governance document](./DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) for the full methodology and governance direction.
