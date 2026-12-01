@@ -271,7 +271,7 @@ Targets should be established after the company has delivery baselines and a cle
 
 - Initial balance between brand/graphic, web/software, and wayfinding services.
 - Priority wayfinding markets and geographic scope.
-- Whether to focus initially on strategy and design, digital implementation, physical signage coordination, or integrated delivery.
+- **Confirmed direction: complete-system wayfinding.** DH Designs will position its wayfinding offering around the full system—from discovery, user and destination analysis, wayfinding strategy, information architecture, and physical/digital design through implementation coordination, validation, and ongoing updates. Delivery may involve qualified specialist partners for regulated or technically specialized work, fabrication, and installation. DH Designs will define its own scope and accountability clearly rather than implying that every specialist activity is performed in-house.
 - Mapping and geospatial toolchain.
 - Specialist partner network and qualification requirements.
 - Standard contract terms, IP treatment, maintenance, hosting, and support.
