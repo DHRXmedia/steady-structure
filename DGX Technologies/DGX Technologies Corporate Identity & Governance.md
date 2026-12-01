@@ -220,3 +220,25 @@ The methodology should distinguish public-facing principles from proprietary imp
 A future training program or practitioner credential may be explored after the framework has been documented, piloted, evaluated, and shown to produce consistent, defensible outcomes. Any credential must be described accurately. It must not be represented as accredited, independently recognized, or a professional license unless the relevant formal requirements have actually been met.
 
 **Status:** Proprietary-methodology development approved in principle. Final name treatment, framework specification, assessment criteria, IP ownership, release process, training design, and any credentialing model remain to be developed and validated.
+
+
+## 11. Founder ownership and future governing body — working intent
+
+The founder's current intent is to establish **100% founding ownership and beneficial interest** in DGX TECHNOLOGICAL GROUP, INC. The exact legal holder of the shares remains open for professional review and may be either:
+
+1. **Direct individual ownership:** the founder personally holds all issued shares; or
+2. **Trust ownership:** a properly structured trust holds the shares, with the founder as beneficiary.
+
+These are alternatives under consideration, not simultaneous arrangements or a final legal decision. If a trust is considered, the trust instrument and related corporate documents must clearly address the identity and powers of the trustee, voting and shareholder rights, distributions, succession, amendment or revocation powers, and the founder's intended level of control. Beneficiary status alone does not necessarily confer shareholder voting or management authority.
+
+The founder also anticipates that a board or other formal governing body may be established as the organization develops and appropriate members are identified. **The future appointment of directors or other governance participants is a separate decision from issuing them equity.** Board composition, appointment and removal, fiduciary duties, voting, reserved matters, and any compensation should be defined in the corporation's governing documents and reviewed by qualified counsel. No future board member is presently designated, and no equity grant or transfer to future members has been approved.
+
+### Items still to determine
+
+- Whether the founder will be the shareholder of record directly or a trust will hold the shares.
+- If a trust is selected, its type, governing jurisdiction, trustee, successor trustee, powers, and tax consequences.
+- Share classes, voting rights, transfer restrictions, succession planning, and any future equity issuance.
+- Whether the initial corporation will have a board immediately or adopt a board structure at a later stage, consistent with applicable law.
+- The distinction between directors, officers, advisors, and any future members or owners.
+
+**Status:** Founder ownership intent recorded; direct-versus-trust ownership vehicle and future board structure remain undecided pending legal and tax advice.
