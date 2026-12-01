@@ -1,17 +1,26 @@
 # DH Designs, LLC
 
-**Focus:** Web Development, Software, Graphic Design & Digital Design.
+**Focus:** Web & Software Development, Graphic Design, Branding, Digital Design & Wayfinding.
 
-DH Designs combines software and web capabilities with visual communication and creative design services. Its graphic-design offering may include brand identity, logos, visual systems, marketing collateral, presentations, layouts, digital graphics, and related design production, alongside the company's web, application, and software work.
+DH Designs is planned as a design-and-technology company with two complementary business tracks:
 
-This directory is the planning and documentation workspace for **DH Designs, LLC**, a proposed operating subsidiary of DGX TECHNOLOGICAL GROUP, INC.
+1. **Client services:** website and software development, UX/UI, graphic design, brand identity, digital communications, and wayfinding-related design and consulting.
+2. **DH Designs-owned products:** websites, applications, software platforms, digital tools, wayfinding software, mapping interfaces, and other creative or technology products that the company develops and commercializes.
 
-Planned documentation may include:
+## Wayfinding and navigation
 
+Wayfinding is an important service area. It may include wayfinding strategy, user journeys, signage systems, maps, directories, environmental graphics, information hierarchy, digital directories, interactive maps, kiosks, and mobile navigation experiences for transportation facilities, campuses, healthcare environments, civic spaces, commercial properties, industrial sites, and other complex places.
+
+The approach treats wayfinding as a coordinated information and user-experience system—not simply the design of signs. Physical implementation, accessibility and code review, sign engineering, fabrication, and installation may require qualified specialist partners and clearly defined project responsibilities.
+
+## Planning documents
+
+- [DH Designs Business Strategy & Development Plan](./DH%20Designs%20Business%20Strategy%20%26%20Development%20Plan.md) — business model, client services, owned products, wayfinding strategy, design workflow, customers, revenue, IP, risks, and development roadmap.
 - Brand overview and positioning.
 - Website and web application services.
 - Software development capabilities.
 - UX/UI, graphic design, and branding.
+- Wayfinding, signage, maps, directories, and digital navigation.
 - Automation, integrations, and technology stack.
 - Portfolio, project delivery, and development roadmap.
 
