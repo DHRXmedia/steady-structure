@@ -31,6 +31,7 @@ This is the founder-confirmed planning structure. The founder intends DGX TECHNO
 ## Corporate foundation
 
 - [DGX Technologies Corporate Identity & Governance](./DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) — Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering strategy, and proprietary methodology development.
+- [DGX Technologies, LLC Business Strategy & Development Plan](./DGX%20Technologies%20Business%20Strategy%20%26%20Development%20Plan.md) — Company purpose, positioning, methodology, three-service portfolio, target markets, delivery, revenue model, group relationships, and development priorities.
 
 ## Subsidiary workspaces
 
