@@ -35,7 +35,7 @@ It reflects five principles:
 4. **Integration** — Bring complementary disciplines together when collaboration creates better outcomes.
 5. **Responsibility** — Work with technical care, transparency, sound business practices, and respect for customers, partners, employees, and the public.
 
-## 4. Parent-company identity
+## 4. Parent corporation and group identity
 
 **Name:** DGX TECHNOLOGICAL GROUP, INC.  
 **Role:** Proposed parent / umbrella corporation overseeing a multidisciplinary group of separately organized operating subsidiaries.
@@ -62,10 +62,10 @@ The proposed DGX group consists of one parent corporation and five separately or
 |---|---|
 | **DGX TECHNOLOGICAL GROUP, INC.** | Parent / umbrella corporation; group strategy, governance, investment oversight, and shared-services coordination |
 | **DGX Technologies, LLC** | Technology consultancy, Decision and Context Engineering, AI governance, and cross-company innovation |
-| **DHRX Infrastructure** | Infrastructure technology and digital engineering |
-| **DKM Interactive** | Game development, interactive media, and immersive experiences |
-| **DHD Industrial** | Industrial design, product development, and manufacturing technology |
-| **DH Designs** | Web development, software, and digital design |
+| **DHRX Infrastructure, LLC** | Infrastructure technology and digital engineering |
+| **DKM Interactive, LLC** | Game development, interactive media, and immersive experiences |
+| **DHD Industrial, LLC** | Industrial design, product development, and manufacturing technology |
+| **DH Designs, LLC** | Web development, software, and digital design |
 
 Each subsidiary has its own planning directory under the DGX Technologies group workspace. The subsidiaries may collaborate on integrated projects when their capabilities complement one another. The planning directories do not themselves create legal entities.
 
@@ -85,7 +85,7 @@ As the organization develops, DGX TECHNOLOGICAL GROUP, INC. may coordinate or pr
 
 The specific allocation of these responsibilities will depend on the final legal structure and operating needs.
 
-## 7. Operating-brand autonomy
+## 7. Subsidiary autonomy and accountability
 
 Each operating subsidiary should progressively develop and maintain:
 
@@ -97,7 +97,7 @@ Each operating subsidiary should progressively develop and maintain:
 - Delivery plans, quality assurance, and client acceptance.
 - Revenue, direct costs, and operating performance records.
 
-The parent company should enable collaboration and consistency without creating unnecessary administrative barriers or erasing each brand's identity.
+The parent corporation should enable collaboration and consistency without creating unnecessary administrative barriers or erasing each subsidiary's distinct business identity.
 
 ## 8. Shared services
 
