@@ -72,7 +72,7 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 | Document | Purpose | Status |
 |---|---|---|
 | [README.md](./DGX%20Technologies/README.md) | Group and subsidiary workspace landing page | **Updated** |
-| [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering, proprietary methodology, and decisions register | **Updated** |
+| [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering, proprietary methodology, and decisions register | **Updated** |\n| [DGX Technologies, LLC Business Strategy & Development Plan.md](./DGX%20Technologies/DGX%20Technologies%20Business%20Strategy%20%26%20Development%20Plan.md) | Consultancy positioning, methodology, three-service portfolio, target markets, delivery model, revenue approach, group relationships, and development priorities | **Working draft** |
 
 ## Subsidiary workspaces
 
