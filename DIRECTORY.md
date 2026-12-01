@@ -79,7 +79,7 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 | Directory | Proposed legal entity | Business focus | Status |
 |---|---|---|---|
 | [DHRX Infrastructure/](./DGX%20Technologies/DHRX%20Infrastructure/) | DHRX Infrastructure, LLC | Infrastructure Technology & Digital Engineering | **Created — active planning priority** |
-| [DKM Interactive/](./DGX%20Technologies/DKM%20Interactive/) | DKM Interactive, LLC | Game Development, Interactive Media & Immersive Experiences | **Created** |
+| [DKM Interactive/](./DGX%20Technologies/DKM%20Interactive/) | DKM Interactive, LLC | Original games and immersive products; commissioned interactive development and client services | **Created — strategy drafted** |
 | [DHD Industrial/](./DGX%20Technologies/DHD%20Industrial/) | DHD Industrial, LLC | Industrial Design, Product Development & Manufacturing Technology | **Created** |
 | [DH Designs/](./DGX%20Technologies/DH%20Designs/) | DH Designs, LLC | Web Development, Software, Graphic Design & Digital Design | **Created** |
 | [DGX Technologies/](./DGX%20Technologies/) | DGX Technologies, LLC | Technology consultancy and Decision and Context Engineering | **Group workspace established** |
@@ -94,7 +94,7 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 | [DHRX Infrastructure Procurement & Contract Acquisition Strategy.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Procurement%20%26%20Contract%20Acquisition%20Strategy.md) | Market-entry roadmap for APEX counseling, SEPTA, Pennsylvania procurement, PennDOT, Philadelphia, federal procurement, teaming, registrations, and opportunity screening | **Working strategy — research checked November 29, 2026** |
 | [DHRX Infrastructure Founder Experience & Technical Capability Inventory.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Founder%20Experience%20%26%20Technical%20Capability%20Inventory.md) | Internal inventory for founder experience, project evidence, software proficiency, delivery readiness, professional authorization boundaries, and demonstration projects | **Internal working template — founder input required** |
 
-The DKM Interactive, DHD Industrial, and DH Designs directories currently contain their subsidiary README files and planned documentation areas. Add future company-specific documents to the corresponding directory.
+The DKM Interactive directory contains its subsidiary README and [Business Strategy & Development Plan](./DGX%20Technologies/DKM%20Interactive/DKM%20Interactive%20Business%20Strategy%20%26%20Development%20Plan.md). The DHD Industrial and DH Designs directories currently contain their subsidiary README files and planned documentation areas. Add future company-specific documents to the corresponding directory.
 
 ## Shared reference workspace
 
