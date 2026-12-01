@@ -84,7 +84,11 @@ The exact scope of physical signage, site planning, installation, code review, a
 
 ### B. DH Designs-owned products
 
-DH Designs may develop and commercialize products it owns, including:
+Each of the three service divisions may identify, develop, and bring forward proprietary products aligned with its discipline. Products may be owned and managed as DH Designs company assets, with a designated division responsible for product direction and day-to-day development. A division is not a separate legal owner; the intellectual property and product ownership remain with DH Designs, LLC unless a different structure is deliberately approved and documented.
+
+The divisions may also collaborate on integrated products that combine two or all three disciplines. For example, DH Designs could develop and own a comprehensive wayfinding platform combining brand systems, destination and map information, web software, digital directories, interactive maps, and mobile navigation. In such a product, the relevant divisions contribute their specialist capabilities while product ownership, licensing, investment, and commercial decisions are managed at the company level.
+
+Potential products include:
 
 - Websites, web applications, and hosted digital services.
 - Software platforms, mobile applications, and productivity tools.
