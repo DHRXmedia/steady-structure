@@ -253,6 +253,39 @@ The consultancy should not assume that every organizational client has a legacy 
 
 These are service hypotheses, not yet approved service commitments. Define the exact meaning of "project cleanup," project types, intake process, deliverables, exclusions, pricing, acceptance criteria, and support obligations before marketing the consultancy.
 
+### Decision and Context Engineering — foundational positioning
+
+The founder has clarified that the consultancy's scope is broader than code repair or the use of AI as a productivity tool. Its guiding discipline is **Decision and Context Engineering**: understanding, organizing, translating, and validating the full ecosystem in which a project operates so that people and technology can make sound decisions together.
+
+The project ecosystem may include, as relevant:
+- People, roles, expertise, intent, and decision authority.
+- Business goals, operational realities, constraints, and success criteria.
+- Processes, workflows, governance, and organizational culture.
+- Data, documentation, models, code, integrations, and technical architecture.
+- Software platforms, infrastructure, vendors, and external dependencies.
+- AI systems, their outputs, assumptions, limitations, and provenance.
+- Regulatory, contractual, security, safety, and professional obligations.
+- The lifecycle of the project, including maintenance, handover, and future change.
+
+The consultancy's role is to make these relationships understandable and actionable. It acts as an intermediary and translator between human objectives, domain expertise, technical systems, project information, and AI-generated outputs. This includes identifying missing context, surfacing conflicting assumptions, translating between disciplines and stakeholders, and ensuring that recommendations fit the real operating environment.
+
+**AI is an assistant, not the source of truth.** AI can help generate, analyze, summarize, classify, and propose. Its outputs may be incomplete, mistaken, outdated, biased, or detached from the project's actual constraints. They must not be treated as authoritative merely because they are confidently presented or technically plausible. Appropriate human judgment, domain expertise, source verification, testing, and accountable approval remain essential.
+
+The consultancy should therefore be positioned as **technology-independent and ecosystem-oriented**. It may work across BIM platforms, CAD systems, common software frameworks, cloud services, databases, AI models, and AI-assisted coding tools. Recommendations should be based on project requirements and evidence rather than allegiance to a particular vendor, model, framework, or development trend.
+
+This positioning is not a claim that the consultancy can replace licensed professionals, client decision-makers, cybersecurity specialists, or other accountable experts. It is a commitment to connect the right context and expertise, clarify decisions, and improve the reliability of project outcomes.
+
+### Working principles for Decision and Context Engineering
+
+1. **Context before action.** Understand the project's purpose, stakeholders, dependencies, constraints, history, and intended outcomes before proposing changes.
+2. **Evidence before confidence.** Distinguish verified facts, source material, assumptions, estimates, AI-generated suggestions, and unresolved questions.
+3. **Human accountability.** Keep consequential decisions, acceptance, and approvals with appropriately authorized and qualified people.
+4. **Translation across boundaries.** Make technical, operational, business, and human concerns understandable across disciplines and stakeholder groups.
+5. **Whole-ecosystem thinking.** Evaluate effects on workflows, data, integrations, governance, security, users, and lifecycle—not only the immediate model, application, or code.
+6. **Technology independence.** Select tools and methods to fit the problem; do not force a project into a preferred vendor or AI platform.
+7. **Traceability and reversibility.** Preserve source records, document changes, test outcomes, maintain backups, and plan rollback where appropriate.
+8. **Continuous validation.** Verify that improvements work in the real environment and continue to meet the project's needs over time.
+
 ### Responsible delivery principles
 
 AI-generated or AI-assisted changes must be reviewed, tested, documented, and approved through an appropriate human-controlled process. Client code, models, credentials, personal information, infrastructure data, and confidential project materials must only be processed in tools and environments authorized by the client and contract. Establish source-control practices, backups, rollback plans, test coverage, security review, data-handling rules, and clear ownership of deliverables. Do not promise that AI can safely or automatically repair every project.
@@ -262,4 +295,4 @@ AI-generated or AI-assisted changes must be reviewed, tested, documented, and ap
 **Status:** Founder-proposed mission; concept development and market validation required.  
 **Organizational home:** DGX Technologies parent-level initiative, initially leveraging DHRX Infrastructure and DH Designs.  
 **Brand / legal status:** No new brand or legal entity approved.  
-**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Open design questions:** Precise cleanup problems, engagement types, service boundaries, technical stack, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
+**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Positioning confirmed by founder:** Technology-independent, ecosystem-oriented consultancy grounded in Decision and Context Engineering, with human judgment and accountable expertise mediating between people, processes, project information, technical systems, and AI.  \n**Open design questions:** Precise cleanup problems, engagement types, service boundaries, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
