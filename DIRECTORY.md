@@ -16,7 +16,7 @@ This repository is the working source of truth for the proposed parent corporati
 | [DHRX Infrastructure, LLC](./DGX%20Technologies/DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering |
 | [DKM Interactive, LLC](./DGX%20Technologies/DKM%20Interactive/) | Game development, interactive media, simulations, and immersive experiences |
 | [DHD Industrial, LLC](./DGX%20Technologies/DHD%20Industrial/) | Industrial design, product development, and manufacturing technology |
-| [DH Designs, LLC](./DGX%20Technologies/DH%20Designs/) | Web development, software, digital products, and digital design |
+| [DH Designs, LLC](./DGX%20Technologies/DH%20Designs/) | Web development, software, digital products, graphic design, branding, and digital design |
 
 ```text
 DGX TECHNOLOGICAL GROUP, INC.
@@ -81,7 +81,7 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 | [DHRX Infrastructure/](./DGX%20Technologies/DHRX%20Infrastructure/) | DHRX Infrastructure, LLC | Infrastructure Technology & Digital Engineering | **Created — active planning priority** |
 | [DKM Interactive/](./DGX%20Technologies/DKM%20Interactive/) | DKM Interactive, LLC | Game Development, Interactive Media & Immersive Experiences | **Created** |
 | [DHD Industrial/](./DGX%20Technologies/DHD%20Industrial/) | DHD Industrial, LLC | Industrial Design, Product Development & Manufacturing Technology | **Created** |
-| [DH Designs/](./DGX%20Technologies/DH%20Designs/) | DH Designs, LLC | Web Development, Software & Digital Design | **Created** |
+| [DH Designs/](./DGX%20Technologies/DH%20Designs/) | DH Designs, LLC | Web Development, Software, Graphic Design & Digital Design | **Created** |
 | [DGX Technologies/](./DGX%20Technologies/) | DGX Technologies, LLC | Technology consultancy and Decision and Context Engineering | **Group workspace established** |
 
 ### DHRX Infrastructure documents
