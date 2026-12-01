@@ -6,7 +6,7 @@
 
 ## 1. Purpose of this document
 
-This document establishes the founding identity, intended corporate architecture, operating-brand roles, and strategic direction of DGX Technologies. It is the starting reference for business planning and future corporate documentation.
+This document establishes the founding identity, intended corporate architecture, subsidiary roles, and strategic direction of DGX TECHNOLOGICAL GROUP, INC. and its proposed LLC subsidiaries. It is the starting reference for business planning and future corporate documentation.
 
 It is a planning document, not a legal formation document. The final entity structure, tax treatment, ownership instruments, licensing, insurance, and registrations must be reviewed with qualified legal and accounting professionals before implementation.
 
@@ -34,7 +34,7 @@ This is the working philosophy of DGX Technologies. It expresses a commitment to
 4. **Integration** — Bring complementary disciplines together when doing so creates better outcomes.
 5. **Responsibility** — Deliver work with technical care, honest representation of capabilities, and respect for clients, partners, and the public.
 
-## 3. Parent company identity
+## 3. Parent corporation identity
 
 **Parent corporation:** DGX TECHNOLOGICAL GROUP, INC.  
 **Role:** Umbrella corporation intended to own and oversee five operating LLC subsidiaries.
@@ -57,7 +57,7 @@ To build a durable, multidisciplinary technology group recognized for combining 
 
 ### Parent-level responsibilities
 
-As the organization develops, DGX Technologies may coordinate:
+As the group develops, DGX TECHNOLOGICAL GROUP, INC. may coordinate:
 
 - Corporate strategy, governance, and long-range planning.
 - Business development and strategic relationships.
