@@ -222,3 +222,19 @@ The planned methodology may include defined principles, assessment models and cr
 Training materials and a possible future practitioner credential may be explored after the framework is sufficiently documented and validated. No accreditation, independent recognition, or professional licensing status is implied.
 
 The intellectual-property ownership model—whether the parent corporation owns and licenses the methodology to subsidiaries or DGX Technologies, LLC owns it under group agreements—remains a decision for qualified legal and tax advice.
+
+
+## 6. Founder ownership and future board — working intent
+
+The founder intends to retain **100% of the founding ownership and beneficial interest** in DGX TECHNOLOGICAL GROUP, INC. The legal holder of the shares has not yet been selected. The two structures under consideration are:
+
+- **Direct ownership:** the founder personally holds all issued shares.
+- **Trust ownership:** a properly structured trust holds the shares, with the founder as beneficiary.
+
+This records the founder's intended ownership outcome, not a final decision about the legal shareholder of record. If a trust is used, its terms and related corporate documents must establish trustee authority, voting and shareholder rights, distributions, succession, amendment or revocation powers, and the founder's intended control. Beneficiary status alone does not necessarily provide voting or management authority.
+
+The founder anticipates that a board or other formal governing body may be established later as suitable members are identified. Board participation is distinct from share ownership: appointing directors or advisors does not by itself grant them equity. Any future board structure, appointment process, voting rules, fiduciary responsibilities, compensation, and equity issuance must be separately defined and reviewed.
+
+**Open decisions:** direct individual ownership versus trust ownership; trust type and trustee if applicable; initial and future board composition; share classes and voting rights; succession and transfer provisions. These matters require qualified legal and tax advice before formation.
+
+**Status:** Founder ownership intent confirmed in principle; legal ownership vehicle and board design remain open.
