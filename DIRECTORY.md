@@ -1,10 +1,34 @@
 # DGX TECHNOLOGICAL GROUP, INC. — Repository Directory
 
-> **Purpose:** Central navigation index for the DGX Technologies planning repository.  
+> **Purpose:** Central navigation index for the DGX group planning repository.  
 > **Repository:** [DHRXmedia/steady-structure](https://github.com/DHRXmedia/steady-structure)  
 > **Default branch:** `main`
 
-This repository is the working source of truth for DGX TECHNOLOGICAL GROUP, INC.'s proposed corporate foundation, five LLC subsidiary workspaces, business planning, and supporting documentation.
+This repository is the working source of truth for the proposed parent corporation, its five LLC subsidiary workspaces, business planning, and supporting documentation.
+
+## Proposed corporate hierarchy
+
+**Parent corporation:** DGX TECHNOLOGICAL GROUP, INC.
+
+| Proposed LLC subsidiary | Primary focus |
+|---|---|
+| [DGX Technologies, LLC](./DGX%20Technologies/) | Decision and Context Engineering consultancy, technology advisory, responsible AI, and cross-company innovation |
+| [DHRX Infrastructure, LLC](./DGX%20Technologies/DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering |
+| [DKM Interactive, LLC](./DGX%20Technologies/DKM%20Interactive/) | Game development, interactive media, simulations, and immersive experiences |
+| [DHD Industrial, LLC](./DGX%20Technologies/DHD%20Industrial/) | Industrial design, product development, and manufacturing technology |
+| [DH Designs, LLC](./DGX%20Technologies/DH%20Designs/) | Web development, software, digital products, and digital design |
+
+```text
+DGX TECHNOLOGICAL GROUP, INC.
+|
+|-- DGX Technologies, LLC
+|-- DHRX Infrastructure, LLC
+|-- DKM Interactive, LLC
+|-- DHD Industrial, LLC
+\-- DH Designs, LLC
+```
+
+This is the founder-confirmed intended planning structure. It does not establish that any entity has been legally formed, registered, capitalized, or approved. Name availability, ownership, tax treatment, governance, formation order, and intercompany agreements require professional review.
 
 ## Repository structure
 
@@ -39,119 +63,77 @@ steady-structure/
         `-- README.md
 ```
 
+## Group workspace
+
+### [DGX Technologies/](./DGX%20Technologies/)
+
+This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and the proposed DGX Technologies, LLC consultancy subsidiary, alongside the other subsidiary planning folders.
+
+| Document | Purpose | Status |
+|---|---|---|
+| [README.md](./DGX%20Technologies/README.md) | Group and subsidiary workspace landing page | **Updated** |
+| [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering, proprietary methodology, and decisions register | **Updated** |
+
+## Subsidiary workspaces
+
+| Directory | Proposed legal entity | Business focus | Status |
+|---|---|---|---|
+| [DHRX Infrastructure/](./DGX%20Technologies/DHRX%20Infrastructure/) | DHRX Infrastructure, LLC | Infrastructure Technology & Digital Engineering | **Created — active planning priority** |
+| [DKM Interactive/](./DGX%20Technologies/DKM%20Interactive/) | DKM Interactive, LLC | Game Development, Interactive Media & Immersive Experiences | **Created** |
+| [DHD Industrial/](./DGX%20Technologies/DHD%20Industrial/) | DHD Industrial, LLC | Industrial Design, Product Development & Manufacturing Technology | **Created** |
+| [DH Designs/](./DGX%20Technologies/DH%20Designs/) | DH Designs, LLC | Web Development, Software & Digital Design | **Created** |
+| [DGX Technologies/](./DGX%20Technologies/) | DGX Technologies, LLC | Technology consultancy and Decision and Context Engineering | **Group workspace established** |
+
+### DHRX Infrastructure documents
+
+| Document | Purpose | Status |
+|---|---|---|
+| [README.md](./DGX%20Technologies/DHRX%20Infrastructure/README.md) | Subsidiary workspace landing page and document navigation | **Updated** |
+| [DHRX Infrastructure Business Strategy & Development Plan.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Business%20Strategy%20%26%20Development%20Plan.md) | Positioning, proposed service portfolio, target markets, contract acquisition, procurement readiness, portfolio, delivery framework, risks, and initial 90-day sequence | **Working draft** |
+| [DHRX Infrastructure Capability Statement.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Capability%20Statement.md) | Draft company overview, candidate competencies, technical environment, differentiators, experience framework, teaming interests, and procurement-information placeholders | **Working draft — verification required before external use** |
+| [DHRX Infrastructure Procurement & Contract Acquisition Strategy.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Procurement%20%26%20Contract%20Acquisition%20Strategy.md) | Market-entry roadmap for APEX counseling, SEPTA, Pennsylvania procurement, PennDOT, Philadelphia, federal procurement, teaming, registrations, and opportunity screening | **Working strategy — research checked November 29, 2026** |
+| [DHRX Infrastructure Founder Experience & Technical Capability Inventory.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Founder%20Experience%20%26%20Technical%20Capability%20Inventory.md) | Internal inventory for founder experience, project evidence, software proficiency, delivery readiness, professional authorization boundaries, and demonstration projects | **Internal working template — founder input required** |
+
+The DKM Interactive, DHD Industrial, and DH Designs directories currently contain their subsidiary README files and planned documentation areas. Add future company-specific documents to the corresponding directory.
+
 ## Shared reference workspace
 
 ### [Reference/](./Reference/)
 
-Cross-company reference material for financing, certification, business support, and other research that may apply to multiple DGX operating brands.
+Cross-company reference material for financing, certification, business support, and other research that may apply to multiple DGX subsidiaries.
 
 | Document | Purpose | Status |
 |---|---|---|
 | [README.md](./Reference/README.md) | Reference folder purpose and navigation | **Created** |
 | [DGX Technologies Business Funding & Certification Guide.md](./Reference/DGX%20Technologies%20Business%20Funding%20%26%20Certification%20Guide.md) | Working guide to SBA financing and contracting programs, DBE, Pennsylvania and Philadelphia capital channels, grants, and funding readiness | **Working research guide — checked November 29, 2026** |
 
-## Parent company workspace
-
-### [DGX Technologies/](./DGX%20Technologies/)
-
-The group workspace is the central documentation location for the proposed parent corporation, its governance, DGX Technologies, LLC, and the four specialist LLC subsidiaries.
-
-| Document | Purpose | Status |
-|---|---|---|
-| [README.md](./DGX%20Technologies/README.md) | Landing page and navigation for the group workspace | **Created** |
-| [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | DGX heritage, philosophy, proposed parent corporation and five LLC subsidiaries, governance, shared services, Decision and Context Engineering, and decisions register | **Created** |
-
-## Operating-brand directories
-
-Each proposed LLC subsidiary has its own directory under `DGX Technologies/`. These are the standard locations for all future planning and continuation of work for that business.
-
-| Directory | Business focus | Status |
-|---|---|---|
-| [DHRX Infrastructure/](./DGX%20Technologies/DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering | **Created — active planning priority** |
-| [DKM Interactive/](./DGX%20Technologies/DKM%20Interactive/) | Game Development, Interactive Media & Immersive Experiences | **Created** |
-| [DHD Industrial/](./DGX%20Technologies/DHD%20Industrial/) | Industrial Design, Product Development & Manufacturing Technology | **Created** |
-| [DH Designs/](./DGX%20Technologies/DH%20Designs/) | Web Development, Software & Digital Design | **Created** |
-
-### DHRX Infrastructure documents
-
-| Document | Purpose | Status |
-|---|---|---|
-| [README.md](./DGX%20Technologies/DHRX%20Infrastructure/README.md) | Business workspace landing page and document navigation | **Created / maintained** |
-| [DHRX Infrastructure Business Strategy & Development Plan.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Business%20Strategy%20%26%20Development%20Plan.md) | Positioning, proposed service portfolio, target markets, contract acquisition, procurement readiness, portfolio, delivery framework, risks, and initial 90-day sequence | **Working draft** |
-| [DHRX Infrastructure Capability Statement.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Capability%20Statement.md) | Draft company overview, candidate competencies, technical environment, differentiators, experience framework, teaming interests, and procurement-information placeholders | **Working draft — verification required before external use** |
-| [DHRX Infrastructure Procurement & Contract Acquisition Strategy.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Procurement%20%26%20Contract%20Acquisition%20Strategy.md) | Research-based market-entry roadmap for APEX counseling, SEPTA, Pennsylvania procurement, PennDOT, Philadelphia, federal procurement, teaming, registrations, and opportunity screening | **Working strategy — research checked November 29, 2026** |
-| [DHRX Infrastructure Founder Experience & Technical Capability Inventory.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Founder%20Experience%20%26%20Technical%20Capability%20Inventory.md) | Internal inventory for founder experience, project evidence, software proficiency, delivery readiness, professional authorization boundaries, and demonstration projects | **Internal working template — founder input required** |
-
-The other subsidiary directories currently contain a `README.md` describing their purpose and planned documentation. Additional files should be created inside the relevant brand directory rather than at the repository root.
-
 ## Root-level documents
 
 | Document | Purpose | Status |
 |---|---|---|
-| [DGX_TECHNOLOGIES_CORPORATE_STRUCTURE.md](./DGX_TECHNOLOGIES_CORPORATE_STRUCTURE.md) | Initial group charter covering the founding philosophy, parent identity, operating brands, intended structure, shared resources, and strategic direction | **Created — initial charter** |
+| [DGX_TECHNOLOGIES_CORPORATE_STRUCTURE.md](./DGX_TECHNOLOGIES_CORPORATE_STRUCTURE.md) | High-level founding charter covering group identity, proposed parent corporation, five LLC subsidiaries, shared resources, and strategic direction | **Updated** |
 | [DIRECTORY.md](./DIRECTORY.md) | Repository navigation index and documentation map | **Maintained** |
-
-The detailed group identity and governance reference is maintained inside the `DGX Technologies/` folder. The root corporate structure document is the high-level charter; keep it aligned with the parent/subsidiary structure.
 
 ## Future documentation areas
 
-The following are planned documentation areas. They are not represented as existing directories until created and indexed here.
+Planned group-level areas may include:
 
-```text
-DGX Technologies/
-|
-|-- Corporate Governance/
-|   |-- OWNERSHIP_AND_ENTITY_STRATEGY.md
-|   |-- CORPORATE_POLICIES.md
-|   |-- RISK_AND_COMPLIANCE.md
-|   \-- CORPORATE_HISTORY.md
-|
-|-- Shared Operations/
-|   |-- PROJECT_DELIVERY_FRAMEWORK.md
-|   |-- QUALITY_ASSURANCE.md
-|   |-- DOCUMENT_CONTROL.md
-|   |-- TECHNOLOGY_AND_SYSTEMS.md
-|   \-- RESOURCE_AND_STAFFING_PLAN.md
-|
-|-- Business Development/
-|   |-- MARKET_RESEARCH.md
-|   |-- PROCUREMENT_STRATEGY.md
-|   |-- CONTRACT_PIPELINE.md
-|   |-- PARTNERSHIPS_AND_SUBCONTRACTING.md
-|   \-- PRICING_AND_PROPOSALS.md
-|
-|-- Finance/
-|   |-- STARTUP_BUDGET.md
-|   |-- FINANCIAL_MODEL.md
-|   |-- CASH_FLOW_AND_CONTROLS.md
-|   \-- INSURANCE_AND_RISK_COSTS.md
-|
-|-- Legal and Compliance/
-|   |-- ENTITY_FORMATION_CHECKLIST.md
-|   |-- REGISTRATIONS_AND_CERTIFICATIONS.md
-|   |-- CONTRACTING_REQUIREMENTS.md
-|   \-- PROFESSIONAL_LICENSING.md
-|
-|-- Portfolio/
-|   |-- PROJECT_INDEX.md
-|   |-- DEMONSTRATION_PROJECTS.md
-|   \-- CASE_STUDY_STANDARDS.md
-|
-\-- Resources/
-    |-- SOFTWARE_AND_TOOLING.md
-    |-- EQUIPMENT_AND_FIELD_SERVICES.md
-    |-- REFERENCE_MATERIALS.md
-    \-- GLOSSARY.md
-```
+- Corporate governance, ownership, and entity strategy.
+- Shared operations, quality assurance, document control, and technology systems.
+- Group business development, partnerships, and proposal standards.
+- Finance, budgets, cash flow, and internal controls.
+- Legal formation, registrations, contracts, and professional licensing.
+- Group portfolio, demonstration projects, and case-study standards.
+- Shared resources, software, equipment, and reference materials.
 
-These shared areas belong under the parent-company workspace unless a later decision establishes that a particular resource should be maintained within an individual operating brand.
+Create these directories only when their documents are ready to be maintained.
 
 ## Directory and documentation conventions
 
-1. **Parent folder:** Company-wide identity, governance, and shared corporate planning belong in `DGX Technologies/`.
-2. **Operating brands:** Documents specific to DGX Technologies, DHRX Infrastructure, DKM Interactive, DHD Industrial, or DH Designs belong in their respective directories.
+1. **Group workspace:** Parent-level identity, governance, and shared corporate planning belong in `DGX Technologies/`.
+2. **Subsidiaries:** Business-specific documents belong in the corresponding subsidiary directory.
 3. **Root:** Keep the repository root limited to repository-wide navigation and high-level entry-point documents.
-4. **Naming:** Use descriptive Markdown filenames. Use the business's established name for its directory; use consistent, readable filenames within it.
+4. **Naming:** Use descriptive Markdown filenames and consistent, readable names.
 5. **Status:** Distinguish **Approved**, **Working Draft**, **Planned**, and **Archived** material where status matters.
 6. **Source of truth:** Avoid duplicate authoritative documents. Link to the canonical document instead of copying it into multiple locations.
 7. **Accuracy:** Mark assumptions and unresolved decisions as pending. Do not present a proposed legal structure, certification, qualification, client engagement, or capability as established fact.
@@ -160,12 +142,10 @@ These shared areas belong under the parent-company workspace unless a later deci
 
 ## Continuation standard
 
-For the duration and continuation of DGX Technologies planning:
-
 - Use this repository structure as the default filing convention.
-- Create group-level and DGX Technologies, LLC documents inside `DGX Technologies/`.
-- Create business-specific documents inside the corresponding operating-brand directory.
+- Maintain group-level governance in the central group workspace.
+- Maintain subsidiary-specific plans in the relevant company directory.
 - Update this `DIRECTORY.md` whenever a directory or document is added, renamed, moved, or retired.
-- Keep the relevant `README.md` current when the purpose or contents of a folder materially change.
+- Keep relevant README files current when the purpose or contents of a folder materially change.
 
 **Index maintenance rule:** Update `DIRECTORY.md` in the same change as repository structure changes whenever practical.
