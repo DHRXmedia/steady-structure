@@ -36,14 +36,16 @@ This is the working philosophy of DGX Technologies. It expresses a commitment to
 
 ## 3. Parent company identity
 
-**Name:** DGX Technologies  
-**Role:** Parent company and coordinating corporate identity for a multidisciplinary technology group.
+**Parent corporation:** DGX TECHNOLOGICAL GROUP, INC.  
+**Role:** Umbrella corporation intended to own and oversee five operating LLC subsidiaries.
+
+**DGX Technologies, LLC** is a separate operating subsidiary focused on technology consulting, Decision and Context Engineering, and responsible AI and technology advisory.
 
 ### Proposed purpose
 
-DGX Technologies develops, coordinates, and supports specialized businesses working across infrastructure, engineering, industrial design, interactive experiences, and digital technologies.
+DGX TECHNOLOGICAL GROUP, INC. is intended to own, govern, and support specialized operating subsidiaries working across technology consulting, infrastructure, engineering, industrial design, interactive experiences, and digital technologies.
 
-The parent company is intended to provide strategic direction and shared business infrastructure while allowing each operating brand to develop its own expertise, customers, portfolio, and market position.
+The parent corporation is intended to provide group strategy, governance, investment oversight, and shared business infrastructure while allowing each LLC subsidiary to develop its own expertise, customers, portfolio, contracts, and market position.
 
 ### Working mission
 
@@ -69,20 +71,19 @@ As the organization develops, DGX Technologies may coordinate:
 
 Shared services should be established in a way that is operationally clear and appropriate to the legal structure ultimately selected.
 
-## 4. Operating-brand architecture
+## 4. Operating-subsidiary architecture
 
-The initial group consists of four specialized operating brands. Their names and intended roles are established below as the current planning direction.
+The founder has confirmed the intended structure of five LLC subsidiaries beneath DGX TECHNOLOGICAL GROUP, INC. The proposed legal names and primary roles are:
 
-| Operating brand | Primary focus |
+| Proposed LLC subsidiary | Primary focus |
 |---|---|
-| **DHRX Infrastructure** | Infrastructure technology and digital engineering |
-| **DKM Interactive** | Game development and immersive experiences |
-| **DHD Industrial** | Industrial design and manufacturing technology |
-| **DH Designs** | Web development, software, and digital design |
+| **DGX Technologies, LLC** | Technology consulting, Decision and Context Engineering, responsible AI, technology advisory, and cross-company innovation |
+| **DHRX Infrastructure, LLC** | Infrastructure technology and digital engineering |
+| **DKM Interactive, LLC** | Game development and immersive experiences |
+| **DHD Industrial, LLC** | Industrial design and manufacturing technology |
+| **DH Designs, LLC** | Web development, software, and digital design |
 
-Each brand should have its own service definition, target customers, portfolio, business-development plan, delivery standards, and financial performance tracking.
-
-The brands may collaborate on integrated projects when their capabilities complement one another.
+Each subsidiary should have its own service definition, target customers, portfolio, business-development plan, delivery standards, contracts, and financial performance tracking. The subsidiaries may collaborate on integrated projects when their capabilities complement one another.
 
 ### 4.1 DHRX Infrastructure
 
@@ -172,169 +173,52 @@ Manufacturing, machining, product certification, and safety-critical engineering
 
 DH Designs may also provide internal digital services to the other operating brands under documented priorities, budgets, and service expectations.
 
-## 5. Corporate structure: intended evolution
+## 5. Proposed legal entity structure
 
-The business architecture and the legal entity architecture are related but are not the same thing.
+The founder has revised the corporate architecture to a parent corporation with five separately organized LLC subsidiaries.
 
-### Initial operating model
+### Parent corporation
 
-The recommended starting point is to establish the parent business and operate the four brands as clearly defined divisions or registered fictitious names, as appropriate under the final legal and tax advice.
+**DGX TECHNOLOGICAL GROUP, INC.**
 
-This approach can reduce early administrative costs while the business validates its markets, customers, and revenue opportunities.
+The parent corporation is intended to provide group-level ownership, governance, strategy, investment oversight, and shared-services coordination.
 
-### Potential future model
+### Proposed subsidiaries
 
-As revenue, risk, contracts, staffing, ownership, and regulatory requirements develop, DGX may evaluate a parent entity with separately formed operating subsidiaries.
+1. **DGX Technologies, LLC** — technology consultancy, Decision and Context Engineering, responsible AI and technology advisory, and group-wide innovation.
+2. **DHRX Infrastructure, LLC** — Infrastructure Technology & Digital Engineering.
+3. **DKM Interactive, LLC** — game development, interactive media, simulations, and immersive experiences.
+4. **DHD Industrial, LLC** — industrial design, product development, and manufacturing technology.
+5. **DH Designs, LLC** — web development, software, digital products, and digital design.
 
-Illustrative future structure:
+### Hierarchy
 
 ```text
-DGX Technologies
+DGX TECHNOLOGICAL GROUP, INC.
 |
-|-- DHRX Infrastructure
-|-- DKM Interactive
-|-- DHD Industrial
-\-- DH Designs
+|-- DGX Technologies, LLC
+|-- DHRX Infrastructure, LLC
+|-- DKM Interactive, LLC
+|-- DHD Industrial, LLC
+\-- DH Designs, LLC
 ```
 
-This diagram represents the intended brand and operating relationship. It does not assert that separate subsidiaries currently exist or that any particular legal structure has been formed.
+This is the founder-confirmed intended planning structure. It does not assert that any entity has already been formed, registered, capitalized, or legally approved. The legal names, ownership, share and membership interests, governance, jurisdiction, tax treatment, formation order, and subsidiary operating arrangements remain subject to professional legal and accounting review.
 
-Separate entities may become appropriate where they provide meaningful liability separation, contracting flexibility, investment options, licensing alignment, or operational clarity. Any intercompany services, intellectual property ownership, shared employees, cost allocations, and contracts should be documented appropriately.
+### Formation and governance considerations
 
-## 6. Shared services and operating independence
+Before formation, obtain advice on name availability, parent ownership of subsidiaries, founder ownership of the parent, board and officer structure, subsidiary managers, tax classification, state registrations, insurance, professional licensing, banking, accounting, intercompany services, employee arrangements, intellectual-property ownership, cost allocations, contracts, and liability boundaries.
 
-DGX should centralize appropriate corporate functions without preventing each operating brand from developing its own market identity.
+Separate legal entities require appropriate separate records, accounts, contracts, and corporate formalities. A subsidiary structure does not by itself guarantee liability protection or tax advantages. Formation should be sequenced according to launch priorities, business need, cost, risk, and professional advice. DHRX Infrastructure remains the first active business-development priority; DGX Technologies, LLC is intended to lead the Decision and Context Engineering consultancy.
 
-### Potential shared services
 
-- Accounting, bookkeeping, and financial controls.
-- Corporate legal coordination and contract administration.
-- Insurance and risk management.
-- Human resources and recruiting.
-- IT, cybersecurity, and cloud infrastructure.
-- Document management and internal knowledge systems.
-- Procurement and vendor relationships.
-- Marketing infrastructure and corporate communications.
-- Project management standards and quality systems.
 
-### Operating-brand responsibilities
+## 13. Proprietary Decision and Context Engineering methodology
 
-Each operating brand should progressively own or manage:
+DGX Technologies, LLC is intended to develop the **DGX Decision and Context Engineering Framework** as a proprietary, version-controlled methodology. Its working eight-stage lifecycle is **Orient → Map → Examine → Interpret → Decide → Plan → Validate → Evolve**.
 
-- Service definitions and technical standards.
-- Customer relationships and market positioning.
-- Proposals, estimates, and delivery plans.
-- Portfolio and case studies.
-- Project staffing and specialist partners.
-- Quality assurance and client acceptance.
-- Revenue, direct costs, and operating performance.
+The planned methodology may include defined principles, assessment models and criteria, diagrams, ecosystem maps, decision models, templates, registers, checklists, practitioner guidance, case examples, and domain-specific adaptations. It should be piloted and validated before its assessment criteria or any scoring model are treated as established.
 
-The parent company should make cross-brand collaboration easier, not create unnecessary administrative layers.
+Training materials and a possible future practitioner credential may be explored after the framework is sufficiently documented and validated. No accreditation, independent recognition, or professional licensing status is implied.
 
-## 7. Cross-company collaboration
-
-A key advantage of the DGX structure is the ability to combine disciplines when a customer needs an integrated solution.
-
-Examples:
-
-| Example engagement | Potential participating brands |
-|---|---|
-| Transportation facility digital twin | DHRX Infrastructure + DKM Interactive + DH Designs |
-| Interactive infrastructure training simulator | DHRX Infrastructure + DKM Interactive |
-| Industrial product configurator | DHD Industrial + DH Designs |
-| Product demonstration environment | DHD Industrial + DKM Interactive |
-| Infrastructure asset information portal | DHRX Infrastructure + DH Designs |
-| Digital fabrication and product visualization | DHD Industrial + DKM Interactive |
-
-Each engagement should have a clearly identified contracting entity, accountable project lead, scope, budget, intellectual-property terms, and delivery responsibilities.
-
-## 8. Initial market and growth strategy
-
-### Geographic starting point
-
-The initial business-development focus is Philadelphia and Pennsylvania, with expansion into the Mid-Atlantic and broader markets as qualifications, capacity, relationships, and project opportunities support it.
-
-### Initial priority
-
-DHRX Infrastructure is the first active business-development priority.
-
-The initial approach should include:
-
-1. Identify public-sector and private infrastructure procurement opportunities.
-2. Register with relevant procurement systems.
-3. Develop a professional capability statement.
-4. Identify engineering and construction firms seeking specialist partners.
-5. Build a qualified subcontractor and professional-services network.
-6. Develop credible demonstration projects and documented past performance.
-7. Pursue appropriately scoped prime and subcontract opportunities.
-
-### Growth principle
-
-Build the organization to support larger contracts, but scale staffing, equipment, facilities, and fixed costs in response to demonstrated demand and delivery requirements.
-
-The company should not assume that all services must be performed in-house. Qualified subcontractors, strategic partners, rentals, and specialist vendors can provide flexibility during early growth.
-
-## 9. Portfolio and intellectual property principles
-
-The operating brands should develop portfolios that demonstrate outcomes rather than simply list software proficiency.
-
-Portfolio material must distinguish clearly between:
-
-- Completed client work.
-- Work performed as a subcontractor or team member.
-- Internal research and development.
-- Demonstration or concept projects.
-- Licensed or third-party materials.
-
-DGX should establish clear agreements covering ownership, licensing, reuse, confidentiality, client data, source files, models, code, and deliverables.
-
-Potential proprietary assets may include software, automation scripts, templates, digital workflows, interactive applications, design systems, and reusable technical components. Ownership and licensing should be documented before commercial distribution.
-
-## 10. Guiding business principles
-
-1. **Build for durability:** Prioritize lasting customer relationships and repeatable delivery capabilities.
-2. **Sell outcomes:** Explain the problems solved and value delivered, not merely the software used.
-3. **Remain multidisciplinary:** Preserve the ability to enter adjacent markets and combine capabilities.
-4. **Operate responsibly:** Maintain appropriate licensing, insurance, safety, cybersecurity, and quality practices.
-5. **Scale deliberately:** Match commitments and fixed costs to actual capacity and contracted demand.
-6. **Protect the work:** Establish clear contracts, intellectual-property rights, confidentiality, and records.
-7. **Keep evolving:** Treat learning and technological change as permanent parts of the DGX identity.
-
-## 11. Initial implementation roadmap
-
-| Stage | Focus | Intended outcome |
-|---|---|---|
-| 1 | Corporate foundation | Confirm identity, legal advice, ownership, and entity strategy |
-| 2 | DHRX launch preparation | Service catalog, capability statement, vendor registrations, portfolio |
-| 3 | Market entry | Partner outreach, procurement research, qualified proposals |
-| 4 | DH Designs enablement | Digital presence, internal tools, and software capabilities |
-| 5 | DKM and DHD development | Validate demand, develop portfolios, and establish specialist partnerships |
-| 6 | Group expansion | Evaluate subsidiaries, staffing, facilities, and new business opportunities |
-
-## 12. Decisions and items requiring confirmation
-
-The following are established as the current planning direction:
-
-- DGX Technologies is the parent-company identity.
-- DGX's historical origin is Dakeem's Graphics Exchange.
-- DGX is now understood as an evolving identity, not a limitation to graphics or an acronym that defines the company's current scope.
-- The working philosophy is **Evolution Without Boundaries**.
-- The four operating brands are DHRX Infrastructure, DKM Interactive, DHD Industrial, and DH Designs.
-- Infrastructure Technology & Digital Engineering is the first business-development priority.
-- The initial geographic focus is Philadelphia / Pennsylvania, followed by the Mid-Atlantic.
-- The intended business model can include consulting, technical production, subcontracting, software, and integrated technology solutions.
-
-Items to resolve before legal formation or external representation:
-
-- Final legal entity name and availability.
-- Founder ownership and any future equity arrangements.
-- Entity type, tax election, and parent/subsidiary structure.
-- Fictitious-name and trademark availability.
-- Appropriate NAICS and procurement codes.
-- Required professional licenses, registrations, and insurance.
-- Certification eligibility and application strategy.
-- Contracting authority and intercompany agreements.
-
----
-
-**Document stewardship:** This is the foundational corporate planning document. Update it when a material company-level decision is made, and record the reason for significant changes. Use `DIRECTORY.md` as the repository navigation index.
+The intellectual-property ownership model—whether the parent corporation owns and licenses the methodology to subsidiaries or DGX Technologies, LLC owns it under group agreements—remains a decision for qualified legal and tax advice.
