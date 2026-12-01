@@ -1,10 +1,10 @@
-# DGX Technologies — Repository Directory
+# DGX TECHNOLOGICAL GROUP, INC. — Repository Directory
 
 > **Purpose:** Central navigation index for the DGX Technologies planning repository.  
 > **Repository:** [DHRXmedia/steady-structure](https://github.com/DHRXmedia/steady-structure)  
 > **Default branch:** `main`
 
-This repository is the working source of truth for DGX Technologies' corporate foundation, operating-brand architecture, business planning, and future supporting documentation.
+This repository is the working source of truth for DGX TECHNOLOGICAL GROUP, INC.'s proposed corporate foundation, five LLC subsidiary workspaces, business planning, and supporting documentation.
 
 ## Repository structure
 
@@ -54,16 +54,16 @@ Cross-company reference material for financing, certification, business support,
 
 ### [DGX Technologies/](./DGX%20Technologies/)
 
-The parent-company folder is the central workspace for corporate identity, governance, and the four operating brands.
+The group workspace is the central documentation location for the proposed parent corporation, its governance, DGX Technologies, LLC, and the four specialist LLC subsidiaries.
 
 | Document | Purpose | Status |
 |---|---|---|
-| [README.md](./DGX%20Technologies/README.md) | Landing page and navigation for the parent-company workspace | **Created** |
-| [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | DGX heritage, philosophy, mission, vision, brand architecture, governance principles, shared services, and decisions register | **Created** |
+| [README.md](./DGX%20Technologies/README.md) | Landing page and navigation for the group workspace | **Created** |
+| [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | DGX heritage, philosophy, proposed parent corporation and five LLC subsidiaries, governance, shared services, Decision and Context Engineering, and decisions register | **Created** |
 
 ## Operating-brand directories
 
-Each operating brand has its own directory under `DGX Technologies/`. These are the standard locations for all future planning and continuation of work for that business.
+Each proposed LLC subsidiary has its own directory under `DGX Technologies/`. These are the standard locations for all future planning and continuation of work for that business.
 
 | Directory | Business focus | Status |
 |---|---|---|
@@ -82,7 +82,7 @@ Each operating brand has its own directory under `DGX Technologies/`. These are 
 | [DHRX Infrastructure Procurement & Contract Acquisition Strategy.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Procurement%20%26%20Contract%20Acquisition%20Strategy.md) | Research-based market-entry roadmap for APEX counseling, SEPTA, Pennsylvania procurement, PennDOT, Philadelphia, federal procurement, teaming, registrations, and opportunity screening | **Working strategy — research checked November 29, 2026** |
 | [DHRX Infrastructure Founder Experience & Technical Capability Inventory.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Founder%20Experience%20%26%20Technical%20Capability%20Inventory.md) | Internal inventory for founder experience, project evidence, software proficiency, delivery readiness, professional authorization boundaries, and demonstration projects | **Internal working template — founder input required** |
 
-The other operating-brand directories currently contain a `README.md` describing their purpose and planned documentation. Additional files should be created inside the relevant brand directory rather than at the repository root.
+The other subsidiary directories currently contain a `README.md` describing their purpose and planned documentation. Additional files should be created inside the relevant brand directory rather than at the repository root.
 
 ## Root-level documents
 
@@ -91,7 +91,7 @@ The other operating-brand directories currently contain a `README.md` describing
 | [DGX_TECHNOLOGIES_CORPORATE_STRUCTURE.md](./DGX_TECHNOLOGIES_CORPORATE_STRUCTURE.md) | Initial group charter covering the founding philosophy, parent identity, operating brands, intended structure, shared resources, and strategic direction | **Created — initial charter** |
 | [DIRECTORY.md](./DIRECTORY.md) | Repository navigation index and documentation map | **Maintained** |
 
-The detailed parent-company identity and governance reference is maintained inside the `DGX Technologies/` folder. The root corporate structure document remains the initial high-level charter; update or supersede it deliberately if the parent-level source of truth changes.
+The detailed group identity and governance reference is maintained inside the `DGX Technologies/` folder. The root corporate structure document is the high-level charter; keep it aligned with the parent/subsidiary structure.
 
 ## Future documentation areas
 
@@ -149,7 +149,7 @@ These shared areas belong under the parent-company workspace unless a later deci
 ## Directory and documentation conventions
 
 1. **Parent folder:** Company-wide identity, governance, and shared corporate planning belong in `DGX Technologies/`.
-2. **Operating brands:** Documents specific to DHRX Infrastructure, DKM Interactive, DHD Industrial, or DH Designs belong in their respective directories.
+2. **Operating brands:** Documents specific to DGX Technologies, DHRX Infrastructure, DKM Interactive, DHD Industrial, or DH Designs belong in their respective directories.
 3. **Root:** Keep the repository root limited to repository-wide navigation and high-level entry-point documents.
 4. **Naming:** Use descriptive Markdown filenames. Use the business's established name for its directory; use consistent, readable filenames within it.
 5. **Status:** Distinguish **Approved**, **Working Draft**, **Planned**, and **Archived** material where status matters.
@@ -163,7 +163,7 @@ These shared areas belong under the parent-company workspace unless a later deci
 For the duration and continuation of DGX Technologies planning:
 
 - Use this repository structure as the default filing convention.
-- Create parent-company documents inside `DGX Technologies/`.
+- Create group-level and DGX Technologies, LLC documents inside `DGX Technologies/`.
 - Create business-specific documents inside the corresponding operating-brand directory.
 - Update this `DIRECTORY.md` whenever a directory or document is added, renamed, moved, or retired.
 - Keep the relevant `README.md` current when the purpose or contents of a folder materially change.
