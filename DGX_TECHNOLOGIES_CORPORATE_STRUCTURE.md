@@ -203,11 +203,11 @@ DGX TECHNOLOGICAL GROUP, INC.
 \-- DH Designs, LLC
 ```
 
-This is the founder-confirmed intended planning structure. It does not assert that any entity has already been formed, registered, capitalized, or legally approved. The legal names, ownership, share and membership interests, governance, jurisdiction, tax treatment, formation order, and subsidiary operating arrangements remain subject to professional legal and accounting review.
+This is the founder-confirmed intended planning structure. The founder has also confirmed the intended ownership model: **DGX TECHNOLOGICAL GROUP, INC. will own 100% of the membership interests in each of the five LLC subsidiaries**, making them wholly owned subsidiaries. This does not assert that any entity has already been formed, registered, capitalized, or legally approved, or that the ownership has been legally established. The legal names, founder's ownership of the parent, share and membership records, governance, jurisdiction, tax treatment, formation order, and subsidiary operating arrangements remain subject to professional legal and accounting review.
 
 ### Formation and governance considerations
 
-Before formation, obtain advice on name availability, parent ownership of subsidiaries, founder ownership of the parent, board and officer structure, subsidiary managers, tax classification, state registrations, insurance, professional licensing, banking, accounting, intercompany services, employee arrangements, intellectual-property ownership, cost allocations, contracts, and liability boundaries.
+Before formation, obtain advice on name availability, documenting 100% parent ownership of each LLC, founder ownership of the parent, board and officer structure, subsidiary managers, tax classification, state registrations, insurance, professional licensing, banking, accounting, intercompany services, employee arrangements, intellectual-property ownership, cost allocations, contracts, and liability boundaries.
 
 Separate legal entities require appropriate separate records, accounts, contracts, and corporate formalities. A subsidiary structure does not by itself guarantee liability protection or tax advantages. Formation should be sequenced according to launch priorities, business need, cost, risk, and professional advice. DHRX Infrastructure remains the first active business-development priority; DGX Technologies, LLC is intended to lead the Decision and Context Engineering consultancy.
 
