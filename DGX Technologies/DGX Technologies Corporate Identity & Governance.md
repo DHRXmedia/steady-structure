@@ -356,6 +356,25 @@ The assessment and implementation stages should remain commercially and contract
 6. **Validate and hand over** — Demonstrate agreed outcomes, provide documentation and knowledge transfer, and identify any remaining risks or future work.
 7. **Support or evolve** — Offer separately agreed maintenance, advisory, optimization, or future-phase services where appropriate.
 
+### Optional ongoing service — Project Intelligence and Technology Advisory
+
+The founder has also approved the direction of an optional **ongoing Project Intelligence and Technology Advisory** service. This would support clients beyond a one-time assessment or a defined recovery project, helping them make informed decisions as their technology, workflows, teams, and business needs evolve.
+
+Depending on the client's needs and the agreed scope, advisory work may include:
+- Periodic reviews of project health, technology architecture, information quality, delivery workflows, and emerging risks.
+- Independent evaluation of software, platforms, AI tools, automation opportunities, integrations, and technology investments.
+- Guidance on AI adoption, including appropriate use cases, context and data readiness, human review, governance, and output validation.
+- Roadmap maintenance and prioritization as business objectives, constraints, and technology options change.
+- Facilitation and translation between leadership, business users, technical teams, vendors, and specialist advisers.
+- Decision support for retain / upgrade / replace / integrate / retire choices, including trade-offs, dependencies, lifecycle costs, and implementation risks.
+- Review of recovery outcomes and recommendations for continuous improvement, capability development, and operational readiness.
+
+This is an advisory relationship, not an implied transfer of operational authority or responsibility for the client's technology environment. The client retains decision rights and responsibility for approvals, procurement, staffing, security, compliance, and operations unless a separate written agreement expressly assigns particular services to DGX. DGX should distinguish recommendations from implementation work and should not present itself as a substitute for licensed, regulated, or specialist professionals.
+
+The advisory service may be contracted as a recurring retainer, a defined periodic review, or another clearly scoped arrangement. The agreement should specify cadence, access, named stakeholders, response expectations, deliverables, fees, exclusions, confidentiality, conflicts, and the boundary between advice and execution. Any implementation arising from advisory recommendations requires separate authorization unless it is explicitly included in the agreement.
+
+Clients may engage DGX for advisory support after an assessment or recovery project, or independently where sufficient context can be established. The service should remain technology-independent and evidence-led; it must not create unnecessary dependency on DGX or a particular vendor, platform, or AI provider.
+
 ### Responsible delivery principles
 
 AI-generated or AI-assisted changes must be reviewed, tested, documented, and approved through an appropriate human-controlled process. Client code, models, credentials, personal information, infrastructure data, and confidential project materials must only be processed in tools and environments authorized by the client and contract. Establish source-control practices, backups, rollback plans, test coverage, security review, data-handling rules, and clear ownership of deliverables. Do not promise that AI can safely or automatically repair every project.
