@@ -498,3 +498,9 @@ Specific capacity-planning models, forecasting horizons, utilization measures, r
 The founder confirms overseeing financial planning and cost management for BIM and digital-engineering operations. This included developing annual budgets, forecasting expenditures, tracking costs, evaluating the return on technology investments, and reporting financial performance to leadership. This experience complements the previously documented management of software and hardware costs, licensing, vendor relationships, technology renewals, and recommendations for budget allocations across departments and projects.
 
 Specific annual budget values, forecast periods, cost centers, budget ownership and approval authority, financial reporting formats and cadence, return-on-investment methods, baseline assumptions, variance-management procedures, and documented financial outcomes remain to be confirmed. Do not infer final enterprise budget authority, quantified savings, or investment returns without supporting records.
+
+## Technology Contracting and Vendor Commercial Management
+
+The founder confirms negotiating technology contracts and commercial terms with software vendors and service providers. This included pricing, software licensing agreements, enterprise discounts, renewals, and service-level agreements. This complements the previously documented responsibilities for vendor relationship management, license allocation, contract renewals, technology lifecycle management, and technology budget planning.
+
+Specific vendors, contract types, negotiation authority, agreement values and durations, discount levels, service-level measures, renewal outcomes, and supporting records remain to be documented. Do not infer legal signatory authority, contract values, or quantified savings without confirmation.
