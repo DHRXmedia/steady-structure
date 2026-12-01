@@ -1,7 +1,7 @@
 # DHRX Infrastructure — Founder Experience & Technical Capability Inventory
 
 **Document type:** Internal working inventory  
-**Status:** Founder role and ten BIM Manager responsibility areas confirmed, including cross-organizational BIM governance reviews, corrective actions, leadership reporting, technology investment and implementation oversight, and confirmation of measurable technology success criteria; project examples, chronology, proficiency ratings, specific metrics, outcomes, and evidence review remain in progress  
+**Status:** Founder role and ten BIM Manager responsibility areas confirmed, including enterprise BIM governance, technology strategy and implementation, digital engineering delivery, cybersecurity coordination, organizational change, maturity assessment, innovation, external collaboration, and workforce development and succession planning; project examples, chronology, proficiency ratings, specific metrics, outcomes, and evidence review remain in progress  
 **Prepared:** November 29, 2026  
 **Applies to:** DHRX Infrastructure, a DGX Technologies operating brand
 
