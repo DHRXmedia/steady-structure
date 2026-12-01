@@ -65,7 +65,7 @@ The proposed DGX group consists of one parent corporation and five separately or
 | **DHRX Infrastructure, LLC** | Infrastructure technology and digital engineering |
 | **DKM Interactive, LLC** | Game development, interactive media, and immersive experiences |
 | **DHD Industrial, LLC** | Industrial design, product development, and manufacturing technology |
-| **DH Designs, LLC** | Web development, software, and digital design |
+| **DH Designs, LLC** | Web development, software, graphic design, branding, and digital design |
 
 Each subsidiary has its own planning directory under the DGX Technologies group workspace. The subsidiaries may collaborate on integrated projects when their capabilities complement one another. The planning directories do not themselves create legal entities.
 
