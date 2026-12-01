@@ -485,3 +485,10 @@ Specific systems and platforms, interfaces and data-exchange methods, asset info
 The founder confirms overseeing workforce development and succession planning for BIM and digital-engineering teams. This included identifying future skill requirements, developing talent pipelines, mentoring emerging leaders, and preparing personnel for increasingly advanced technical and management roles. This complements the previously documented experience defining technical competencies and career-development paths, developing training programs and learning materials, and recruiting or assessing BIM/CAD/design-technology personnel.
 
 Specific workforce plans, pipeline and succession models, role-readiness criteria, mentoring arrangements, training outcomes, retention or promotion results, and examples of staff transitions into advanced roles remain to be documented. Do not imply guaranteed promotions, formal HR authority, or measured workforce outcomes without supporting evidence.
+
+
+## Enterprise Resource and Capacity Planning
+
+The founder confirms establishing and/or overseeing organizational resource-capacity planning across multiple projects and departments. This included forecasting staffing needs, balancing workloads, identifying resource constraints, and aligning personnel and technology resources with business priorities. This experience complements the previously documented responsibilities for resource planning, estimating, BIM budgets, team coordination across offices and time zones, workload distribution, and technology investment planning.
+
+Specific capacity-planning models, forecasting horizons, utilization measures, resource-allocation authority, staffing scenarios, constraints escalated, planning cadence, tools, and measurable outcomes remain to be documented. Do not infer final hiring authority, ownership of enterprise budgets, or quantified improvements in utilization or delivery performance without supporting evidence.
