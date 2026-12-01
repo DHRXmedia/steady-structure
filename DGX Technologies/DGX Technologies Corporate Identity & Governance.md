@@ -242,7 +242,16 @@ Potential engagements could include:
 - Establishing repeatable standards, tests, validation checks, governance, and handover procedures.
 - Helping teams adopt responsible AI-assisted and natural-language-driven development workflows.
 
-These are service hypotheses, not yet approved service commitments. Define the exact meaning of "project cleanup," target customer, project types, intake process, deliverables, exclusions, pricing, acceptance criteria, and support obligations before marketing the consultancy.
+### Target customer markets — founder-confirmed direction
+
+The founder confirms that the consultancy should serve **both organizational clients and individual / small-business clients**:
+
+1. **Organizations with legacy or inherited projects** — established companies, public agencies, engineering and architecture firms, contractors, technology teams, and other organizations dealing with aging, disorganized, incomplete, poorly documented, or difficult-to-maintain BIM and software projects.
+2. **Individuals, founders, and small businesses using AI-assisted or vibe-coded development** — people and small teams who have created websites, applications, prototypes, or other software with AI tools and need help reviewing, debugging, restructuring, securing, documenting, testing, or preparing the work for reliable use and future development.
+
+The consultancy should not assume that every organizational client has a legacy system or that every individual-built project was created through vibe coding. Each engagement should begin with a structured assessment of the actual project, its ownership, condition, intended use, risks, and desired outcome.
+
+These are service hypotheses, not yet approved service commitments. Define the exact meaning of "project cleanup," project types, intake process, deliverables, exclusions, pricing, acceptance criteria, and support obligations before marketing the consultancy.
 
 ### Responsible delivery principles
 
@@ -253,4 +262,4 @@ AI-generated or AI-assisted changes must be reviewed, tested, documented, and ap
 **Status:** Founder-proposed mission; concept development and market validation required.  
 **Organizational home:** DGX Technologies parent-level initiative, initially leveraging DHRX Infrastructure and DH Designs.  
 **Brand / legal status:** No new brand or legal entity approved.  
-**Open design questions:** Target customer segments, precise cleanup problems, engagement types, service boundaries, technical stack, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
+**Founder-confirmed market direction:** Serve both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects requiring professional cleanup and stabilization.  \n**Open design questions:** Precise cleanup problems, engagement types, service boundaries, technical stack, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
