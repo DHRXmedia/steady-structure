@@ -168,14 +168,14 @@ DGX TECHNOLOGICAL GROUP, INC.
 \-- DH Designs, LLC
 ```
 
-The founder has approved this as the **intended planning structure**. It is not confirmation that any of these entities have been formed, registered, funded, or legally approved. The exact ownership percentages, directors, officers, managers, membership interests, jurisdiction, tax classification, capitalization, and formation sequence remain to be determined.
+The founder has approved this as the **intended planning structure**, including the intention that **DGX TECHNOLOGICAL GROUP, INC. own 100% of the membership interests in each of the five LLC subsidiaries**, making each a wholly owned subsidiary. This is the intended ownership model for planning purposes; it is not confirmation that any of these entities have been formed, registered, funded, or legally approved. The exact implementation, directors, officers, managers, membership interests, jurisdiction, tax classification, capitalization, and formation sequence remain subject to professional review.
 
 ### Professional review and implementation requirements
 
 Before formation or external representation, obtain qualified legal and tax advice regarding:
 - Availability and reservation of each proposed legal name in the relevant jurisdiction.
 - Whether the parent should be a corporation and the subsidiaries LLCs, including tax elections and any alternative structure.
-- Ownership of each subsidiary by the parent and the documentation required to establish that ownership.
+- Establishing the parent's intended 100% ownership of each subsidiary, including initial capital contributions, membership ledgers, operating agreements, consents, and other records required to document sole membership.
 - Founder ownership of the parent, share classes, voting rights, board composition, officers, and reserved matters.
 - Subsidiary operating agreements, managers, officers, member rights, and decision authority.
 - State registrations, registered offices/agents, annual reports, franchise or other taxes, and good-standing requirements.
@@ -211,7 +211,7 @@ The current eight-stage lifecycle—**Orient → Map → Examine → Interpret �
 
 ### Ownership and governance intent
 
-DGX Technologies, LLC is intended to lead methodology research, development, documentation, training, and consulting use. Ownership of the framework and its associated intellectual property should be explicitly established in the group's formation and intercompany agreements. The parent corporation may own the intellectual property and license it to DGX Technologies, LLC and other subsidiaries, or the consultancy subsidiary may own it under a documented group policy; this allocation remains a legal and tax decision pending professional advice.
+DGX Technologies, LLC is intended to lead methodology research, development, documentation, training, and consulting use. Ownership of the framework and its associated intellectual property should be explicitly established in the group's formation and intercompany agreements. The founder's intended wholly owned subsidiary structure means the parent would own all membership interests in DGX Technologies, LLC, but that does not by itself determine which legal entity should own the methodology IP. The parent corporation may own the intellectual property and license it to DGX Technologies, LLC and other subsidiaries, or the consultancy subsidiary may own it under a documented group policy; this allocation remains a legal and tax decision pending professional advice.
 
 The methodology should distinguish public-facing principles from proprietary implementation materials. Client-confidential information must not be incorporated into reusable examples, templates, training, or product materials without authorization and appropriate anonymization.
 
