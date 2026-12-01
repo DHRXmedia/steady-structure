@@ -101,16 +101,16 @@ A complete project may involve:
 
 Wayfinding can be delivered as a standalone service or integrated into a larger branding, website, facility, infrastructure, or digital-transformation engagement.
 
-### Potential wayfinding markets
+### Priority wayfinding markets
 
-- Transportation facilities and transit environments.
-- Healthcare campuses and medical facilities.
-- Universities, schools, and institutional campuses.
-- Municipal buildings, civic spaces, and public facilities.
-- Commercial buildings, offices, and mixed-use developments.
-- Industrial sites, warehouses, and distribution facilities.
-- Parks, cultural destinations, visitor attractions, and event venues.
-- Large organizations with complex internal navigation needs.
+The initial market-development priorities are:
+
+1. **Transportation and infrastructure:** transit facilities, stations, terminals, interchanges, and other complex transportation environments.
+2. **Institutional campuses:** universities, schools, civic facilities, and large public institutions.
+3. **Healthcare facilities:** hospitals, medical campuses, clinics, and specialist care environments.
+4. **Commercial environments:** office buildings, mixed-use developments, commercial properties, and large workplaces.
+
+These markets are a starting priority, not an exclusive boundary. Additional potential markets include industrial sites, warehouses, distribution facilities, parks, cultural destinations, visitor attractions, event venues, and other organizations with complex navigation needs.
 
 Project-specific requirements may include applicable accessibility standards, building and fire codes, transportation standards, local regulations, language access, and owner standards. These should be identified and verified for each project and jurisdiction.
 
@@ -270,7 +270,7 @@ Targets should be established after the company has delivery baselines and a cle
 ## 14. Decisions still to be developed
 
 - Initial balance between brand/graphic, web/software, and wayfinding services.
-- Priority wayfinding markets and geographic scope.
+- Geographic scope and sequencing for the confirmed priority wayfinding markets.
 - **Confirmed direction: complete-system wayfinding.** DH Designs will position its wayfinding offering around the full system—from discovery, user and destination analysis, wayfinding strategy, information architecture, and physical/digital design through implementation coordination, validation, and ongoing updates. Delivery may involve qualified specialist partners for regulated or technically specialized work, fabrication, and installation. DH Designs will define its own scope and accountability clearly rather than implying that every specialist activity is performed in-house.
 - Mapping and geospatial toolchain.
 - Specialist partner network and qualification requirements.
