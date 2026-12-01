@@ -14,8 +14,8 @@ This repository is the working source of truth for the proposed parent corporati
 |---|---|
 | [DGX Technologies, LLC](./DGX%20Technologies/) | Decision and Context Engineering consultancy, technology advisory, responsible AI, and cross-company innovation |
 | [DHRX Infrastructure, LLC](./DGX%20Technologies/DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering |
-| [DKM Interactive, LLC](./DGX%20Technologies/DKM%20Interactive/) | Game development, interactive media, simulations, and immersive experiences |
-| [DHD Industrial, LLC](./DGX%20Technologies/DHD%20Industrial/) | Industrial design, product development, and manufacturing technology |
+| [DKM Interactive, LLC](./DGX%20Technologies/DKM%20Interactive/) | Original games and immersive products; commissioned interactive development and client services |
+| [DHD Industrial, LLC](./DGX%20Technologies/DHD%20Industrial/) | Industrial-design and product-development services; DHD-owned products and manufacturing |
 | [DH Designs, LLC](./DGX%20Technologies/DH%20Designs/) | Web development, software, digital products, graphic design, branding, and digital design |
 
 ```text
@@ -45,6 +45,7 @@ steady-structure/
 `-- DGX Technologies/
     |-- README.md
     |-- DGX Technologies Corporate Identity & Governance.md
+    |-- DGX Technologies Business Strategy & Development Plan.md
     |
     |-- DHRX Infrastructure/
     |   |-- README.md
@@ -58,7 +59,8 @@ steady-structure/
     |   `-- DKM Interactive Business Strategy & Development Plan.md
     |
     |-- DHD Industrial/
-    |   `-- README.md
+    |   |-- README.md
+    |   `-- DHD Industrial Business Strategy & Development Plan.md
     |
     `-- DH Designs/
         `-- README.md
@@ -73,7 +75,8 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 | Document | Purpose | Status |
 |---|---|---|
 | [README.md](./DGX%20Technologies/README.md) | Group and subsidiary workspace landing page | **Updated** |
-| [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering, proprietary methodology, and decisions register | **Updated** |\n| [DGX Technologies, LLC Business Strategy & Development Plan.md](./DGX%20Technologies/DGX%20Technologies%20Business%20Strategy%20%26%20Development%20Plan.md) | Consultancy positioning, methodology, three-service portfolio, target markets, delivery model, revenue approach, group relationships, and development priorities | **Working draft** |
+| [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering, proprietary methodology, and decisions register | **Updated** |
+| [DGX Technologies, LLC Business Strategy & Development Plan.md](./DGX%20Technologies/DGX%20Technologies%20Business%20Strategy%20%26%20Development%20Plan.md) | Consultancy positioning, methodology, three-service portfolio, target markets, delivery model, revenue approach, group relationships, and development priorities | **Working draft** |
 
 ## Subsidiary workspaces
 
@@ -81,7 +84,7 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 |---|---|---|---|
 | [DHRX Infrastructure/](./DGX%20Technologies/DHRX%20Infrastructure/) | DHRX Infrastructure, LLC | Infrastructure Technology & Digital Engineering | **Created — active planning priority** |
 | [DKM Interactive/](./DGX%20Technologies/DKM%20Interactive/) | DKM Interactive, LLC | Original games and immersive products; commissioned interactive development and client services | **Created — strategy drafted** |
-| [DHD Industrial/](./DGX%20Technologies/DHD%20Industrial/) | DHD Industrial, LLC | Industrial Design, Product Development & Manufacturing Technology | **Created** |
+| [DHD Industrial/](./DGX%20Technologies/DHD%20Industrial/) | DHD Industrial, LLC | Industrial design and product-development services; DHD-owned products and manufacturing | **Created — strategy drafted** |
 | [DH Designs/](./DGX%20Technologies/DH%20Designs/) | DH Designs, LLC | Web Development, Software, Graphic Design & Digital Design | **Created** |
 | [DGX Technologies/](./DGX%20Technologies/) | DGX Technologies, LLC | Technology consultancy and Decision and Context Engineering | **Group workspace established** |
 
@@ -95,7 +98,7 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 | [DHRX Infrastructure Procurement & Contract Acquisition Strategy.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Procurement%20%26%20Contract%20Acquisition%20Strategy.md) | Market-entry roadmap for APEX counseling, SEPTA, Pennsylvania procurement, PennDOT, Philadelphia, federal procurement, teaming, registrations, and opportunity screening | **Working strategy — research checked November 29, 2026** |
 | [DHRX Infrastructure Founder Experience & Technical Capability Inventory.md](./DGX%20Technologies/DHRX%20Infrastructure/DHRX%20Infrastructure%20Founder%20Experience%20%26%20Technical%20Capability%20Inventory.md) | Internal inventory for founder experience, project evidence, software proficiency, delivery readiness, professional authorization boundaries, and demonstration projects | **Internal working template — founder input required** |
 
-The DKM Interactive directory contains its subsidiary README and [Business Strategy & Development Plan](./DGX%20Technologies/DKM%20Interactive/DKM%20Interactive%20Business%20Strategy%20%26%20Development%20Plan.md). The DHD Industrial and DH Designs directories currently contain their subsidiary README files and planned documentation areas. Add future company-specific documents to the corresponding directory.
+The DKM Interactive directory contains its subsidiary README and [Business Strategy & Development Plan](./DGX%20Technologies/DKM%20Interactive/DKM%20Interactive%20Business%20Strategy%20%26%20Development%20Plan.md). The DHD Industrial directory contains its README and [Business Strategy & Development Plan](./DGX%20Technologies/DHD%20Industrial/DHD%20Industrial%20Business%20Strategy%20%26%20Development%20Plan.md). The DH Designs directory currently contains its subsidiary README. Add future company-specific documents to the corresponding directory.
 
 ## Shared reference workspace
 
@@ -146,7 +149,5 @@ Create these directories only when their documents are ready to be maintained.
 - Use this repository structure as the default filing convention.
 - Maintain group-level governance in the central group workspace.
 - Maintain subsidiary-specific plans in the relevant company directory.
-- Update this `DIRECTORY.md` whenever a directory or document is added, renamed, moved, or retired.
+- Update this `DIRECTORY.md` in the same change as repository structure changes whenever practical.
 - Keep relevant README files current when the purpose or contents of a folder materially change.
-
-**Index maintenance rule:** Update `DIRECTORY.md` in the same change as repository structure changes whenever practical.
