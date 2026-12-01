@@ -55,3 +55,11 @@ The consultancy will develop the **DGX Decision and Context Engineering Framewor
 The consultancy serves both organizations with legacy or inherited BIM/software projects and individuals or small businesses with AI-assisted or vibe-coded projects needing professional review, cleanup, repair, stabilization, or guidance. Its assessment, implementation, and advisory services are separately scoped. AI is an assistant—not a source of truth—and human judgment, domain expertise, evidence, and accountable approval remain central.
 
 See the [Corporate Identity & Governance document](./DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) for the full methodology and governance direction.
+
+
+## Founder ownership and future governance
+
+The founder intends to retain **100% of the founding ownership and beneficial interest** in DGX TECHNOLOGICAL GROUP, INC. The shareholder of record has not been decided: the founder is considering either direct individual ownership or ownership through a trust with the founder as beneficiary. If a trust is selected, its trustee powers and the allocation of voting, shareholder, succession, and control rights must be carefully documented; beneficiary status alone does not necessarily confer those rights.
+
+A board or other formal governing body may be established later as appropriate members are identified. Board participation is separate from equity ownership, and no future board member has been promised shares. The ownership vehicle, trust terms (if applicable), board composition, and corporate governance documents remain subject to qualified legal and tax advice.
+
