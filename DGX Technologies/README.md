@@ -12,7 +12,7 @@ This folder is the central corporate workspace for the proposed DGX TECHNOLOGICA
 | [DHRX Infrastructure, LLC](./DHRX%20Infrastructure/) | Infrastructure Technology & Digital Engineering |
 | [DKM Interactive, LLC](./DKM%20Interactive/) | Game development, interactive media, simulations, and immersive experiences |
 | [DHD Industrial, LLC](./DHD%20Industrial/) | Industrial design, product development, and manufacturing technology |
-| [DH Designs, LLC](./DH%20Designs/) | Web development, software, digital products, and digital design |
+| [DH Designs, LLC](./DH%20Designs/) | Web development, software, digital products, graphic design, branding, and digital design |
 
 The intended hierarchy is:
 
