@@ -218,3 +218,39 @@ Use the repository's root `DIRECTORY.md` as the navigation index. Keep operating
 
 **DGX Technologies**  
 *Evolution Without Boundaries.*
+
+## 17. Emerging strategic initiative — AI-enabled project recovery and cleanup consultancy
+
+The founder has identified a potential new DGX Technologies mission: develop a consultancy focused on cleaning up, repairing, organizing, and improving complex BIM and software-development projects through practical AI use, automation, and modern assisted-coding workflows, including what is commonly called **vibe coding**.
+
+This should initially be treated as a **parent-level strategic initiative**, not a new legal entity or a fifth operating brand. DGX can coordinate its development across the existing brands:
+
+- **DHRX Infrastructure** — BIM project audits, model and information cleanup, standards alignment, coordination workflow repair, BIM automation, and digital-engineering project recovery.
+- **DH Designs** — software project assessment, codebase cleanup, application repair and stabilization, documentation, testing workflows, integrations, and AI-assisted development practices.
+- **DKM Interactive** — specialist support where real-time 3D, simulation, interactive applications, or game-engine projects require recovery or optimization.
+- **DGX Technologies** — consultancy strategy, service design, quality principles, responsible AI practices, cross-brand delivery, and business development.
+
+The concept may ultimately become a distinct consultancy brand or dedicated business unit if customer demand, service boundaries, liability, staffing, and economics justify it. No separate legal entity or new operating brand is established by this planning entry.
+
+### Initial service hypotheses — to validate
+
+Potential engagements could include:
+- Assessing inherited, disorganized, incomplete, or difficult-to-maintain BIM and software projects.
+- Cleaning and restructuring models, files, folders, naming conventions, project data, and codebases.
+- Identifying broken workflows, duplicated effort, technical debt, coordination gaps, and documentation deficiencies.
+- Using AI-assisted analysis and coding to accelerate diagnosis, documentation, refactoring, automation, and controlled remediation.
+- Establishing repeatable standards, tests, validation checks, governance, and handover procedures.
+- Helping teams adopt responsible AI-assisted and natural-language-driven development workflows.
+
+These are service hypotheses, not yet approved service commitments. Define the exact meaning of "project cleanup," target customer, project types, intake process, deliverables, exclusions, pricing, acceptance criteria, and support obligations before marketing the consultancy.
+
+### Responsible delivery principles
+
+AI-generated or AI-assisted changes must be reviewed, tested, documented, and approved through an appropriate human-controlled process. Client code, models, credentials, personal information, infrastructure data, and confidential project materials must only be processed in tools and environments authorized by the client and contract. Establish source-control practices, backups, rollback plans, test coverage, security review, data-handling rules, and clear ownership of deliverables. Do not promise that AI can safely or automatically repair every project.
+
+### Strategic status
+
+**Status:** Founder-proposed mission; concept development and market validation required.  
+**Organizational home:** DGX Technologies parent-level initiative, initially leveraging DHRX Infrastructure and DH Designs.  
+**Brand / legal status:** No new brand or legal entity approved.  
+**Open design questions:** Target customer segments, precise cleanup problems, engagement types, service boundaries, technical stack, delivery methodology, proof-of-capability projects, and whether the consultancy should remain a DGX-wide initiative or become a dedicated brand.
