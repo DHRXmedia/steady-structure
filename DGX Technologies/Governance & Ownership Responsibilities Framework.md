@@ -60,7 +60,7 @@ Counsel should determine whether the appropriate mechanism is an advisory commit
 The Board of Directors should:
 - Set and oversee group-level corporate strategy and annual priorities.
 - Approve the corporate budget, major capital allocations, financing strategy, and material commitments.
-- Appoint, evaluate, support, and if necessary remove corporate officers, subject to governing documents and law.
+- Evaluate, recommend, appoint, oversee, and if necessary remove corporate officers, subject to governing documents and law. The founder's proposed reserved consent right over appointment and removal of the Chief Executive Officer / President is addressed in Section 6; the Board retains its governance, evaluation, oversight, and recommendation responsibilities.
 - Oversee financial reporting, internal controls, risk management, compliance, insurance, and audit arrangements.
 - Approve material acquisitions, dispositions, investments, borrowing, guarantees, and transactions outside approved delegations.
 - Monitor subsidiary performance and the health of the overall group.
@@ -115,7 +115,7 @@ The matrix below is a starting point for counsel and founder review. It does not
 | Corporate strategy and annual plan | No operating role | Shareholder role only where reserved | Approve / oversee | Prepare and execute |
 | Corporate budget and major capital commitments | No operating role | Shareholder consent only if legally reserved | Approve / oversee | Prepare and execute within limits |
 | Subsidiary operating plans and budgets | No operating role | No routine role | Approve group-level policy / oversight | Subsidiary managers prepare and execute |
-| Appointment and evaluation of group officers | No role | Shareholder rights only as applicable | Approve / oversee | Officers execute |
+| Appointment and evaluation of group officers | No role | Shareholder rights only as applicable | Evaluate, recommend, and oversee; formal CEO / President appointment or removal subject to founder's reserved approval if validly implemented | Officers execute |
 | Routine client delivery and staffing | No role | No role | Oversight through performance reporting | Managers and project leads execute |
 | Related-party / intercompany transactions | Review trust implications where relevant | Act where trust interests are involved | Review / approve under policy and law | Disclose, document, and implement |
 | Sale, merger, dissolution, or major restructuring | Review trust implications; consent only if authorized | Exercise shareholder rights as applicable | Recommend / approve within authority | Prepare and execute approved actions |
@@ -140,11 +140,11 @@ The following may warrant heightened approval, independent advice, or multiple a
 - Acquisition or disposal of a subsidiary or material business line.
 - Merger, dissolution, insolvency action, or sale of substantially all corporate assets.
 - Approval of annual budgets and material deviations.
-- Appointment or removal of senior officers.
+- Appointment or removal of the Chief Executive Officer / President of DGX Technological Group, Inc., subject to the founder's proposed reserved approval right; other senior-officer appointments and removals remain within Board authority unless separately reserved.
 - Material related-party transactions and intercompany agreements.
 - Material litigation settlements, regulatory matters, or changes in risk exposure.
 
-The trust documents and corporate documents must be coordinated so that any reserved matter has a clear legal decision-maker, process, threshold, and record.
+The founder's proposed reserved powers also include final approval of the appointment and removal of the Chief Executive Officer / President of DGX Technological Group, Inc. The Board should identify and evaluate candidates, make recommendations, oversee executive performance, and determine compensation and management arrangements within its lawful authority. The founder's approval right is limited to the appointment or removal decision itself and does not automatically extend to subsidiary executives or managers. The legal mechanism must be coordinated with shareholder rights, director duties, corporate law, and the company's articles and bylaws.\n\nThe trust documents and corporate documents must be coordinated so that any reserved matter has a clear legal decision-maker, process, threshold, and record.
 
 ## 7. Membership, composition, and appointment principles
 
@@ -216,7 +216,7 @@ The trust, parent corporation, and each subsidiary should maintain separate book
 | Trustee / corporate trustee | Open |
 | Trust Oversight Body membership and authority | Open |
 | Group Board size and composition | Open |
-| Founder appointment/removal authority | Intended for both governance bodies; legal mechanisms and safeguards to be drafted |
+| Founder appointment/removal authority | Intended for both governance bodies; legal mechanisms and safeguards to be drafted. Also intended to include final approval of appointment and removal of the DGX Technological Group, Inc. Chief Executive Officer / President; Board retains evaluation, recommendation, oversight, and compensation responsibilities. |
 | Shareholder voting and reserved matters | Open |
 | Officers and LLC managers | Open; no appointments made |
 | Equity or compensation for board members | No grants or promises approved |
