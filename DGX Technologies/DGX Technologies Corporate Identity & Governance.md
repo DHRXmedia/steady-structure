@@ -106,7 +106,15 @@ Subject to its final articles, bylaws, board resolutions, and applicable law, DG
 
 The group corporation should not automatically assume the subsidiaries' client contracts, product IP, professional responsibilities, or day-to-day delivery functions.
 
-## 8. Subsidiary autonomy and accountability
+## 8. Initial operating footprint
+
+The intended initial operating footprint for DGX Technological Group, Inc. and its subsidiaries is **Pennsylvania and Delaware**. Pennsylvania provides the group's initial base, with Delaware included as an additional state for business development, client engagements, and operations where the relevant subsidiary is qualified and properly registered.
+
+The group may expand into other Mid-Atlantic states, including New Jersey and Maryland, as commercial demand, staffing, registrations, insurance, licensing, and delivery capacity support. Selective national opportunities may be pursued where appropriate.
+
+The decision to operate in Delaware is separate from the choice of state of incorporation or formation for the parent corporation, trust, or any subsidiary. Formation jurisdictions, foreign qualification, tax registrations, business licenses, professional requirements, and contract eligibility must be evaluated separately with qualified legal and tax professionals.
+
+## 9. Subsidiary autonomy and accountability
 
 Each operating subsidiary should progressively maintain:
 - Its own business plan, service and product definitions, target markets, and positioning.
