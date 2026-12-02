@@ -1,242 +1,218 @@
-# DGX Technologies — Corporate Structure & Founding Charter
+# DGX Technological Group — Corporate Structure & Founding Charter
 
 > **Working philosophy:** Evolution Without Boundaries.  
-> **Document status:** Foundational working charter  
-> **Repository:** [steady-structure](https://github.com/DHRXmedia/steady-structure)
+> **Document status:** Foundational working charter — proposed structure, not legal formation evidence.  
+> **Ownership architecture:** H&J Trust (proposed)  
+> **Primary operating group:** DGX Technological Group, Inc.
 
-## 1. Purpose of this document
+## 1. Purpose and status
 
-This document establishes the founding identity, intended corporate architecture, subsidiary roles, and strategic direction of DGX TECHNOLOGICAL GROUP, INC. and its proposed LLC subsidiaries. It is the starting reference for business planning and future corporate documentation.
+This charter records the current working identity, ownership architecture, group structure, subsidiary roles, and strategic direction for the DGX organization. It is a foundational planning reference for subsequent business plans, governance documents, and professional legal and tax review.
 
-It is a planning document, not a legal formation document. The final entity structure, tax treatment, ownership instruments, licensing, insurance, and registrations must be reviewed with qualified legal and accounting professionals before implementation.
+The structure described here is a proposed model. This document does not establish that H&J Trust or any corporation or LLC has been formed, registered, funded, or legally authorized. Legal names, jurisdictions, trust terms, share and membership ownership, governance, tax treatment, capitalization, registrations, professional licensing, and intercompany arrangements must be confirmed with qualified professionals before implementation.
 
 ## 2. The DGX identity
 
 DGX began as **Dakeem's Graphics Exchange**, an identity rooted in hand-rendered architectural graphics, visual communication, and the exchange of ideas through design.
 
-The name is retained as a connection to that origin, but the present-day identity is not limited to graphics or to the tools and methods with which the work began.
+The name remains connected to that origin, but the present-day identity is not limited to graphics or to the tools and methods with which the work began. DGX represents continuous evolution: the willingness to learn, adapt, integrate new disciplines, and move beyond previous boundaries.
 
-DGX represents a continuing state of evolution: the willingness to learn, adapt, integrate new disciplines, and move beyond previous boundaries.
-
-The journey from paper-based rendering to advanced digital engineering, interactive environments, industrial design, and software development is part of the company's heritage.
+The journey from paper-based rendering to digital engineering, infrastructure technology, interactive environments, industrial design, and software development is part of the group's heritage.
 
 **DGX is a record of where the journey began and a commitment to keep evolving. It is not a limitation on what the organization can become.**
 
-### Founding philosophy
+### Founding philosophy — Evolution Without Boundaries
 
-**Evolution Without Boundaries.**
-
-This is the working philosophy of DGX Technologies. It expresses a commitment to:
-
-1. **Heritage** — Respect the creativity, craftsmanship, curiosity, and visual thinking that established the original DGX identity.
+1. **Heritage** — Respect the creativity, craftsmanship, curiosity, and visual thinking behind the original DGX identity.
 2. **Evolution** — Embrace new tools, technologies, disciplines, and ways of working without being confined by earlier capabilities.
 3. **Innovation** — Develop useful solutions, products, services, and experiences that help people and organizations move forward.
 4. **Integration** — Bring complementary disciplines together when doing so creates better outcomes.
-5. **Responsibility** — Deliver work with technical care, honest representation of capabilities, and respect for clients, partners, and the public.
+5. **Responsibility** — Deliver work with technical care, honest representation of capabilities, and respect for clients, partners, employees, and the public.
 
-## 3. Parent corporation identity
+## 3. Proposed ownership and corporate architecture
 
-**Parent corporation:** DGX TECHNOLOGICAL GROUP, INC.  
-**Role:** Umbrella corporation intended to own and oversee five operating LLC subsidiaries.
+The current working model places **H&J Trust** at the top of the ownership structure, above three separately organized group corporations. The immediate planning and business-development focus is DGX Technological Group, Inc. The Services and Property groups are retained as future areas and are not being developed in detail at this stage.
 
-**DGX Technologies, LLC** is a separate operating subsidiary focused on technology consulting, Decision and Context Engineering, and responsible AI and technology advisory.
+### Working hierarchy
 
-### Proposed purpose
+```text
+H&J TRUST (proposed ownership vehicle)
+|
+|-- DGX Technological Group, Inc.
+|   |
+|   |-- DGX Technologies, LLC
+|   |-- DHRX Infrastructure, LLC
+|   |-- DKM Interactive, LLC
+|   |-- DHD Industrial, LLC
+|   \-- DH Designs, LLC
+|
+|-- DGX Services Group, Inc. (future group)
+|
+\-- DGX Property Group, Inc. (future group)
+```
 
-DGX TECHNOLOGICAL GROUP, INC. is intended to own, govern, and support specialized operating subsidiaries working across technology consulting, infrastructure, engineering, industrial design, interactive experiences, and digital technologies.
+The working intent is for DGX Technological Group, Inc. to own **100% of the membership interests in each of its five proposed LLC subsidiaries**. H&J Trust is the proposed ownership vehicle above the group corporations. The exact legal mechanism, ownership percentages, trust powers, shareholding, and control rights have not yet been finalized and must be documented by qualified counsel and tax professionals.
 
-The parent corporation is intended to provide group strategy, governance, investment oversight, and shared business infrastructure while allowing each LLC subsidiary to develop its own expertise, customers, portfolio, contracts, and market position.
+The proposed Services and Property corporations are placeholders for future business areas. Their subsidiary composition, operating plans, funding, and launch timing remain deferred. They may be addressed initially in a limited way if a genuine business need arises, but they should not distract from establishing the technological group.
+
+## 4. DGX Technological Group, Inc.
+
+**Role:** Proposed group corporation for technology consulting, infrastructure, digital engineering, interactive experiences, industrial design, product development, graphic communication, software, and wayfinding businesses.
 
 ### Working mission
 
-To advance how the built world, products, and digital experiences are conceived, designed, documented, engineered, and experienced through the responsible application of technology.
+To advance how infrastructure, products, information, and digital experiences are conceived, designed, engineered, communicated, and used through the responsible integration of technology and multidisciplinary expertise.
 
 ### Working vision
 
-To build a durable, multidisciplinary technology group recognized for combining technical capability, creative thinking, and practical innovation across multiple industries.
+To build a durable, multidisciplinary technology group that combines strategic thinking, technical delivery, creative capability, and practical innovation to solve complex problems across the built environment, industry, and digital world.
 
-### Parent-level responsibilities
+### Group-corporation responsibilities
 
-As the group develops, DGX TECHNOLOGICAL GROUP, INC. may coordinate:
+Subject to the final governing documents and applicable law, DGX Technological Group, Inc. is intended to:
+- Establish group strategy, long-range direction, and portfolio priorities.
+- Exercise shareholder-level oversight of its operating subsidiaries.
+- Set group-wide expectations for performance, risk, accountability, and reporting.
+- Coordinate strategic partnerships and group-level business development.
+- Review major capital commitments and cross-company investments.
+- Coordinate shared administrative services where appropriate.
+- Protect and develop the group's corporate identity and long-term value.
+- Establish group-level technology strategy through DGX Technologies, LLC.
+- Support integrated opportunities while preserving subsidiary accountability.
 
-- Corporate strategy, governance, and long-range planning.
-- Business development and strategic relationships.
-- Financial administration and consolidated reporting.
-- Legal, insurance, risk, and compliance coordination.
-- Brand architecture and corporate communications.
-- Shared technology, systems, and information management.
-- Talent development, recruiting, and specialist partnerships.
-- Research, development, and cross-company initiatives.
-- Investment in new capabilities, products, and future operating businesses.
+The group corporation should not erase the subsidiaries' distinct business identities or automatically take over their customer contracts, product ownership, technical delivery, or day-to-day management.
 
-Shared services should be established in a way that is operationally clear and appropriate to the legal structure ultimately selected.
+## 5. The five operating subsidiaries
 
-## 4. Operating-subsidiary architecture
+DGX Technological Group, Inc. is intended to own 100% of the membership interests in each of the following LLCs, subject to formation and definitive ownership documentation.
 
-The founder has confirmed the intended structure of five LLC subsidiaries beneath DGX TECHNOLOGICAL GROUP, INC. The proposed legal names and primary roles are:
-
-| Proposed LLC subsidiary | Primary focus |
+| Proposed subsidiary | Primary role |
 |---|---|
-| **DGX Technologies, LLC** | Technology consulting, Decision and Context Engineering, responsible AI, technology advisory, and cross-company innovation |
-| **DHRX Infrastructure, LLC** | Infrastructure technology and digital engineering |
-| **DKM Interactive, LLC** | Game development and immersive experiences |
-| **DHD Industrial, LLC** | Industrial design and manufacturing technology |
-| **DH Designs, LLC** | Web development, software, graphic design, branding, and digital design |
+| **DGX Technologies, LLC** | Technology consultancy, Decision and Context Engineering, responsible AI and technology advisory, and group-wide technology strategy |
+| **DHRX Infrastructure, LLC** | Infrastructure Technology & Digital Engineering |
+| **DKM Interactive, LLC** | Games, interactive media, simulations, real-time 3D, VR/AR, and immersive experiences |
+| **DHD Industrial, LLC** | Industrial design, product development, and manufacturing technology |
+| **DH Designs, LLC** | Graphics and Communication: Brand and Graphic Design; Web and Software Development; Wayfinding and Environmental Design |
 
-Each subsidiary should have its own service definition, target customers, portfolio, business-development plan, delivery standards, contracts, and financial performance tracking. The subsidiaries may collaborate on integrated projects when their capabilities complement one another.
+Each subsidiary is intended to have its own business strategy, customer relationships, contracts, scope, financial tracking, delivery responsibilities, and discipline-specific standards. They may collaborate on integrated engagements when their capabilities complement one another.
 
-### 4.1 DHRX Infrastructure
+### 5.1 DGX Technologies, LLC
+
+DGX Technologies is the group's technology consultancy and strategic technology capability. Its signature discipline is **Decision and Context Engineering**: understanding the people, objectives, processes, information, systems, constraints, risks, and lifecycle surrounding a technology decision.
+
+It will develop the DGX Decision and Context Engineering Framework through documented, version-controlled practice. Its working lifecycle is **Orient → Map → Examine → Interpret → Decide → Plan → Validate → Evolve**.
+
+DGX Technologies leads group-wide technology strategy, major technology-investment frameworks, cross-company architecture direction, and responsible technology/AI assurance. Subsidiaries retain authority over discipline-specific tools and day-to-day project delivery within agreed group principles.
+
+AI is an assistant, not an unquestioned source of truth. Evidence, domain expertise, human judgment, validation, and accountable approval remain central.
+
+### 5.2 DHRX Infrastructure, LLC
 
 **Positioning:** Infrastructure Technology & Digital Engineering.
 
-**Purpose:** Help infrastructure owners, public agencies, engineering consultants, architects, and construction organizations plan, document, visualize, coordinate, and manage physical infrastructure through digital engineering and technical services.
+DHRX supports infrastructure owners, public agencies, engineering consultants, architects, contractors, utilities, and industrial organizations through BIM and digital engineering, CAD and civil/transportation workflows, model coordination, digital delivery, reality capture, construction information, visualization, automation, and technical advisory within appropriate qualifications.
 
-**Initial capability areas:**
+**Initial business-development priority:** DHRX Infrastructure is the first operating company prioritized for active market entry, procurement readiness, teaming, and contract pursuit. Work must remain within demonstrated capability and required professional authorizations.
 
-- Civil and transportation infrastructure modeling and documentation.
-- CAD production and design support.
-- Building Information Modeling (BIM) and model coordination.
-- Digital project delivery and construction information workflows.
-- Reality capture, point-cloud processing, and existing-condition documentation.
-- Digital twins and infrastructure asset information.
-- 3D visualization, simulation, and stakeholder communication.
-- Engineering workflow automation and technical software tools.
-- Infrastructure wayfinding and spatial information where aligned with project scope.
+### 5.3 DKM Interactive, LLC
 
-**Relevant tools and technologies:** AutoCAD, Civil 3D, InfraWorks, Revit, Navisworks, Autodesk Construction Cloud / BIM 360, ReCap, Dynamo, Bluebeam, 3ds Max, Twinmotion, Unreal Engine, Unity, Python, C++, C#, JavaScript, drone photography, and laser scanning.
+DKM Interactive will pursue both commissioned client services and independently developed products. Its scope includes games, interactive applications, real-time 3D, simulations, VR/AR, immersive experiences, prototypes, integration, optimization, and support.
 
-**Target customers:** Transportation authorities, government agencies, public infrastructure owners, engineering and architecture firms, construction managers, general contractors, utilities, industrial facility owners, and specialist consultants.
+Client-funded delivery and investment in DKM-owned products should be tracked separately. Agreements must distinguish pre-existing, client-provided, newly created, reusable, and third-party intellectual property.
 
-**Initial strategic priority:** DHRX Infrastructure is the first operating brand planned for active business development and contract pursuit.
+### 5.4 DHD Industrial, LLC
 
-**Delivery and professional-practice boundary:** Services must be scoped to the qualifications and authorizations of the people and entities performing them. Work constituting professional engineering, land surveying, or another regulated activity must be performed under the required licenses, responsible-charge arrangements, and entity approvals. The company must not imply that unlicensed personnel or an unqualified entity can provide regulated professional services.
+DHD Industrial will pursue both client services and DHD-owned products. Its scope includes industrial design, product development, mechanical CAD, design documentation, prototyping, design-for-manufacture, and manufacturing technology consulting.
 
-### 4.2 DKM Interactive
+Manufacturing may be partner-based, distributed, selectively in-house, or combined according to demand, quality, risk, and economics. The initial plan does not assume an immediate factory investment.
 
-**Positioning:** Game Development, Interactive Media & Immersive Experiences.
+### 5.5 DH Designs, LLC
 
-**Purpose:** Create interactive digital experiences and real-time 3D environments for entertainment, education, training, simulation, and commercial use.
+DH Designs operates under the **Graphics and Communication** umbrella, with three divisions:
 
-**Potential capability areas:**
+1. **Brand and Graphic Design**
+2. **Web and Software Development**
+3. **Wayfinding and Environmental Design**
 
-- Game concept, design, and development.
-- Real-time 3D environments and interactive worlds.
-- Unreal Engine and Unity development.
-- Virtual reality and augmented reality experiences.
-- Training and educational simulations.
-- Interactive storytelling and digital experiences.
-- Visualization and simulation interfaces.
-- Interactive prototypes and experience design.
+All three divisions are part of the intended business from launch, with phased growth and investment. Web and Software Development is the initial primary revenue engine; Brand and Graphic Design is a complementary communications capability; Wayfinding and Environmental Design is a specialized growth area.
 
-**Target customers:** Game and entertainment organizations, educational institutions, training providers, simulation developers, public agencies, and businesses seeking interactive experiences.
+Wayfinding is a complete-system service spanning discovery, user and destination analysis, information architecture, maps, messaging, physical signage and environmental graphics, digital directories and navigation, implementation coordination, user validation, and ongoing updates. Qualified specialist partners should be engaged where engineering, regulatory review, fabrication, installation, or other specialist qualifications are required.
 
-### 4.3 DHD Industrial
+DH Designs may develop and commercialize its own products. Its product priorities should be driven by customer problems, market evidence, and its three disciplines.
 
-**Positioning:** Industrial Design, Product Development & Manufacturing Technology.
+## 6. How the companies work together
 
-**Purpose:** Support the development and communication of physical products, components, equipment, and manufacturing concepts through industrial design and digital production technologies.
+The group is intended to operate as a coordinated portfolio, not as five interchangeable departments. The company whose discipline best matches the primary customer problem should normally lead the engagement. Supporting companies should have clearly defined scopes and responsibilities.
 
-**Potential capability areas:**
+Examples include:
+- DHRX-led infrastructure digital-engineering programs supported by DGX Technologies, DH Designs, or DKM Interactive.
+- DGX Technologies-led technology assessments with implementation assigned to the appropriate operating company.
+- DH Designs-led transportation or campus wayfinding supported by DHRX Infrastructure, DKM Interactive, or DHD Industrial.
+- DHD Industrial product development supported by DKM Interactive for digital companions and DH Designs for branding, web, or interface design.
+- DKM Interactive simulation work supported by domain specialists from DHRX Infrastructure or DHD Industrial.
 
-- Industrial and product design.
-- Mechanical CAD and 3D modeling.
-- Product engineering support and design documentation.
-- SolidWorks and Autodesk Inventor workflows.
-- CNC design and manufacturing preparation.
-- Digital fabrication and prototyping.
-- Product visualization and presentation.
-- Manufacturing workflow and technical documentation support.
+Every integrated engagement should identify the contracting entity, lead relationship owner, each company's scope, deliverables, pricing, decision rights, quality responsibilities, insurance, IP rights, data responsibilities, and change-control process. Group branding must not obscure which legal entity is responsible for each deliverable.
 
-**Target customers:** Manufacturers, fabrication shops, product developers, equipment suppliers, industrial businesses, inventors, and organizations developing physical products.
+## 7. Group technology and decision principles
 
-Manufacturing, machining, product certification, and safety-critical engineering work must be undertaken with appropriate equipment, expertise, quality controls, and regulatory compliance.
+DGX Technologies, LLC leads the group's technology strategy and Decision and Context Engineering. Each operating company remains responsible for selecting and managing the discipline-specific tools needed for its own work and products, consistent with approved group-wide principles.
 
-### 4.4 DH Designs
+The group will:
+- Evaluate technology in the context of people, business objectives, operations, information, risk, and lifecycle.
+- Treat AI output as assistance requiring verification, not as automatic authority.
+- Document material decisions, assumptions, evidence, and accountable approvals.
+- Favor interoperability, maintainability, security, and fit-for-purpose solutions.
+- Evaluate technology investments against business need, total cost, delivery capacity, and expected value.
+- Preserve subsidiary product ownership and day-to-day delivery responsibility.
 
-**Positioning:** Web Development, Software, Graphic Design & Digital Design.
+## 8. Shared resources and corporate discipline
 
-**Purpose:** Design and develop digital products, websites, applications, and communication experiences for organizations and businesses.
+Potential shared capabilities include corporate administration, accounting coordination, financial reporting, insurance coordination, legal coordination, business development support, recruiting resources, vendor relationships, secure information management, brand standards, and common quality practices.
 
-**Potential capability areas:**
+Shared services should be introduced only when justified by operating need. Their scope, service levels, charges, access to information, and responsibilities should be documented. Each legal entity should maintain appropriate separate records, accounts, contracts, and corporate formalities as advised by professionals.
 
-- Website design and development.
-- Web applications and digital platforms.
-- UX/UI and interaction design.
-- Custom software and application development.
-- Front-end and back-end development.
-- Python and JavaScript development.
-- Workflow automation and systems integration.
-- Graphic design, brand identity, logos, visual systems, and brand guidelines.
-- Marketing and communications collateral, presentations, layouts, and digital graphics.
-- Digital media and visual assets supporting websites, applications, campaigns, and other communications.
-- Digital product strategy and prototyping.
+## 9. Ownership, governance, and decision rights — framework
 
-**Target customers:** Businesses, startups, public and private organizations, institutions, entrepreneurs, and other operating brands within the DGX group.
+The structure has distinct levels that must not be conflated:
 
-DH Designs may also provide internal digital services to the other operating brands under documented priorities, budgets, and service expectations.
+- **H&J Trust:** proposed ownership vehicle. Its trust instrument would define the trustee's authority, beneficiary interests, succession, distributions, and any other trust powers.
+- **Group corporations:** separate corporations with their own shareholders, boards, officers, and governing documents as required by law.
+- **DGX Technological Group, Inc.:** intended shareholder of the five operating LLCs, with oversight exercised through the applicable corporate and subsidiary governance documents.
+- **Operating subsidiaries:** separate LLCs with their own operating agreements, managers or authorized representatives, contracts, records, and delivery responsibilities.
 
-## 5. Proposed legal entity structure
+The founder's intended ownership/beneficial interest, trustee powers, shareholder rights, director responsibilities, officer authority, and subsidiary management authority are different legal concepts. One does not automatically confer another.
 
-The founder has revised the corporate architecture to a parent corporation with five separately organized LLC subsidiaries.
+No specific trustee, director, officer, subsidiary manager, or additional equity holder is appointed by this planning charter. The exact ownership, board composition, appointment process, reserved matters, delegation limits, and succession arrangements remain to be determined with qualified legal and tax professionals.
 
-### Parent corporation
+## 10. Professional-practice and risk boundaries
 
-**DGX TECHNOLOGICAL GROUP, INC.**
+All companies must represent their capabilities accurately and perform only work they are qualified and authorized to undertake. Regulated engineering, surveying, architectural, manufacturing, safety-critical, accessibility, code, and other specialist work must receive the required professional review and be performed by appropriately qualified people and entities.
 
-The parent corporation is intended to provide group-level ownership, governance, strategy, investment oversight, and shared-services coordination.
+The group should maintain appropriate contracts, insurance, financial controls, cybersecurity, privacy practices, IP records, quality reviews, and client acceptance processes. Separate legal entities do not automatically guarantee liability protection or tax advantages.
 
-### Proposed subsidiaries
+## 11. Development priorities
 
-1. **DGX Technologies, LLC** — technology consultancy, Decision and Context Engineering, responsible AI and technology advisory, and group-wide innovation.
-2. **DHRX Infrastructure, LLC** — Infrastructure Technology & Digital Engineering.
-3. **DKM Interactive, LLC** — game development, interactive media, simulations, and immersive experiences.
-4. **DHD Industrial, LLC** — industrial design, product development, and manufacturing technology.
-5. **DH Designs, LLC** — web development, software, digital products, and digital design.
+1. Align the group identity, corporate structure, and governance documents with the H&J Trust architecture.
+2. Establish the DGX Technological Group business-development foundation, with DHRX Infrastructure as the initial active market priority.
+3. Package DH Designs' Web and Software Development services as an early commercial offering while retaining all three divisions.
+4. Develop DGX Technologies' paid assessment, implementation, and advisory services and validate its methodology.
+5. Pursue DKM Interactive and DHD Industrial client work and proprietary products selectively, with staged investment.
+6. Establish shared processes only when actual operating needs justify them.
+7. Defer detailed development of DGX Services Group and DGX Property Group until the technological group has a clearer operating foundation or a concrete need requires earlier action.
 
-### Hierarchy
+## 12. Future legal and professional work
 
-```text
-DGX TECHNOLOGICAL GROUP, INC.
-|
-|-- DGX Technologies, LLC
-|-- DHRX Infrastructure, LLC
-|-- DKM Interactive, LLC
-|-- DHD Industrial, LLC
-\-- DH Designs, LLC
-```
+Before implementing the structure, obtain qualified legal and tax advice on:
+- H&J Trust type, terms, trustee, successor trustee, beneficiary interests, powers, and tax treatment.
+- How the trust will hold shares in each group corporation and how ownership/control rights will be documented.
+- Formation jurisdiction, names, capitalization, share classes, and governing documents for the three corporations.
+- DGX Technological Group, Inc.'s 100% ownership of the five LLC subsidiaries and the records required to establish it.
+- Directors, officers, subsidiary managers, authority, reserved matters, and succession.
+- Intercompany services, IP ownership and licensing, employee arrangements, cost allocations, and contracts.
+- Professional licensing, insurance, registrations, banking, accounting, and compliance obligations.
 
-This is the founder-confirmed intended planning structure. The founder has also confirmed the intended ownership model: **DGX TECHNOLOGICAL GROUP, INC. will own 100% of the membership interests in each of the five LLC subsidiaries**, making them wholly owned subsidiaries. This does not assert that any entity has already been formed, registered, capitalized, or legally approved, or that the ownership has been legally established. The legal names, founder's ownership of the parent, share and membership records, governance, jurisdiction, tax treatment, formation order, and subsidiary operating arrangements remain subject to professional legal and accounting review.
+## 13. Founding conclusion
 
-### Formation and governance considerations
+DGX is intended to grow from its creative and technical heritage into a connected group of specialized businesses. The technological group brings together strategy, infrastructure, interactive experiences, industrial design, communication, software, and wayfinding while maintaining distinct operating responsibilities.
 
-Before formation, obtain advice on name availability, documenting 100% parent ownership of each LLC, founder ownership of the parent, board and officer structure, subsidiary managers, tax classification, state registrations, insurance, professional licensing, banking, accounting, intercompany services, employee arrangements, intellectual-property ownership, cost allocations, contracts, and liability boundaries.
-
-Separate legal entities require appropriate separate records, accounts, contracts, and corporate formalities. A subsidiary structure does not by itself guarantee liability protection or tax advantages. Formation should be sequenced according to launch priorities, business need, cost, risk, and professional advice. DHRX Infrastructure remains the first active business-development priority; DGX Technologies, LLC is intended to lead the Decision and Context Engineering consultancy.
-
-
-
-## 13. Proprietary Decision and Context Engineering methodology
-
-DGX Technologies, LLC is intended to develop the **DGX Decision and Context Engineering Framework** as a proprietary, version-controlled methodology. Its working eight-stage lifecycle is **Orient → Map → Examine → Interpret → Decide → Plan → Validate → Evolve**.
-
-The planned methodology may include defined principles, assessment models and criteria, diagrams, ecosystem maps, decision models, templates, registers, checklists, practitioner guidance, case examples, and domain-specific adaptations. It should be piloted and validated before its assessment criteria or any scoring model are treated as established.
-
-Training materials and a possible future practitioner credential may be explored after the framework is sufficiently documented and validated. No accreditation, independent recognition, or professional licensing status is implied.
-
-The intellectual-property ownership model—whether the parent corporation owns and licenses the methodology to subsidiaries or DGX Technologies, LLC owns it under group agreements—remains a decision for qualified legal and tax advice.
-
-
-## 6. Founder ownership and future board — working intent
-
-The founder intends to retain **100% of the founding ownership and beneficial interest** in DGX TECHNOLOGICAL GROUP, INC. The legal holder of the shares has not yet been selected. The two structures under consideration are:
-
-- **Direct ownership:** the founder personally holds all issued shares.
-- **Trust ownership:** a properly structured trust holds the shares, with the founder as beneficiary.
-
-This records the founder's intended ownership outcome, not a final decision about the legal shareholder of record. If a trust is used, its terms and related corporate documents must establish trustee authority, voting and shareholder rights, distributions, succession, amendment or revocation powers, and the founder's intended control. Beneficiary status alone does not necessarily provide voting or management authority.
-
-The founder anticipates that a board or other formal governing body may be established later as suitable members are identified. Board participation is distinct from share ownership: appointing directors or advisors does not by itself grant them equity. Any future board structure, appointment process, voting rules, fiduciary responsibilities, compensation, and equity issuance must be separately defined and reviewed.
-
-**Open decisions:** direct individual ownership versus trust ownership; trust type and trustee if applicable; initial and future board composition; share classes and voting rights; succession and transfer provisions. These matters require qualified legal and tax advice before formation.
-
-**Status:** Founder ownership intent confirmed in principle; legal ownership vehicle and board design remain open.
+The purpose of the structure is not complexity for its own sake. It is to create a durable framework for focused companies to develop their own capabilities and markets, collaborate when useful, and remain accountable for the work they perform.
