@@ -166,7 +166,63 @@ The founder's intended founding authority is to appoint and remove members of bo
 
 The founder intends to retain appointment and removal authority over membership of both governance bodies. This is a founding design objective, not yet an enforceable right. For the Trust Oversight Body, counsel must determine the legally appropriate mechanism and ensure it does not improperly displace trustee duties or create unintended tax/estate consequences. For the corporate Board, counsel must translate the objective into shareholder nomination, election, and removal rights consistent with corporate law. The founder's separate roles—as beneficiary, possible settlor/grantor, shareholder representative, officer, or director—must be assessed independently. A person may occupy multiple roles only with conflicts and fiduciary boundaries expressly addressed.
 
-## 8. Reporting and meeting rhythm
+## 8. Temporary incapacity and continuity plan
+
+**Founding principle:** A temporary inability of the founder to act does not automatically transfer the founder's reserved powers to the DGX Group Board, the Trust Oversight Body, or any individual. The group should continue operating through its existing governance and management arrangements. Any temporary exercise of founder-reserved rights must occur only through a legally valid, expressly documented mechanism.
+
+### A. Continuity during temporary incapacity
+
+During a period when the founder is unable to exercise reserved powers:
+
+- The trustee continues to administer the trust and exercise its fiduciary powers under the trust instrument and applicable law.
+- The Trust Oversight Body continues only within its established oversight, advisory, review, or consent remit.
+- The DGX Technological Group, Inc. Board continues corporate governance and its ordinary delegated responsibilities.
+- The Chief Executive Officer / President and other officers continue executive management within their existing authority.
+- Subsidiary managers continue ordinary operations under their respective operating agreements and delegations.
+- Existing approved budgets, contracts, policies, and delegations remain in effect unless lawfully changed.
+- Reserved matters that require the founder's personal approval are deferred unless a properly established temporary representative has legal authority to act on that specific matter, or an applicable governing document provides another valid continuity mechanism.
+
+### B. Limited temporary representative
+
+The founder intends to designate a primary temporary representative and an alternate, subject to professional advice and definitive documentation. The representative's authority should be limited to specifically listed founder-reserved powers that can legally be delegated. The appointment must not be assumed to confer trustee powers, shareholder rights, corporate directorship, officer authority, or the right to exercise a personal fiduciary discretion that is legally nondelegable.
+
+The documents should specify:
+- The identity and order of the primary and alternate representatives.
+- The exact powers that may be exercised, and powers expressly excluded.
+- The event and evidence required to activate authority.
+- Whether the authority is springing or immediately available, considering the practical risk of delay and misuse.
+- Whether independent confirmation is required and who may provide it.
+- Recordkeeping, notice, reporting, conflict disclosure, and review requirements.
+- Whether a representative may act alone or must obtain independent concurrence for specified extraordinary matters.
+- How the representative's authority is suspended, revoked, or terminated when the founder regains capacity.
+- What happens if the representative is unavailable, conflicted, unwilling, or disqualified.
+
+A Pennsylvania durable power of attorney may be one relevant instrument for property and financial matters. Pennsylvania law permits authority to continue despite later incapacity and permits a document to make authority effective upon a specified future event. However, a power of attorney does not automatically confer every trust, shareholder, corporate, or governance power; counsel must coordinate it with the trust instrument, corporate documents, and applicable law.
+
+### C. Activation and restoration
+
+The final documents should establish a clear, objective process for activation and restoration. The process should avoid relying on a single interested person's unsupported assertion. Counsel should determine appropriate medical or other evidence, the number and qualifications of independent evaluators, notice requirements, privacy safeguards, emergency procedures, and how disagreements are resolved.
+
+When the founder is able to resume exercising the relevant powers under the governing documents:
+- The temporary representative's authority ends or is suspended as specified in the documents.
+- The representative provides a complete record of actions, approvals, communications, and transactions.
+- The Board and trustee receive notice of restoration where appropriate.
+- Pending reserved matters are returned to the founder unless already lawfully and finally decided.
+- Actions taken during the period are reviewed for compliance, conflicts, and any follow-up required.
+
+### D. Limits and safeguards
+
+The temporary representative must act only within the authority expressly granted, in good faith, and consistently with the founder's documented expectations and applicable fiduciary or agency duties. The representative may not use temporary authority to amend the succession plan, appoint themselves permanently, change beneficiary interests, transfer ownership for personal benefit, waive protections, or expand their own powers unless a specific lawful authority expressly permits it.
+
+The plan should be coordinated with the founder's personal financial power of attorney, health-care advance directives, trust instrument, corporate shareholder arrangements, bylaws, board resolutions, and subsidiary operating agreements. These instruments serve different purposes and should not be treated as interchangeable.
+
+### E. Temporary incapacity is not permanent succession
+
+This plan is intended for a temporary period only. Death, permanent incapacity, resignation, or a final determination that the founder cannot resume the relevant responsibilities must be addressed in a separate permanent succession framework. No temporary representative automatically becomes the permanent successor.
+
+**Current decisions:** The founder has agreed to develop a temporary incapacity plan. The identity of the primary representative and alternate, activation standard, exact delegable powers, independent confirmation process, and restoration procedure remain open for later design and professional drafting.
+
+## 9. Reporting and meeting rhythm
 
 A practical initial cadence may be:
 
