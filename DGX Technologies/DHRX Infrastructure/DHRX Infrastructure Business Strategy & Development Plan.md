@@ -43,11 +43,11 @@ Initial customer groups to validate:
 
 ### Geographic sequence
 
-- **Stage 1:** Philadelphia and southeastern Pennsylvania.
-- **Stage 2:** Statewide Pennsylvania and nearby Mid-Atlantic markets.
-- **Stage 3:** Regional and national opportunities where delivery capacity, teaming arrangements, insurance, and contract requirements support expansion.
+- **Stage 1:** Philadelphia and southeastern Pennsylvania, with Delaware included in the initial operating footprint.
+- **Stage 2:** Statewide Pennsylvania and expanded Delaware coverage, followed by nearby Mid-Atlantic markets such as New Jersey and Maryland.
+- **Stage 3:** Broader regional and national opportunities where delivery capacity, teaming arrangements, insurance, and contract requirements support expansion.
 
-Geographic expansion should follow actual delivery capability and customer relationships, not precede them.
+Pennsylvania and Delaware are the initial states of operation. Geographic expansion should follow actual delivery capability, registrations, contract eligibility, and customer relationships, not precede them. Operating in a state is distinct from choosing that state's law or jurisdiction for entity formation.
 
 ## 4. Proposed service portfolio
 
