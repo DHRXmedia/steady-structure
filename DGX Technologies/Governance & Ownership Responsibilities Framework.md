@@ -1,0 +1,231 @@
+# Governance & Ownership Responsibilities Framework
+
+**Status:** Founding planning framework — proposed, not legally adopted  
+**Applies to:** H&J Trust, DGX Technological Group, Inc., and its five proposed LLC subsidiaries  
+**Purpose:** Establish a clear separation between trust stewardship, corporate governance, ownership rights, executive management, subsidiary management, and project delivery.
+
+> **Important:** This document is a business-planning framework, not a trust instrument, shareholder agreement, corporate bylaw, operating agreement, legal opinion, or tax recommendation. The trust and entities described here are proposed. Qualified Pennsylvania trust/estate, corporate, and tax professionals must review the structure and draft the controlling documents before formation or implementation.
+
+## 1. Founding architecture
+
+The working structure is:
+
+```text
+H&J Trust (proposed ownership vehicle)
+|
+|-- DGX Technological Group, Inc.
+|   |-- DGX Technologies, LLC
+|   |-- DHRX Infrastructure, LLC
+|   |-- DKM Interactive, LLC
+|   |-- DHD Industrial, LLC
+|   \-- DH Designs, LLC
+|
+|-- DGX Services Group, Inc. (future)
+\-- DGX Property Group, Inc. (future)
+```
+
+The present planning intent is:
+- H&J Trust is the proposed ownership vehicle above the group corporations.
+- DGX Technological Group, Inc. is intended to own 100% of the membership interests in each of the five technology-group LLCs.
+- The five LLCs remain distinct operating companies, with their own scopes, contracts, budgets, records, liabilities, and discipline-specific management.
+- DGX Services Group, Inc. and DGX Property Group, Inc. remain future placeholders and are outside the immediate implementation scope.
+
+The exact ownership of each group corporation, trust terms, share classes, voting arrangements, trustee structure, and succession arrangements are not yet finalized.
+
+## 2. Two separate governance bodies
+
+The founder selected a two-body model. The bodies have different purposes and must not be treated as interchangeable.
+
+### A. H&J Trust — Trust Oversight Body
+
+**Primary purpose:** Stewardship of the trust's purpose and long-term ownership interests, with appropriate oversight of trust administration and continuity.
+
+The proposed Trust Oversight Body may:
+- Monitor whether trust administration remains consistent with the trust's stated purpose and governing instrument.
+- Review periodic reports from the trustee or trust administrator.
+- Consider long-term ownership continuity, succession planning, and preservation of the trust's intended beneficiary interests.
+- Review significant proposed changes to the ownership structure and provide approvals or recommendations only to the extent lawfully assigned by the trust instrument.
+- Review conflicts of interest, related-party matters, and proposed transactions involving trust-held ownership interests.
+- Recommend professional advice or independent review where a matter is material or contentious.
+- Maintain records of its meetings, recommendations, decisions, and any matters referred to the trustee.
+
+**Critical legal boundary:** A trust oversight body is not automatically a trustee, trust protector, fiduciary, or holder of legal title. Its authority must be deliberately designed with counsel. The trustee (or properly appointed corporate trustee) remains responsible for the powers and fiduciary duties assigned by applicable law and the trust instrument. The oversight body cannot simply take over trustee powers by description in this planning document.
+
+Counsel should determine whether the appropriate mechanism is an advisory committee, trust protector, directed-trust arrangement, committee with narrowly defined consent rights, or another legally recognized structure. The name "Trust Oversight Body" is a working label, not a determination of legal form.
+
+### B. DGX Technological Group, Inc. — Board of Directors
+
+**Primary purpose:** Corporate governance and oversight of the technology group corporation and its wholly owned operating subsidiaries.
+
+The Board of Directors should:
+- Set and oversee group-level corporate strategy and annual priorities.
+- Approve the corporate budget, major capital allocations, financing strategy, and material commitments.
+- Appoint, evaluate, support, and if necessary remove corporate officers, subject to governing documents and law.
+- Oversee financial reporting, internal controls, risk management, compliance, insurance, and audit arrangements.
+- Approve material acquisitions, dispositions, investments, borrowing, guarantees, and transactions outside approved delegations.
+- Monitor subsidiary performance and the health of the overall group.
+- Protect the group’s long-term interests while respecting the separate legal identity and responsibilities of each subsidiary.
+- Oversee group-wide policies and shared services, including technology governance where assigned to the group.
+- Ensure related-party transactions and intercompany agreements are documented, commercially supportable, and appropriately reviewed.
+- Maintain board minutes, resolutions, delegated-authority schedules, and a record of material decisions.
+
+The Board governs DGX Technological Group, Inc. as a corporation. It does not become the board of directors of each subsidiary merely because the group owns those LLCs. Subsidiary governance must be established in each LLC's operating agreement and through properly authorized managers or other governing arrangements.
+
+## 3. How the two bodies relate
+
+The intended relationship is one of defined boundaries, not a chain in which the trust committee informally manages the operating company.
+
+- The Trust Oversight Body focuses on the trust's stewardship and ownership architecture.
+- The trustee exercises the legal powers and duties assigned under the trust instrument and applicable law, including shareholder rights if the trust holds corporate shares.
+- The shareholder of DGX Technological Group, Inc. exercises shareholder rights under corporate law and governing documents. If H&J Trust holds the shares, the trustee or other legally authorized fiduciary acts for the trust in that capacity.
+- The DGX Technological Group, Inc. Board governs the corporation within its legal authority.
+- Corporate officers manage the corporation's business under board oversight and delegated authority.
+- Subsidiary managers manage each LLC within its operating agreement and delegated authority.
+- Project and department leads deliver approved work; they do not gain corporate, shareholder, trustee, or fiduciary authority merely through project leadership.
+
+Any trust-level approval or consent right affecting corporate ownership must be written into the trust and corporate documents, reconciled with applicable law, and implemented through the correct legal actor. Informal expectations are not a substitute for enforceable documents.
+
+## 4. Role separation
+
+| Role | Core responsibility | Does not automatically include |
+|---|---|---|
+| Settlor / Grantor | Establishes the trust and transfers property as legally structured | Ongoing control after transfer |
+| Beneficiary | Receives benefits as defined by the trust | Trustee authority or automatic shareholder voting rights |
+| Trustee / Corporate Trustee | Holds and administers trust property; exercises assigned fiduciary powers | Day-to-day management of the operating companies |
+| Trust Oversight Body member | Performs only the oversight, advisory, consent, or review role defined in the trust documents | Trustee status, fiduciary authority, or corporate directorship by default |
+| Shareholder | Exercises shareholder rights in a corporation | Day-to-day executive management |
+| Corporate Director | Participates in board governance and oversight | Officer, employee, trustee, or subsidiary manager status by default |
+| Corporate Officer | Executes delegated executive responsibilities | Authority beyond the office, board resolutions, and delegations |
+| LLC Manager | Manages an LLC as provided by its operating agreement | Authority over other subsidiaries or the parent corporation |
+| Project / Department Lead | Directs assigned delivery and operations | Corporate governance, equity, or fiduciary powers |
+
+One person may hold more than one role only after conflicts, fiduciary duties, appointment procedures, and legal requirements have been considered and documented. The roles should not be merged merely for convenience.
+
+## 5. Proposed responsibility and decision matrix
+
+The matrix below is a starting point for counsel and founder review. It does not grant authority. "Recommend" means prepare and submit a proposal; "review" means assess within the body's defined remit; "approve" means only the legally authorized person or body may give the formal approval.
+
+| Matter | Trust Oversight Body | Trustee | DGX Group Board | Officers / LLC Managers |
+|---|---|---|---|---|
+| Trust purpose and trust administration | Review / monitor | Administer and decide within instrument | No routine role | No routine role |
+| Trustee appointment, removal, or succession | Only as expressly authorized | As instrument and law provide | No role unless separately relevant | No role |
+| Trust investment and stewardship policy | Recommend / review | Decide or implement as legally assigned | No role | No role |
+| Exercise of trust-held shareholder rights | Review only if authorized | Exercise rights as legal shareholder representative | Responds to shareholder action | No role |
+| Appointment or election of corporate directors | No direct appointment unless legally provided | Exercise shareholder rights | Board may make recommendations as permitted | No role |
+| Corporate strategy and annual plan | No operating role | Shareholder role only where reserved | Approve / oversee | Prepare and execute |
+| Corporate budget and major capital commitments | No operating role | Shareholder consent only if legally reserved | Approve / oversee | Prepare and execute within limits |
+| Subsidiary operating plans and budgets | No operating role | No routine role | Approve group-level policy / oversight | Subsidiary managers prepare and execute |
+| Appointment and evaluation of group officers | No role | Shareholder rights only as applicable | Approve / oversee | Officers execute |
+| Routine client delivery and staffing | No role | No role | Oversight through performance reporting | Managers and project leads execute |
+| Related-party / intercompany transactions | Review trust implications where relevant | Act where trust interests are involved | Review / approve under policy and law | Disclose, document, and implement |
+| Sale, merger, dissolution, or major restructuring | Review trust implications; consent only if authorized | Exercise shareholder rights as applicable | Recommend / approve within authority | Prepare and execute approved actions |
+| Beneficiary distributions | Review only if authorized | Decide and administer under trust terms | No role | No role |
+
+## 6. Reserved matters to consider
+
+The following may warrant heightened approval, independent advice, or multiple approvals. The final list and legal mechanism must be set by counsel.
+
+**Trust-level reserved matters**
+- Amendments to the trust's purpose or material beneficiary provisions.
+- Changes to trustee appointment, removal, or succession mechanisms.
+- Sale, pledge, transfer, or other disposition of material trust-held ownership interests.
+- Changes to the trust's ownership structure or voting arrangements.
+- Transactions presenting material conflicts involving trustees, oversight members, beneficiaries, or related parties.
+- Termination, merger, or material reorganization of the trust, where legally available.
+
+**Corporate-level reserved matters**
+- Amendment of articles of incorporation or bylaws.
+- Issuance, repurchase, or transfer of shares; changes to share classes or shareholder rights.
+- Material borrowing, guarantees, security interests, or commitments outside approved limits.
+- Acquisition or disposal of a subsidiary or material business line.
+- Merger, dissolution, insolvency action, or sale of substantially all corporate assets.
+- Approval of annual budgets and material deviations.
+- Appointment or removal of senior officers.
+- Material related-party transactions and intercompany agreements.
+- Material litigation settlements, regulatory matters, or changes in risk exposure.
+
+The trust documents and corporate documents must be coordinated so that any reserved matter has a clear legal decision-maker, process, threshold, and record.
+
+## 7. Membership, composition, and appointment principles
+
+No names, number of members, equity grants, or appointments are approved at this stage.
+
+**Trust Oversight Body**
+- Membership criteria should emphasize independence, judgment, integrity, stewardship, and the ability to understand fiduciary boundaries.
+- Consider whether the body should include independent members and whether any beneficiary, trustee, or related person may serve.
+- Define appointment, term, reappointment, resignation, removal, vacancy, quorum, voting, conflict disclosure, confidentiality, and compensation rules.
+- Define whether its decisions are advisory, binding consents, or recommendations, and identify the exact matters for each category.
+- Do not assume that a committee can direct a trustee unless the trust is deliberately and validly structured to permit that arrangement.
+
+**DGX Technological Group, Inc. Board**
+- Composition should reflect corporate governance, finance, legal/risk awareness, technology, infrastructure, and commercial experience as the company grows.
+- Consider an initial small board with independent expertise added as scale and complexity justify.
+- Define director qualifications, nomination and election, terms, removal, vacancies, quorum, voting, committees, conflicts, confidentiality, compensation, and indemnification.
+- Separate board oversight from management execution.
+- No director should be promised equity merely for board service. Any compensation or equity plan requires separate approval, valuation, tax review, and definitive documentation.
+
+The founder's future roles—as beneficiary, possible settlor/grantor, possible officer, director, or another capacity—must be considered separately. A person may occupy multiple roles, but the documents must address conflicts and preserve the intended legal and fiduciary boundaries.
+
+## 8. Reporting and meeting rhythm
+
+A practical initial cadence may be:
+
+- **Trust Oversight Body:** periodic meetings, at least annually and additionally when a reserved trust matter, succession issue, or material ownership event arises.
+- **DGX Group Board:** quarterly meetings during the early operating period, with additional meetings for material financing, risk, acquisitions, or other reserved matters.
+- **Subsidiary management:** monthly operating and financial reporting to the group executive/board structure as established.
+- **Annual review:** strategy, budgets, risk register, insurance, entity records, intercompany agreements, delegated authorities, succession, and governance effectiveness.
+
+Reports should be proportionate to the stage and scale of the business. Sensitive beneficiary information, personal data, client-confidential material, and privileged legal advice should be shared only with those entitled to receive it.
+
+## 9. Conflict management and integrity safeguards
+
+The framework should include:
+- Annual and event-driven conflict-of-interest disclosures.
+- Recusal and independent review procedures.
+- Written approval and pricing support for related-party transactions.
+- Separation of personal, trust, parent-company, and subsidiary funds and records.
+- Clear intercompany service, licensing, staffing, cost-allocation, and IP agreements.
+- Documented delegations and approval thresholds.
+- Confidentiality and information-access rules.
+- Independent legal, accounting, valuation, or other expert advice when appropriate.
+- Minutes and written resolutions for material decisions.
+
+The trust, parent corporation, and each subsidiary should maintain separate books, bank accounts, contracts, tax records, and entity formalities as advised by counsel and accountants. The corporate group should not be operated as if all entities were a single undifferentiated business.
+
+## 10. Implementation sequence
+
+1. **Confirm the ownership objectives.** Define the intended beneficiary interests, founder's role, continuity objectives, and whether the trust is revocable or irrevocable; do not select a trust type without legal and tax advice.
+2. **Obtain coordinated professional design.** Engage Pennsylvania trust/estate counsel, corporate counsel, and a tax professional to evaluate the trust and corporate architecture together.
+3. **Design H&J Trust.** Determine settlor/grantor, trustee or corporate trustee, beneficiaries, successor arrangements, trust oversight mechanism, powers, duties, distributions, reporting, and any protector or consent role.
+4. **Design DGX Technological Group, Inc.** Determine shareholder of record, articles, bylaws, board structure, director appointment/election process, officer roles, share rights, and reserved matters.
+5. **Form and document subsidiaries.** Prepare each LLC's formation records, operating agreement, manager appointment, ownership ledger, and appropriate licenses/registrations.
+6. **Document group operations.** Establish intercompany agreements, shared-services arrangements, IP ownership/licensing, cost allocation, insurance, financial controls, and subsidiary reporting.
+7. **Adopt governance records.** Execute resolutions, delegations, conflict policies, meeting procedures, and recordkeeping systems.
+8. **Review annually.** Reassess the structure as revenue, employees, contracts, assets, outside capital, and future group corporations are introduced.
+
+## 11. Decisions register
+
+| Decision | Current position |
+|---|---|
+| Proposed top-level ownership vehicle | H&J Trust |
+| Intended beneficiary | Founder; exact beneficial terms remain open |
+| Trust governance model | Separate Trust Oversight Body plus trustee fiduciary role; legal form and powers unresolved |
+| Corporate governance model | Separate Board of Directors for DGX Technological Group, Inc. |
+| Intended group subsidiary ownership | DGX Technological Group, Inc. to own 100% of each of five LLCs |
+| Trust type and revocability | Open; professional advice required |
+| Trustee / corporate trustee | Open |
+| Trust Oversight Body membership and authority | Open |
+| Group Board size and composition | Open |
+| Founder roles and appointment rights | Open |
+| Shareholder voting and reserved matters | Open |
+| Officers and LLC managers | Open; no appointments made |
+| Equity or compensation for board members | No grants or promises approved |
+| DGX Services Group and DGX Property Group | Future placeholders; not current implementation priorities |
+
+## 12. Governing principle
+
+**Stewardship, ownership, governance, management, and delivery are related—but they are not the same function.**
+
+H&J Trust is intended to protect the ownership purpose and long-term continuity. Its trustee administers the trust under law and the trust instrument, with a separately defined oversight mechanism if appropriate. DGX Technological Group, Inc.'s Board governs the corporation. Officers and subsidiary managers operate the businesses. Project teams deliver the work.
+
+This separation is intended to support continuity, accountability, responsible decision-making, and growth without confusing authority or weakening the independence and legal responsibilities of each entity.
