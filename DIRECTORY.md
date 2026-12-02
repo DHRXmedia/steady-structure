@@ -48,7 +48,7 @@ steady-structure/
 |   `-- DGX Technologies Business Funding & Certification Guide.md
 |
 `-- DGX Technologies/
-    |-- README.md
+    |-- DGX Technological Group README.md
     |-- DGX Technologies Corporate Identity & Governance.md
     |-- Governance & Ownership Responsibilities Framework.md
     |-- DGX Technologies Business Strategy & Development Plan.md
@@ -81,7 +81,7 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 
 | Document | Purpose | Status |
 |---|---|---|
-| [README.md](./DGX%20Technologies/README.md) | Group and subsidiary workspace landing page | **Updated** |
+| [DGX Technological Group README.md](./DGX%20Technologies/DGX%20Technological%20Group%20README.md) | Group and subsidiary workspace landing page, named to reflect the parent corporation | **Updated** |
 | [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering, proprietary methodology, and decisions register | **Updated** |
 | [DGX Technological Group Business Plan.md](./DGX%20Technologies/DGX%20Technological%20Group%20Business%20Plan.md) | Coordinated group strategy, five-company roles, collaboration model, shared resources, business development, financial principles, risk controls, and launch sequence | **Working draft — current group plan** |
 | [DGX Technologies, LLC Business Strategy & Development Plan.md](./DGX%20Technologies/DGX%20Technologies%20Business%20Strategy%20%26%20Development%20Plan.md) | Consultancy positioning, methodology, three-service portfolio, target markets, delivery model, revenue approach, group relationships, and development priorities | **Working draft** |
