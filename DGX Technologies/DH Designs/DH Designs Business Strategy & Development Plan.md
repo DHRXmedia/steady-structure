@@ -86,7 +86,9 @@ The exact scope of physical signage, site planning, installation, code review, a
 
 Each of the three service divisions may identify, develop, and bring forward proprietary products aligned with its discipline. Products may be owned and managed as DH Designs company assets, with a designated division responsible for product direction and day-to-day development. A division is not a separate legal owner; the intellectual property and product ownership remain with DH Designs, LLC unless a different structure is deliberately approved and documented.
 
-The divisions may also collaborate on integrated products that combine two or all three disciplines. For example, DH Designs could develop and own a comprehensive wayfinding platform combining brand systems, destination and map information, web software, digital directories, interactive maps, and mobile navigation. In such a product, the relevant divisions contribute their specialist capabilities while product ownership, licensing, investment, and commercial decisions are managed at the company level.
+The divisions may also collaborate on integrated products that combine two or all three disciplines. For example, DH Designs could develop and own a comprehensive wayfinding platform combining brand systems, destination and map information, web software, digital directories, interactive maps, and mobile navigation. In such a product, the relevant divisions contribute their specialist capabilities while product ownership, licensing, and commercial decisions are managed within DH Designs.
+
+DH Designs' product choices should be grounded primarily in customer needs, market opportunities, design problems, and the commercial priorities of its three divisions. The company may use internal development, client-funded work, partnerships, licensed components, or other practical delivery arrangements as appropriate to a specific product. These are product-level execution choices—not a mandate for DH Designs to set technology-investment policy for the wider group.
 
 Potential products include:
 
@@ -167,7 +169,7 @@ DH Designs may use a flexible technology stack, including:
 - Analytics, testing, accessibility evaluation, and performance tools.
 - Version control, project management, and collaborative review systems.
 
-Tool selection should be based on the client's needs, maintainability, accessibility, security, interoperability, licensing, and delivery requirements rather than preference for a particular vendor.
+Tool selection for DH Designs projects and products should be based on user and client needs, maintainability, accessibility, security, interoperability, licensing, and delivery requirements rather than preference for a particular vendor. DH Designs is responsible for selecting and managing the tools needed to deliver its own work. Broader group-wide technology strategy, major technology-investment frameworks, cross-company architecture direction, and Decision and Context Engineering are led by DGX Technologies, LLC. DH Designs contributes its business requirements and discipline-specific expertise to those group-level decisions; it does not replace DGX Technologies as the group's technology strategy company.
 
 ## 7. Customers and markets
 
@@ -230,7 +232,7 @@ DH Designs will lead the design, communication, and user-experience aspects of i
 The intended collaboration model is:
 
 - **DH Designs, LLC — Design and experience lead:** brand identity, graphic design, visual communication, web and software design/development, UX/UI, information architecture, wayfinding strategy, physical/digital navigation experience, and coordination of the overall design system.
-- **DGX Technologies, LLC — Technology strategy and assurance:** Decision and Context Engineering, technology architecture and advisory, AI and automation strategy, technology assessment, and independent review of complex technology decisions.
+- **DGX Technologies, LLC — Group technology strategy and assurance:** Decision and Context Engineering, group-wide technology architecture and advisory, technology investment and innovation strategy, AI and automation strategy, technology assessment, and independent review of complex technology decisions. DGX Technologies provides the strategic technology direction and frameworks for the group; it does not take over the subsidiaries' discipline-specific product ownership or day-to-day delivery.
 - **DHRX Infrastructure, LLC — Infrastructure and engineering context:** transportation and public-infrastructure knowledge, digital engineering and BIM, infrastructure coordination, owner/agency context, and specialist infrastructure delivery.
 - **DKM Interactive, LLC — Interactive and immersive technology:** interactive applications, real-time 3D, simulations, immersive environments, and advanced digital experiences.
 - **DHD Industrial, LLC — Physical product and manufacturing:** industrial and product design, physical components, fixtures, hardware concepts, prototyping, manufacturing technology, and fabrication coordination.
@@ -317,11 +319,13 @@ Targets should be established after the company has delivery baselines and a cle
 - Mapping and geospatial toolchain.
 - Specialist partner network and qualification requirements.
 - Standard contract terms, IP treatment, maintenance, hosting, and support.
-- Initial proprietary software or digital-product concepts.
+- Initial proprietary software or digital-product concepts, prioritized against customer needs, market evidence, and DH Designs' three disciplines.
 - Pricing, staffing, insurance, and legal formation details.
 
 ## 15. Strategic conclusion
 
 DH Designs is intended to be a design-and-technology company with two revenue paths: client services and proprietary products. Its wayfinding focus adds a distinctive bridge between graphic design, information architecture, physical environments, mapping, and digital navigation. This creates potential to serve organizations that need more than a logo or a website: they need people to understand information, find destinations, and use spaces and services confidently.
 
-The company should build this capability through well-defined service boundaries and multidisciplinary partnerships, while developing selected proprietary digital products that can be licensed, hosted, or sold. Its value will come from making complex information and environments easier to understand—not simply from producing visual assets or code.
+DH Designs will own and manage products that emerge from its creative and commercial disciplines, with product priorities grounded in customer needs and market evidence. It will make practical choices about how each product is designed, built, partnered, licensed, and supported. The broader technology strategy, investment direction, and Decision and Context Engineering function for the corporate group belong to DGX Technologies, LLC. The subsidiaries contribute their expertise and requirements to that group-wide strategy while retaining responsibility for their own products, services, and delivery.
+
+DH Designs should build its capability through well-defined service boundaries and multidisciplinary partnerships, while developing selected proprietary products that can be licensed, hosted, or sold. Its value will come from making complex information and environments easier to understand—not simply from producing visual assets or code.
