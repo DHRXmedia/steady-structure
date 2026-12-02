@@ -4,11 +4,12 @@
 > **Repository:** [DHRXmedia/steady-structure](https://github.com/DHRXmedia/steady-structure)  
 > **Default branch:** `main`
 
-This repository is the working source of truth for the proposed parent corporation, its five LLC subsidiary workspaces, business planning, and supporting documentation.
+This repository is the working source of truth for the proposed H&J Trust ownership architecture, the DGX Technological Group and its five LLC operating subsidiaries, business planning, and supporting documentation. DGX Services Group and DGX Property Group are retained as future areas and are not developed in detail here.
 
 ## Proposed corporate hierarchy
 
-**Parent corporation:** DGX TECHNOLOGICAL GROUP, INC.
+**Proposed ownership vehicle:** H&J Trust  
+**Technology group corporation:** DGX Technological Group, Inc.
 
 | Proposed LLC subsidiary | Primary focus |
 |---|---|
@@ -19,16 +20,20 @@ This repository is the working source of truth for the proposed parent corporati
 | [DH Designs, LLC](./DGX%20Technologies/DH%20Designs/) | Web/software, graphic and brand design, digital products, and physical/digital wayfinding |
 
 ```text
-DGX TECHNOLOGICAL GROUP, INC.
+H&J Trust (proposed)
 |
-|-- DGX Technologies, LLC
-|-- DHRX Infrastructure, LLC
-|-- DKM Interactive, LLC
-|-- DHD Industrial, LLC
-\-- DH Designs, LLC
+|-- DGX Technological Group, Inc.
+|   |-- DGX Technologies, LLC
+|   |-- DHRX Infrastructure, LLC
+|   |-- DKM Interactive, LLC
+|   |-- DHD Industrial, LLC
+|   \-- DH Designs, LLC
+|
+|-- DGX Services Group, Inc. (future area)
+\-- DGX Property Group, Inc. (future area)
 ```
 
-This is the founder-confirmed intended planning structure. The founder intends DGX TECHNOLOGICAL GROUP, INC. to own **100% of the membership interests in each LLC**, making all five wholly owned subsidiaries. This does not establish that any entity has been legally formed, registered, capitalized, or that ownership has been legally established. Name availability, formation, tax treatment, governance, capitalization, and intercompany agreements require professional review.
+The working intent is for DGX Technological Group, Inc. to own **100% of the membership interests in each of the five technology-group LLCs**. H&J Trust is the proposed ownership vehicle above the three group corporations. This is a planning model only; it does not establish that any trust or entity has been legally created, registered, capitalized, or that ownership has been legally established. Trust terms, share ownership, entity formation, tax treatment, governance, capitalization, and intercompany agreements require professional review.
 
 ## Repository structure
 
@@ -77,6 +82,7 @@ This is the shared documentation workspace for DGX TECHNOLOGICAL GROUP, INC. and
 |---|---|---|
 | [README.md](./DGX%20Technologies/README.md) | Group and subsidiary workspace landing page | **Updated** |
 | [DGX Technologies Corporate Identity & Governance.md](./DGX%20Technologies/DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) | Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering, proprietary methodology, and decisions register | **Updated** |
+| [DGX Technological Group Business Plan.md](./DGX%20Technologies/DGX%20Technological%20Group%20Business%20Plan.md) | Coordinated group strategy, five-company roles, collaboration model, shared resources, business development, financial principles, risk controls, and launch sequence | **Working draft — current group plan** |
 | [DGX Technologies, LLC Business Strategy & Development Plan.md](./DGX%20Technologies/DGX%20Technologies%20Business%20Strategy%20%26%20Development%20Plan.md) | Consultancy positioning, methodology, three-service portfolio, target markets, delivery model, revenue approach, group relationships, and development priorities | **Working draft** |
 
 ## Subsidiary workspaces
