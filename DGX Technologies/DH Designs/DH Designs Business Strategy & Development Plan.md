@@ -125,7 +125,7 @@ Wayfinding can be delivered as a standalone service or integrated into a larger 
 
 ### Geographic development strategy
 
-The initial geographic base will be the **Philadelphia region and Pennsylvania**, followed by expansion across the **Mid-Atlantic**, and then selective pursuit of opportunities **nationally**. This sequence is intended to build local relationships, references, delivery partners, and a credible project portfolio before broadening the company's reach. National opportunities may be pursued earlier when they are a strong fit and can be delivered responsibly through the company's capabilities and qualified partners.
+The initial operating footprint will include the **Philadelphia region and Pennsylvania, together with Delaware**. From this base, DH Designs will expand across the **Mid-Atlantic**, including nearby markets such as New Jersey and Maryland, followed by selective pursuit of opportunities **nationally**. This sequence is intended to build local relationships, references, delivery partners, and a credible project portfolio before broadening the company's reach. National opportunities may be pursued earlier when they are a strong fit and can be delivered responsibly through the company's capabilities and qualified partners. Operating in Delaware does not, by itself, determine the company's state of formation.
 
 ### Priority wayfinding markets
 
