@@ -202,10 +202,12 @@ The group should maintain appropriate contracts, insurance, financial controls, 
 
 ## 12. Future legal and professional work
 
-Before implementing the structure, obtain qualified legal and tax advice on:
-- H&J Trust type, terms, trustee, successor trustee, beneficiary interests, powers, and tax treatment.
-- How the trust will hold shares in each group corporation and how ownership/control rights will be documented.
-- Formation jurisdiction, names, capitalization, share classes, and governing documents for the three corporations.
+The current formation decision is **Delaware for DGX Technological Group, Inc. and all five technology-group subsidiary LLCs**. Before implementing the structure, obtain coordinated legal and tax advice on:
+- Delaware incorporation of DGX Technological Group, Inc., including name availability, capitalization, share classes, registered agent, articles, bylaws, initial directors, and corporate records.
+- Delaware formation of DGX Technologies, LLC; DHRX Infrastructure, LLC; DKM Interactive, LLC; DHD Industrial, LLC; and DH Designs, LLC, including name availability, registered agent, operating agreements, managers, and membership records.
+- Pennsylvania foreign qualification and related tax, licensing, local registration, and reporting obligations for each entity based on its actual activities. Assess each entity separately; Delaware formation does not remove obligations in states where it does business.
+- H&J Trust type, governing law, place of administration, terms, trustee, successor trustee, beneficiary interests, powers, and tax treatment. The trust is not assigned a state of incorporation.
+- How the trust will hold shares in the parent corporation and how ownership/control rights will be documented.
 - DGX Technological Group, Inc.'s 100% ownership of the five LLC subsidiaries and the records required to establish it.
 - Directors, officers, subsidiary managers, authority, reserved matters, and succession.
 - Intercompany services, IP ownership and licensing, employee arrangements, cost allocations, and contracts.
