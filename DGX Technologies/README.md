@@ -40,6 +40,7 @@ The working intent is for DGX Technological Group, Inc. to own **100% of the mem
 ## Corporate foundation
 
 - [DGX Technologies Corporate Identity & Governance](./DGX%20Technologies%20Corporate%20Identity%20%26%20Governance.md) — Group identity, proposed parent/subsidiary structure, governance, shared services, Decision and Context Engineering strategy, and proprietary methodology development.
+- [Governance & Ownership Responsibilities Framework](./Governance%20%26%20Ownership%20Responsibilities%20Framework.md) — Proposed separation of H&J Trust stewardship, the trust oversight body, DGX Technological Group's Board of Directors, shareholder rights, officers, LLC managers, and project authority.
 - [DGX Technologies, LLC Business Strategy & Development Plan](./DGX%20Technologies%20Business%20Strategy%20%26%20Development%20Plan.md) — Company purpose, positioning, methodology, three-service portfolio, target markets, delivery, revenue model, group relationships, and development priorities.
 
 ## Subsidiary workspaces
