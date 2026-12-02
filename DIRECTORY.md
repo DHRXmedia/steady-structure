@@ -50,6 +50,7 @@ steady-structure/
 `-- DGX Technologies/
     |-- README.md
     |-- DGX Technologies Corporate Identity & Governance.md
+    |-- Governance & Ownership Responsibilities Framework.md
     |-- DGX Technologies Business Strategy & Development Plan.md
     |
     |-- DHRX Infrastructure/
