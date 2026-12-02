@@ -1,10 +1,11 @@
 # DGX TECHNOLOGICAL GROUP, INC.
 
-This folder is the central corporate workspace for the proposed DGX TECHNOLOGICAL GROUP, INC. parent corporation and its five planned LLC operating subsidiaries.
+This folder is the central corporate workspace for the proposed H&J Trust ownership architecture, DGX Technological Group, Inc., and its five planned LLC operating subsidiaries. DGX Services Group, Inc. and DGX Property Group, Inc. remain future areas and are not the focus of the current operating plan.
 
 ## Proposed corporate hierarchy
 
-**Parent corporation:** DGX TECHNOLOGICAL GROUP, INC.
+**Proposed ownership vehicle:** H&J Trust  
+**Technology group corporation:** DGX Technological Group, Inc.
 
 | Proposed subsidiary | Primary role |
 |---|---|
@@ -17,16 +18,24 @@ This folder is the central corporate workspace for the proposed DGX TECHNOLOGICA
 The intended hierarchy is:
 
 ```text
-DGX TECHNOLOGICAL GROUP, INC.
+H&J Trust (proposed)
 |
-|-- DGX Technologies, LLC
-|-- DHRX Infrastructure, LLC
-|-- DKM Interactive, LLC
-|-- DHD Industrial, LLC
-\-- DH Designs, LLC
+|-- DGX Technological Group, Inc.
+|   |-- DGX Technologies, LLC
+|   |-- DHRX Infrastructure, LLC
+|   |-- DKM Interactive, LLC
+|   |-- DHD Industrial, LLC
+|   \-- DH Designs, LLC
+|
+|-- DGX Services Group, Inc. (future area)
+\-- DGX Property Group, Inc. (future area)
 ```
 
-This is the founder-confirmed planning structure. The founder intends DGX TECHNOLOGICAL GROUP, INC. to own **100% of the membership interests in each LLC**, making all five wholly owned subsidiaries. This is a planning decision, not a statement that the entities have been legally formed, registered, or that ownership has been legally established. Name availability, formation sequence, tax treatment, governance, capitalization, and intercompany arrangements require professional review.
+The working intent is for DGX Technological Group, Inc. to own **100% of the membership interests in each of the five technology-group LLCs**. H&J Trust is the proposed ownership vehicle above the three group corporations. This remains a planning model, not a statement that the trust or entities have been legally formed, registered, capitalized, or that ownership has been legally established. Trust terms, share ownership, formation, tax treatment, governance, capitalization, and intercompany arrangements require professional review.
+
+## Coordinated group plan
+
+- [DGX Technological Group Business Plan](./DGX%20Technological%20Group%20Business%20Plan.md) — the current group-level plan connecting the five operating companies, their commercial roles, integrated delivery model, shared resources, business-development priorities, financial principles, and launch sequence.
 
 ## Corporate foundation
 
