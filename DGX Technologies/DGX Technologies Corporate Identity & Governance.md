@@ -124,6 +124,18 @@ The group may expand into other Mid-Atlantic states, including New Jersey and Ma
 
 **H&J Trust is not a corporation or LLC and is not assigned a state of incorporation.** Its governing law, place of administration, trustee arrangements, and tax treatment remain separate decisions for trust and tax counsel. The Delaware formation plan for the corporation and LLCs should be coordinated with the final trust and ownership documents.
 
+### Planned formation sequence
+
+The current intended order of formation is:
+
+1. **Form the five subsidiary LLCs first** in Delaware: DGX Technologies, LLC; DHRX Infrastructure, LLC; DKM Interactive, LLC; DHD Industrial, LLC; and DH Designs, LLC.
+2. **Incorporate DGX Technological Group, Inc.** in Delaware after the subsidiaries have been established.
+3. **Establish H&J Trust** after the parent corporation has been incorporated.
+
+Because the subsidiaries will exist before the parent corporation, their initial member or members must be identified in the formation records. The later transfer or contribution of each LLC's membership interests to DGX Technological Group, Inc. must be separately structured, approved, valued if appropriate, documented, and reflected in updated company records. The intended end-state remains 100% ownership of each subsidiary by DGX Technological Group, Inc., but that ownership will not exist automatically at the moment the LLCs are first formed.
+
+The trust's later establishment and its intended ownership of the parent corporation must also be documented through appropriate share issuance or transfer, trust funding, corporate approvals, and updated ownership records. Counsel and tax professionals should coordinate the steps before the first LLC is filed so that the interim ownership and later transfers are legally and tax appropriately handled.
+
 ## 9. Subsidiary autonomy and accountability
 
 Each operating subsidiary should progressively maintain:
