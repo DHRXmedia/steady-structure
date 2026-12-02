@@ -252,9 +252,9 @@ The trust, parent corporation, and each subsidiary should maintain separate book
 
 ## 10. Implementation sequence
 
-1. **Confirm the ownership objectives and formation mechanics.** Define the intended beneficial interests, founder's role, continuity objectives, interim LLC ownership, and the intended later transfer of subsidiary membership interests to the parent. Coordinate the entire sequence with legal and tax professionals before filing.
+1. **Confirm the ownership objectives and formation mechanics.** Define the intended beneficial interests, founder's role, continuity objectives, the founder's planned personal ownership of all five LLCs at formation, and the intended later transfer or contribution of subsidiary membership interests to the parent. Coordinate the entire sequence with legal and tax professionals before filing.
 2. **Obtain coordinated professional design.** Engage Delaware and Pennsylvania corporate counsel, Pennsylvania trust/estate counsel, and a tax professional to evaluate the trust and corporate architecture together.
-3. **Form the five subsidiary LLCs in Delaware first.** Establish DGX Technologies, LLC; DHRX Infrastructure, LLC; DKM Interactive, LLC; DHD Industrial, LLC; and DH Designs, LLC. Confirm name availability, registered-agent arrangements, initial member(s), operating agreements, managers, and required Delaware filings. Record the interim ownership accurately; do not list the future parent as a member before it legally exists.
+3. **Form the five subsidiary LLCs in Delaware first.** Establish DGX Technologies, LLC; DHRX Infrastructure, LLC; DKM Interactive, LLC; DHD Industrial, LLC; and DH Designs, LLC. Confirm name availability, registered-agent arrangements, operating agreements, managers, and required Delaware filings. The current plan is for the founder to be the initial personal member of each LLC; record that ownership accurately. Do not list the future parent as a member before it legally exists.
 4. **Incorporate DGX Technological Group, Inc. in Delaware.** Complete its articles, bylaws, registered-agent arrangements, initial directors and officers, capitalization, shareholder records, and corporate approvals.
 5. **Transfer or contribute the subsidiary interests to the parent.** Complete the legally appropriate assignment, contribution, consent, tax review, valuation where appropriate, and updated membership ledgers and operating-agreement records to establish the intended 100% parent ownership. The exact mechanism and timing must be approved by counsel.
 6. **Establish H&J Trust after the parent corporation.** Determine the trust's governing law, place of administration, settlor/grantor, trustee, beneficiaries, successor arrangements, oversight mechanism, powers, duties, distributions, reporting, and tax treatment. Document the trust's acquisition or receipt of the parent corporation's shares and update the corporate stock ledger.
@@ -268,7 +268,7 @@ The trust, parent corporation, and each subsidiary should maintain separate book
 | Decision | Current position |
 |---|---|
 | Planned formation sequence | Five Delaware subsidiary LLCs first; DGX Technological Group, Inc. second; H&J Trust third |
-| Interim subsidiary ownership | Must be identified and documented at LLC formation; later transfer to the parent remains to be structured |
+| Interim subsidiary ownership | Founder intends to personally own all five LLCs at formation; later transfer or contribution to the parent must be separately structured and documented |
 | Proposed top-level ownership vehicle | H&J Trust |
 | Intended beneficiary | Founder; exact beneficial terms remain open |
 | Trust governance model | Separate Trust Oversight Body plus trustee fiduciary role; legal form and powers unresolved |
