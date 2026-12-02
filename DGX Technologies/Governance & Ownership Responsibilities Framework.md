@@ -148,23 +148,23 @@ The trust documents and corporate documents must be coordinated so that any rese
 
 ## 7. Membership, composition, and appointment principles
 
-No names, number of members, equity grants, or appointments are approved at this stage.
+The founder's intended founding authority is to appoint and remove members of both governance bodies, subject to the final legal structure, fiduciary duties, applicable law, and properly drafted governing documents. No names, number of members, equity grants, or appointments are approved at this stage.
 
 **Trust Oversight Body**
 - Membership criteria should emphasize independence, judgment, integrity, stewardship, and the ability to understand fiduciary boundaries.
 - Consider whether the body should include independent members and whether any beneficiary, trustee, or related person may serve.
-- Define appointment, term, reappointment, resignation, removal, vacancy, quorum, voting, conflict disclosure, confidentiality, and compensation rules.
+- The founder's appointment and removal authority should be expressly documented, including nomination/appointment procedures, removal grounds or process, terms, vacancies, quorum, voting, conflicts, confidentiality, and any independent safeguards. The trust instrument must clarify whether the founder acts personally, as settlor, beneficiary, trust protector, or in another legally valid capacity.
 - Define whether its decisions are advisory, binding consents, or recommendations, and identify the exact matters for each category.
 - Do not assume that a committee can direct a trustee unless the trust is deliberately and validly structured to permit that arrangement.
 
 **DGX Technological Group, Inc. Board**
 - Composition should reflect corporate governance, finance, legal/risk awareness, technology, infrastructure, and commercial experience as the company grows.
 - Consider an initial small board with independent expertise added as scale and complexity justify.
-- Define director qualifications, nomination and election, terms, removal, vacancies, quorum, voting, committees, conflicts, confidentiality, compensation, and indemnification.
+- The founder's authority to appoint and remove directors should be implemented through the shareholder's legally effective nomination/election and removal rights, and stated in the articles, bylaws, shareholder documents, or other appropriate instruments. Define qualifications, terms, vacancies, quorum, voting, committees, conflicts, confidentiality, compensation, and indemnification.
 - Separate board oversight from management execution.
 - No director should be promised equity merely for board service. Any compensation or equity plan requires separate approval, valuation, tax review, and definitive documentation.
 
-The founder's future roles—as beneficiary, possible settlor/grantor, possible officer, director, or another capacity—must be considered separately. A person may occupy multiple roles, but the documents must address conflicts and preserve the intended legal and fiduciary boundaries.
+The founder intends to retain appointment and removal authority over membership of both governance bodies. This is a founding design objective, not yet an enforceable right. For the Trust Oversight Body, counsel must determine the legally appropriate mechanism and ensure it does not improperly displace trustee duties or create unintended tax/estate consequences. For the corporate Board, counsel must translate the objective into shareholder nomination, election, and removal rights consistent with corporate law. The founder's separate roles—as beneficiary, possible settlor/grantor, shareholder representative, officer, or director—must be assessed independently. A person may occupy multiple roles only with conflicts and fiduciary boundaries expressly addressed.
 
 ## 8. Reporting and meeting rhythm
 
@@ -216,7 +216,7 @@ The trust, parent corporation, and each subsidiary should maintain separate book
 | Trustee / corporate trustee | Open |
 | Trust Oversight Body membership and authority | Open |
 | Group Board size and composition | Open |
-| Founder roles and appointment rights | Open |
+| Founder appointment/removal authority | Intended for both governance bodies; legal mechanisms and safeguards to be drafted |
 | Shareholder voting and reserved matters | Open |
 | Officers and LLC managers | Open; no appointments made |
 | Equity or compensation for board members | No grants or promises approved |
