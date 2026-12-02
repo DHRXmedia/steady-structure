@@ -268,7 +268,7 @@ The trust, parent corporation, and each subsidiary should maintain separate book
 | Decision | Current position |
 |---|---|
 | Planned formation sequence | Five Delaware subsidiary LLCs first; DGX Technological Group, Inc. second; H&J Trust third |
-| Interim subsidiary ownership | Founder intends to personally own all five LLCs at formation; later transfer or contribution to the parent must be separately structured and documented |
+| Interim subsidiary ownership | Founder intends to own 100% of each of the five LLCs personally at formation as the sole member of each, with no other members; later transfer or contribution to the parent must be separately structured and documented |
 | Proposed top-level ownership vehicle | H&J Trust |
 | Intended beneficiary | Founder; exact beneficial terms remain open |
 | Trust governance model | Separate Trust Oversight Body plus trustee fiduciary role; legal form and powers unresolved |
