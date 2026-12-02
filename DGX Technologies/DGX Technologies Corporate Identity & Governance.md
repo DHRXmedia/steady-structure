@@ -106,13 +106,23 @@ Subject to its final articles, bylaws, board resolutions, and applicable law, DG
 
 The group corporation should not automatically assume the subsidiaries' client contracts, product IP, professional responsibilities, or day-to-day delivery functions.
 
-## 8. Initial operating footprint
+## 8. Formation jurisdiction and initial operating footprint
 
-The intended initial operating footprint for DGX Technological Group, Inc. and its subsidiaries is **Pennsylvania and Delaware**. Pennsylvania provides the group's initial base, with Delaware included as an additional state for business development, client engagements, and operations where the relevant subsidiary is qualified and properly registered.
+The current formation plan is to organize **DGX Technological Group, Inc. in Delaware** and to form **all five technology-group subsidiary LLCs in Delaware**:
+
+- DGX Technologies, LLC
+- DHRX Infrastructure, LLC
+- DKM Interactive, LLC
+- DHD Industrial, LLC
+- DH Designs, LLC
+
+Delaware is therefore the intended formation jurisdiction for the parent corporation and each of its five operating subsidiaries. This is a planning decision; it does not mean that any entity has already been formed or that its name is available.
+
+The intended initial operating footprint remains **Pennsylvania and Delaware**, with Pennsylvania serving as the group's initial base. Because the group expects to conduct business in Pennsylvania, the parent and each subsidiary must be evaluated individually for Pennsylvania foreign qualification or other registrations, tax accounts, business licenses, professional requirements, and any local obligations. The need to register depends on each entity's actual activities and applicable law; Delaware formation does not eliminate Pennsylvania obligations.
 
 The group may expand into other Mid-Atlantic states, including New Jersey and Maryland, as commercial demand, staffing, registrations, insurance, licensing, and delivery capacity support. Selective national opportunities may be pursued where appropriate.
 
-The decision to operate in Delaware is separate from the choice of state of incorporation or formation for the parent corporation, trust, or any subsidiary. Formation jurisdictions, foreign qualification, tax registrations, business licenses, professional requirements, and contract eligibility must be evaluated separately with qualified legal and tax professionals.
+**H&J Trust is not a corporation or LLC and is not assigned a state of incorporation.** Its governing law, place of administration, trustee arrangements, and tax treatment remain separate decisions for trust and tax counsel. The Delaware formation plan for the corporation and LLCs should be coordinated with the final trust and ownership documents.
 
 ## 9. Subsidiary autonomy and accountability
 
