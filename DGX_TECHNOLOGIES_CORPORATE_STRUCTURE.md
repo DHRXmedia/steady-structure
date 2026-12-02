@@ -202,7 +202,9 @@ The group should maintain appropriate contracts, insurance, financial controls, 
 
 ## 12. Future legal and professional work
 
-The current formation decision is **Delaware for DGX Technological Group, Inc. and all five technology-group subsidiary LLCs**. Before implementing the structure, obtain coordinated legal and tax advice on:
+The current formation decision is **Delaware for DGX Technological Group, Inc. and all five technology-group subsidiary LLCs**. The intended formation order is **(1) the five subsidiary LLCs, (2) DGX Technological Group, Inc., and (3) H&J Trust**. Because the LLCs will predate the parent, their initial ownership must be accurately recorded and the later transfer or contribution of their membership interests to the parent must be separately structured and documented. H&J Trust's later acquisition or receipt of the parent's shares must also be documented. The intended end-state is for the parent to own 100% of each subsidiary and for the trust to serve as the ownership vehicle above the parent, but neither ownership relationship arises automatically from the planned sequence.
+
+Before implementing the structure, obtain coordinated legal and tax advice on:
 - Delaware incorporation of DGX Technological Group, Inc., including name availability, capitalization, share classes, registered agent, articles, bylaws, initial directors, and corporate records.
 - Delaware formation of DGX Technologies, LLC; DHRX Infrastructure, LLC; DKM Interactive, LLC; DHD Industrial, LLC; and DH Designs, LLC, including name availability, registered agent, operating agreements, managers, and membership records.
 - Pennsylvania foreign qualification and related tax, licensing, local registration, and reporting obligations for each entity based on its actual activities. Assess each entity separately; Delaware formation does not remove obligations in states where it does business.
