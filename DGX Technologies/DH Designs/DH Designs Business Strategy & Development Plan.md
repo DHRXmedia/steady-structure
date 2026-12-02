@@ -1,7 +1,7 @@
 # DH Designs, LLC
 ## Business Strategy & Development Plan
 
-**Working focus:** Digital Design, Web & Software Development, Graphic Design, Branding, and Wayfinding  
+**Working focus:** Graphics and Communication — Brand and Graphic Design, Web and Software Development, and Wayfinding and Environmental Design  
 **Status:** Strategic planning draft  
 **Proposed parent:** DGX TECHNOLOGICAL GROUP, INC.
 
@@ -26,9 +26,9 @@ The client-services track can create early revenue and provide direct understand
 
 **Positioning**
 
-DH Designs connects visual communication and technology. It should be capable of helping a client express an identity, communicate information, guide people through a physical or digital environment, and deliver useful experiences through websites, applications, and software.
+DH Designs is organized under a single **Graphics and Communication** umbrella. Its purpose is to help organizations communicate visually, digitally, and spatially: expressing identity, presenting information, connecting people with digital services, and helping people understand and navigate physical and digital environments.
 
-The company should not be positioned as only a graphic-design studio or only a web-development shop. Its opportunity is in the overlap of design, communication, navigation, and digital implementation.
+The three divisions are complementary disciplines within this umbrella, not unrelated businesses or separate legal entities. The company should not be positioned as only a graphic-design studio or only a web-development shop. Its opportunity is in the overlap of visual communication, digital communication, information design, navigation, and user experience.
 
 ## 3. Business model
 
@@ -46,7 +46,7 @@ This division will design, build, improve, and support websites, web application
 
 This division will plan and design coordinated navigation and communication systems for physical and digital environments. Services may include wayfinding strategy, user and destination analysis, sign systems, maps, directories, environmental graphics, digital wayfinding, implementation coordination, validation, and ongoing system updates.
 
-Each division may develop its own service packages, portfolio, target-customer profiles, delivery methods, pricing approach, and performance measures while sharing company-level administration, business development, quality practices, and technology resources. Projects may combine two or all three divisions when that produces a more coherent client solution.
+Each division may develop its own service packages, portfolio, target-customer profiles, delivery methods, pricing approach, and performance measures while sharing company-level administration, business development, quality practices, and technology resources. Projects may combine two or all three divisions when that produces a more coherent client solution. All three divisions sit beneath the common Graphics and Communication identity and should present a coordinated company brand and client experience.
 
 ### A. Client services
 
@@ -268,7 +268,8 @@ The group may present an integrated solution to a client, but proposals and agre
 ## 12. Development roadmap
 
 ### Phase 1 — Define and prepare
-- Confirm initial service packages and ideal customer profiles.
+- Confirm initial service packages and ideal customer profiles across all three divisions.
+- Establish the Graphics and Communication umbrella identity and explain how the three divisions work together.
 - Build a portfolio across brand, graphic, web, software, and wayfinding design.
 - Define standard discovery, proposal, scope, review, and handover processes.
 - Identify specialist partners for accessibility, mapping, signage, code, fabrication, and installation.
@@ -313,7 +314,9 @@ Targets should be established after the company has delivery baselines and a cle
 
 ## 14. Decisions still to be developed
 
-- Initial balance between brand/graphic, web/software, and wayfinding services.
+- **Confirmed operating identity: Graphics and Communication umbrella** encompassing Brand and Graphic Design, Web and Software Development, and Wayfinding and Environmental Design.
+- **Confirmed launch approach:** all three divisions are established as part of the company from launch, with investment and growth phased according to demand and revenue opportunities.
+- **Initial commercial priority:** Web and Software Development is the proposed primary early revenue engine; Brand and Graphic Design supports the broader communications offering, while Wayfinding and Environmental Design is developed as a specialized growth area. This is a sequencing priority, not an exclusive restriction on pursuing work in any division.
 - Geographic scope and sequencing for the confirmed priority wayfinding markets.
 - **Confirmed direction: complete-system wayfinding.** DH Designs will position its wayfinding offering around the full system—from discovery, user and destination analysis, wayfinding strategy, information architecture, and physical/digital design through implementation coordination, validation, and ongoing updates. Delivery may involve qualified specialist partners for regulated or technically specialized work, fabrication, and installation. DH Designs will define its own scope and accountability clearly rather than implying that every specialist activity is performed in-house.
 - Mapping and geospatial toolchain.
@@ -324,7 +327,7 @@ Targets should be established after the company has delivery baselines and a cle
 
 ## 15. Strategic conclusion
 
-DH Designs is intended to be a design-and-technology company with two revenue paths: client services and proprietary products. Its wayfinding focus adds a distinctive bridge between graphic design, information architecture, physical environments, mapping, and digital navigation. This creates potential to serve organizations that need more than a logo or a website: they need people to understand information, find destinations, and use spaces and services confidently.
+DH Designs is intended to be a Graphics and Communication company with three complementary divisions—Brand and Graphic Design, Web and Software Development, and Wayfinding and Environmental Design—and two revenue paths: client services and proprietary products. Its wayfinding focus adds a distinctive bridge between graphic design, information architecture, physical environments, mapping, and digital navigation. This creates potential to serve organizations that need more than a logo or a website: they need people to understand information, find destinations, and use spaces and services confidently.
 
 DH Designs will own and manage products that emerge from its creative and commercial disciplines, with product priorities grounded in customer needs and market evidence. It will make practical choices about how each product is designed, built, partnered, licensed, and supported. The broader technology strategy, investment direction, and Decision and Context Engineering function for the corporate group belong to DGX Technologies, LLC. The subsidiaries contribute their expertise and requirements to that group-wide strategy while retaining responsibility for their own products, services, and delivery.
 
