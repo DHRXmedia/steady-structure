@@ -176,6 +176,10 @@ Potential shared capabilities include corporate administration, accounting coord
 
 Shared services should be introduced only when justified by operating need. Their scope, service levels, charges, access to information, and responsibilities should be documented. Each legal entity should maintain appropriate separate records, accounts, contracts, and corporate formalities as advised by professionals.
 
+### Initial capitalization and founder contributions
+
+The current plan is for the founder to make an initial capital contribution separately to each of the five LLCs. Each contribution will be made to and recorded by the specific LLC receiving it, documented in that company's books and member records, and kept distinct from contributions to the other subsidiaries. The contribution amount for each LLC has not yet been determined; no assumption is made that the five amounts must be equal. The founder and appropriate legal and tax professionals should determine the initial amounts and timing based on each company's expected formation costs, working-capital needs, planned activities, and tax/accounting treatment. These contributions are intended as member equity contributions, not undocumented loans or informal transfers. Any later member loans, reimbursements, additional contributions, or intercompany funding should be separately authorized, classified, and documented.
+
 ## 9. Ownership, governance, and decision rights — framework
 
 The structure has distinct levels that must not be conflated:
