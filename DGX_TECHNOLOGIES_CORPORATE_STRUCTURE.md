@@ -167,6 +167,11 @@ The group will:
 
 ## 8. Shared resources and corporate discipline
 
+### Separate financial records, accounts, and reporting
+
+From formation, each subsidiary should maintain its own bank account(s), bookkeeping ledger, income and expense records, invoices, contracts, tax records, and periodic financial reports. Funds and transactions should be attributable to the legal entity that earns the income, incurs the expense, or enters the obligation; intercompany payments, reimbursements, loans, and shared-service charges should be documented under appropriate agreements and records. A common accountant, bookkeeper, or administrative provider may support multiple subsidiaries, provided each entity's books, balances, and supporting records remain distinct. The founder's initial role as sole member and active manager across the five LLCs does not combine their finances or remove the need for entity-level records and formalities. Once established, DGX Technological Group, Inc. may introduce consolidated group reporting and shared administrative processes while preserving each subsidiary's separate books, accounts, and legal identity. Banking, accounting, tax, and intercompany arrangements should be reviewed with qualified legal and tax professionals.
+
+
 Potential shared capabilities include corporate administration, accounting coordination, financial reporting, insurance coordination, legal coordination, business development support, recruiting resources, vendor relationships, secure information management, brand standards, and common quality practices.
 
 Shared services should be introduced only when justified by operating need. Their scope, service levels, charges, access to information, and responsibilities should be documented. Each legal entity should maintain appropriate separate records, accounts, contracts, and corporate formalities as advised by professionals.
