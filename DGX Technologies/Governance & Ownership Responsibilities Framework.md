@@ -240,6 +240,10 @@ A practical initial cadence may be:
 
 Reports should be proportionate to the stage and scale of the business. Sensitive beneficiary information, personal data, client-confidential material, and privileged legal advice should be shared only with those entitled to receive it.
 
+### Initial capitalization and founder contributions
+
+The current plan is for the founder to make an initial capital contribution separately to each of the five LLCs. Each contribution will be made to and recorded by the specific LLC receiving it, documented in that company's books and member records, and kept distinct from contributions to the other subsidiaries. The contribution amount for each LLC has not yet been determined; no assumption is made that the five amounts must be equal. The founder and appropriate legal and tax professionals should determine the initial amounts and timing based on each company's expected formation costs, working-capital needs, planned activities, and tax/accounting treatment. These contributions are intended as member equity contributions, not undocumented loans or informal transfers. Any later member loans, reimbursements, additional contributions, or intercompany funding should be separately authorized, classified, and documented.
+
 ## 9. Conflict management and integrity safeguards
 
 The framework should include:
@@ -275,6 +279,7 @@ The trust, parent corporation, and each subsidiary should maintain separate book
 | Planned formation sequence | Five Delaware subsidiary LLCs first; DGX Technological Group, Inc. second; H&J Trust third |
 | Interim subsidiary ownership | Founder intends to own 100% of each of the five LLCs personally at formation as the sole member of each, with no other members; later transfer or contribution to the parent must be separately structured and documented |
 | Initial subsidiary management | All five LLCs are intended to be manager-managed, with the founder initially serving as sole and active manager across the five; each LLC remains a distinct operating business, and separate managers may be appointed as activity and workload justify; authority and succession to be set in each operating agreement |
+| Initial capitalization | Founder intends to make a separately documented member capital contribution to each LLC; amounts and timing remain to be determined; contributions are not assumed equal and are distinct from loans or reimbursements |
 | Proposed top-level ownership vehicle | H&J Trust |
 | Intended beneficiary | Founder; exact beneficial terms remain open |
 | Trust governance model | Separate Trust Oversight Body plus trustee fiduciary role; legal form and powers unresolved |
