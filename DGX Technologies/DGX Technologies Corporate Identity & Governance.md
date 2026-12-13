@@ -257,6 +257,10 @@ Intercompany arrangements should address:
 - IP ownership, licenses, and permitted reuse.
 - Insurance, liability, dispute handling, and termination.
 
+### Initial capitalization and founder contributions
+
+The current plan is for the founder to make an initial capital contribution separately to each of the five LLCs. Each contribution will be made to and recorded by the specific LLC receiving it, documented in that company's books and member records, and kept distinct from contributions to the other subsidiaries. The contribution amount for each LLC has not yet been determined; no assumption is made that the five amounts must be equal. The founder and appropriate legal and tax professionals should determine the initial amounts and timing based on each company's expected formation costs, working-capital needs, planned activities, and tax/accounting treatment. These contributions are intended as member equity contributions, not undocumented loans or informal transfers. Any later member loans, reimbursements, additional contributions, or intercompany funding should be separately authorized, classified, and documented.
+
 ## 14. Intellectual property and methodology
 
 The group should distinguish parent-level marks and shared materials, DGX Technologies' Decision and Context Engineering methodology, each subsidiary's pre-existing IP, client-provided materials, newly created client deliverables, subsidiary-owned products, reusable components, and third-party assets.
@@ -304,6 +308,7 @@ The following remain open and should not be treated as settled legal arrangement
 - Officer roles and delegated authority.
 - Parent-level reserved matters and approval thresholds.
 - Subsidiary managers, reporting, and operational delegations.
+- Initial capital contribution amount and timing for each subsidiary, and any later member loans or additional funding.
 - Ownership and licensing of group-wide IP and the Decision and Context Engineering Framework.
 - Intercompany service agreements, cost allocations, personnel arrangements, and financial reporting.
 - Formation and governance timing for DGX Services Group and DGX Property Group.
