@@ -244,6 +244,11 @@ Reports should be proportionate to the stage and scale of the business. Sensitiv
 
 The current plan is for the founder to make an initial capital contribution separately to each of the five LLCs. Each contribution will be made to and recorded by the specific LLC receiving it, documented in that company's books and member records, and kept distinct from contributions to the other subsidiaries. The contribution amount for each LLC has not yet been determined; no assumption is made that the five amounts must be equal. The founder and appropriate legal and tax professionals should determine the initial amounts and timing based on each company's expected formation costs, working-capital needs, planned activities, and tax/accounting treatment. These contributions are intended as member equity contributions, not undocumented loans or informal transfers. Any later member loans, reimbursements, additional contributions, or intercompany funding should be separately authorized, classified, and documented.
 
+
+### Delaware registered-agent arrangement
+
+The current administrative preference is to engage one Delaware registered-agent provider for all five subsidiary LLCs. Each LLC must still separately appoint and maintain the registered agent in its own formation and state records, and the provider must consent to each appointment. The provider should maintain a qualifying Delaware registered office and be available to receive service of process and official communications during required business hours. Before selection, compare the provider's annual and formation fees, renewal pricing, notice-forwarding procedures and response times, document access, privacy practices, support for multiple entities, change-of-agent procedures, and any additional compliance services. Selecting one provider does not combine the entities or their legal responsibilities. No provider has yet been selected or engaged.
+
 ## 9. Conflict management and integrity safeguards
 
 The framework should include:
@@ -280,6 +285,7 @@ The trust, parent corporation, and each subsidiary should maintain separate book
 | Interim subsidiary ownership | Founder intends to own 100% of each of the five LLCs personally at formation as the sole member of each, with no other members; later transfer or contribution to the parent must be separately structured and documented |
 | Initial subsidiary management | All five LLCs are intended to be manager-managed, with the founder initially serving as sole and active manager across the five; each LLC remains a distinct operating business, and separate managers may be appointed as activity and workload justify; authority and succession to be set in each operating agreement |
 | Initial capitalization | Founder intends to make a separately documented member capital contribution to each LLC; amounts and timing remain to be determined; contributions are not assumed equal and are distinct from loans or reimbursements |
+| Delaware registered agent | One provider is preferred for all five LLCs; each LLC's appointment remains separate; provider selection and engagement are pending |
 | Proposed top-level ownership vehicle | H&J Trust |
 | Intended beneficiary | Founder; exact beneficial terms remain open |
 | Trust governance model | Separate Trust Oversight Body plus trustee fiduciary role; legal form and powers unresolved |
