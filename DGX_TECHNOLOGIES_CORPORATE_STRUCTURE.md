@@ -180,6 +180,11 @@ Shared services should be introduced only when justified by operating need. Thei
 
 The current plan is for the founder to make an initial capital contribution separately to each of the five LLCs. Each contribution will be made to and recorded by the specific LLC receiving it, documented in that company's books and member records, and kept distinct from contributions to the other subsidiaries. The contribution amount for each LLC has not yet been determined; no assumption is made that the five amounts must be equal. The founder and appropriate legal and tax professionals should determine the initial amounts and timing based on each company's expected formation costs, working-capital needs, planned activities, and tax/accounting treatment. These contributions are intended as member equity contributions, not undocumented loans or informal transfers. Any later member loans, reimbursements, additional contributions, or intercompany funding should be separately authorized, classified, and documented.
 
+
+### Delaware registered-agent arrangement
+
+The current administrative preference is to engage one Delaware registered-agent provider for all five subsidiary LLCs. Each LLC must still separately appoint and maintain the registered agent in its own formation and state records, and the provider must consent to each appointment. The provider should maintain a qualifying Delaware registered office and be available to receive service of process and official communications during required business hours. Before selection, compare the provider's annual and formation fees, renewal pricing, notice-forwarding procedures and response times, document access, privacy practices, support for multiple entities, change-of-agent procedures, and any additional compliance services. Selecting one provider does not combine the entities or their legal responsibilities. No provider has yet been selected or engaged.
+
 ## 9. Ownership, governance, and decision rights — framework
 
 The structure has distinct levels that must not be conflated:
